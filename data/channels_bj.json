@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "country": "BJ",
-  "total_channels": 11,
+  "total_channels": 12,
   "channels": [
     {
       "id": "BeninTVJunior.bj",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": false,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": false
         }
       ]
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +52,34 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "DaabaaruTV.bj",
+      "code": "DAA-BJ-001",
+      "index": 2162,
+      "tvg_id": null,
+      "tvg_chno": 2262,
+      "name_ar": "Daabaaru TV",
+      "name_en": "Daabaaru TV",
+      "country": "BJ",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://tv.daabaaru.bj/hls/live.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": true
         }
       ]
@@ -71,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +106,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": true
         }
       ]
@@ -98,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,7 +133,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": true
         }
       ]
@@ -125,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": false,
       "streams": [
         {
@@ -133,7 +160,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": false
         }
       ]
@@ -141,9 +168,9 @@
     {
       "id": "ICONETV.bj",
       "code": "ICO-BJ-001",
-      "index": 3488,
+      "index": 3489,
       "tvg_id": null,
-      "tvg_chno": 3588,
+      "tvg_chno": 3589,
       "name_ar": "ICONE TV",
       "name_en": "ICONE TV",
       "country": "BJ",
@@ -152,7 +179,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": false,
       "streams": [
         {
@@ -160,7 +187,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": false
         }
       ]
@@ -168,9 +195,9 @@
     {
       "id": "KassouaTV.bj",
       "code": "KAS-BJ-001",
-      "index": 3871,
+      "index": 3873,
       "tvg_id": null,
-      "tvg_chno": 3971,
+      "tvg_chno": 3973,
       "name_ar": "KassouaTV",
       "name_en": "KassouaTV",
       "country": "BJ",
@@ -179,7 +206,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": false,
       "streams": [
         {
@@ -187,7 +214,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": false
         }
       ]
@@ -195,9 +222,9 @@
     {
       "id": "LeNouveauManagerTV.bj",
       "code": "LEN-BJ-001",
-      "index": 4198,
+      "index": 4201,
       "tvg_id": null,
-      "tvg_chno": 4298,
+      "tvg_chno": 4301,
       "name_ar": "Le Nouveau Manager TV",
       "name_en": "Le Nouveau Manager TV",
       "country": "BJ",
@@ -206,7 +233,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": true,
       "streams": [
         {
@@ -214,7 +241,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": true
         }
       ]
@@ -222,9 +249,9 @@
     {
       "id": "ORTBTV.bj",
       "code": "ORT-BJ-001",
-      "index": 5476,
+      "index": 5482,
       "tvg_id": null,
-      "tvg_chno": 5576,
+      "tvg_chno": 5582,
       "name_ar": "ORTB TV",
       "name_en": "ORTB TV",
       "country": "BJ",
@@ -233,7 +260,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": false,
       "streams": [
         {
@@ -241,7 +268,7 @@
           "quality": "1080i",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": false
         }
       ]
@@ -249,9 +276,9 @@
     {
       "id": "SpeedlineTV.bj",
       "code": "SPE-BJ-001",
-      "index": 7351,
+      "index": 7361,
       "tvg_id": null,
-      "tvg_chno": 7451,
+      "tvg_chno": 7461,
       "name_ar": "Speedline TV",
       "name_en": "Speedline TV",
       "country": "BJ",
@@ -260,7 +287,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": false,
       "streams": [
         {
@@ -268,7 +295,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": false
         }
       ]
@@ -276,9 +303,9 @@
     {
       "id": "TVCBenin.bj",
       "code": "TVC-BJ-001",
-      "index": 8448,
+      "index": 8459,
       "tvg_id": null,
-      "tvg_chno": 8548,
+      "tvg_chno": 8559,
       "name_ar": "TVC Benin",
       "name_en": "TVC Benin",
       "country": "BJ",
@@ -287,7 +314,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-29T11:32:31.448906+00:00",
+      "last_checked": "2026-11-30T12:59:33.082490+00:00",
       "is_working": true,
       "streams": [
         {
@@ -295,11 +322,11 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-29T11:32:31.448906+00:00",
+          "last_checked": "2026-11-30T12:59:33.082490+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-11-29T11:32:31.448906+00:00"
+  "last_updated": "2026-11-30T12:59:33.082490+00:00"
 }
