@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "JP",
-  "total_channels": 14,
+  "total_channels": 15,
   "channels": [
     {
       "id": "CGNTVJapan.jp",
       "code": "CGN-JP-001",
-      "index": 1703,
+      "index": 1698,
       "tvg_id": null,
-      "tvg_chno": 1803,
+      "tvg_chno": 1798,
       "name_ar": "CGNTV Japan",
       "name_en": "CGNTV Japan",
       "country": "JP",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,34 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "CNNj.jp",
+      "code": "CNN-JP-001",
+      "index": 1966,
+      "tvg_id": null,
+      "tvg_chno": 2066,
+      "name_ar": "CNNj",
+      "name_en": "CNNj",
+      "country": "JP",
+      "language": "unknown",
+      "category": "news",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +60,9 @@
     {
       "id": "FujiTV.jp",
       "code": "FUJ-JP-001",
-      "index": 2985,
+      "index": 2978,
       "tvg_id": null,
-      "tvg_chno": 3085,
+      "tvg_chno": 3078,
       "name_ar": "Fuji TV",
       "name_en": "Fuji TV",
       "country": "JP",
@@ -44,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": false,
       "streams": [
         {
@@ -52,7 +79,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": false
         }
       ]
@@ -60,9 +87,9 @@
     {
       "id": "NHKGeneralTV.jp",
       "code": "NHK-JP-001",
-      "index": 5140,
+      "index": 5136,
       "tvg_id": null,
-      "tvg_chno": 5240,
+      "tvg_chno": 5236,
       "name_ar": "NHK General TV",
       "name_en": "NHK General TV",
       "country": "JP",
@@ -71,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +106,7 @@
           "quality": "1080i",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +114,9 @@
     {
       "id": "NHKWorldJapan.jp",
       "code": "NHK-JP-002",
-      "index": 5141,
+      "index": 5137,
       "tvg_id": null,
-      "tvg_chno": 5241,
+      "tvg_chno": 5237,
       "name_ar": "NHK World-Japan",
       "name_en": "NHK World-Japan",
       "country": "JP",
@@ -98,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,7 +133,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": false
         },
         {
@@ -114,7 +141,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -122,7 +149,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -130,7 +157,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -138,7 +165,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -146,7 +173,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -154,7 +181,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -162,7 +189,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -170,7 +197,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -178,7 +205,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         },
         {
@@ -186,7 +213,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -194,9 +221,9 @@
     {
       "id": "NHKWorldPremium.jp",
       "code": "NHK-JP-003",
-      "index": 5142,
+      "index": 5138,
       "tvg_id": null,
-      "tvg_chno": 5242,
+      "tvg_chno": 5238,
       "name_ar": "NHK World Premium",
       "name_en": "NHK World Premium",
       "country": "JP",
@@ -205,7 +232,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -213,7 +240,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -221,9 +248,9 @@
     {
       "id": "NipponTV.jp",
       "code": "NIP-JP-001",
-      "index": 5174,
+      "index": 5170,
       "tvg_id": null,
-      "tvg_chno": 5274,
+      "tvg_chno": 5270,
       "name_ar": "Nippon TV",
       "name_en": "Nippon TV",
       "country": "JP",
@@ -232,7 +259,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": false,
       "streams": [
         {
@@ -240,7 +267,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": false
         }
       ]
@@ -248,9 +275,9 @@
     {
       "id": "SakuranboTV.jp",
       "code": "SAK-JP-001",
-      "index": 6905,
+      "index": 6900,
       "tvg_id": null,
-      "tvg_chno": 7005,
+      "tvg_chno": 7000,
       "name_ar": "Sakuranbo TV",
       "name_en": "Sakuranbo TV",
       "country": "JP",
@@ -259,7 +286,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -267,7 +294,7 @@
           "quality": "1080i",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -275,9 +302,9 @@
     {
       "id": "ShopChannel.jp",
       "code": "SHO-JP-001",
-      "index": 7139,
+      "index": 7130,
       "tvg_id": null,
-      "tvg_chno": 7239,
+      "tvg_chno": 7230,
       "name_ar": "Shop Channel",
       "name_en": "Shop Channel",
       "country": "JP",
@@ -286,7 +313,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -294,7 +321,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -302,9 +329,9 @@
     {
       "id": "TVAsahi.jp",
       "code": "TVA-JP-001",
-      "index": 8413,
+      "index": 8395,
       "tvg_id": null,
-      "tvg_chno": 8513,
+      "tvg_chno": 8495,
       "name_ar": "TV Asahi",
       "name_en": "TV Asahi",
       "country": "JP",
@@ -313,7 +340,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": false,
       "streams": [
         {
@@ -321,7 +348,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": false
         }
       ]
@@ -329,9 +356,9 @@
     {
       "id": "TVTokyo.jp",
       "code": "TVT-JP-001",
-      "index": 8801,
+      "index": 8784,
       "tvg_id": null,
-      "tvg_chno": 8901,
+      "tvg_chno": 8884,
       "name_ar": "TV Tokyo",
       "name_en": "TV Tokyo",
       "country": "JP",
@@ -340,7 +367,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": false,
       "streams": [
         {
@@ -348,7 +375,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": false
         }
       ]
@@ -356,9 +383,9 @@
     {
       "id": "TVUYamagata.jp",
       "code": "TVU-JP-001",
-      "index": 8819,
+      "index": 8802,
       "tvg_id": null,
-      "tvg_chno": 8919,
+      "tvg_chno": 8902,
       "name_ar": "TV-U Yamagata",
       "name_en": "TV-U Yamagata",
       "country": "JP",
@@ -367,7 +394,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -375,7 +402,7 @@
           "quality": "1080i",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -383,9 +410,9 @@
     {
       "id": "Weathernews.jp",
       "code": "WEA-JP-001",
-      "index": 9246,
+      "index": 9229,
       "tvg_id": null,
-      "tvg_chno": 9346,
+      "tvg_chno": 9329,
       "name_ar": "Weathernews",
       "name_en": "Weathernews",
       "country": "JP",
@@ -394,7 +421,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -402,7 +429,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -410,9 +437,9 @@
     {
       "id": "YTSYamagataTV.jp",
       "code": "YTS-JP-001",
-      "index": 9395,
+      "index": 9382,
       "tvg_id": null,
-      "tvg_chno": 9495,
+      "tvg_chno": 9482,
       "name_ar": "YTS Yamagata TV",
       "name_en": "YTS Yamagata TV",
       "country": "JP",
@@ -421,7 +448,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": true,
       "streams": [
         {
@@ -429,7 +456,7 @@
           "quality": "1080i",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": true
         }
       ]
@@ -437,9 +464,9 @@
     {
       "id": "nhk",
       "code": "NHK-JP-004",
-      "index": 10032,
+      "index": 10015,
       "tvg_id": null,
-      "tvg_chno": 10132,
+      "tvg_chno": 10115,
       "name_ar": "NHK総合 (東京) Ⓖ",
       "name_en": "NHK総合 (東京) Ⓖ",
       "country": "JP",
@@ -448,7 +475,7 @@
       "logo": "https://i.imgur.com/fAZ2BEZ.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-11-30T12:59:33.082490+00:00",
+      "last_checked": "2026-12-01T20:28:27.068290+00:00",
       "is_working": false,
       "streams": [
         {
@@ -456,11 +483,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-11-30T12:59:33.082490+00:00",
+          "last_checked": "2026-12-01T20:28:27.068290+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-11-30T12:59:33.082490+00:00"
+  "last_updated": "2026-12-01T20:28:27.068290+00:00"
 }
