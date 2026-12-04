@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "country": "MW",
+  "total_channels": 1,
+  "channels": [
+    {
+      "id": "MpiraTV.mw",
+      "code": "MPI-MW-001",
+      "index": 4777,
+      "tvg_id": null,
+      "tvg_chno": 4877,
+      "name_ar": "Mpira TV",
+      "name_en": "Mpira TV",
+      "country": "MW",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "is_working": false
+        }
+      ]
+    }
+  ],
+  "last_updated": "2026-12-04T03:57:57.110947+00:00"
+}

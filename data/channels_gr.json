@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "country": "GR",
-  "total_channels": 77,
+  "total_channels": 82,
   "channels": [
     {
       "id": "4E.gr",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -33,7 +33,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -52,7 +52,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -60,7 +60,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -79,7 +79,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -87,7 +87,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -95,7 +95,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -114,7 +114,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -122,7 +122,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -130,9 +130,9 @@
     {
       "id": "AigaioTV.gr",
       "code": "AIG-GR-001",
-      "index": 336,
+      "index": 337,
       "tvg_id": null,
-      "tvg_chno": 436,
+      "tvg_chno": 437,
       "name_ar": "Aigaio TV",
       "name_en": "Aigaio TV",
       "country": "GR",
@@ -141,7 +141,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -149,7 +149,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -157,9 +157,9 @@
     {
       "id": "AlertTV.gr",
       "code": "ALE-GR-001",
-      "index": 393,
+      "index": 394,
       "tvg_id": null,
-      "tvg_chno": 493,
+      "tvg_chno": 494,
       "name_ar": "Alert TV",
       "name_en": "Alert TV",
       "country": "GR",
@@ -168,7 +168,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -176,17 +176,44 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "AlfaDramas.gr",
+      "code": "ALF-GR-001",
+      "index": 396,
+      "tvg_id": null,
+      "tvg_chno": 496,
+      "name_ar": "Alfa Dramas",
+      "name_en": "Alfa Dramas",
+      "country": "GR",
+      "language": "unknown",
+      "category": "movies",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://av.hellasnet.tv/rst/alf/index.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "ANT1.gr",
       "code": "ANT-GR-001",
-      "index": 595,
+      "index": 597,
       "tvg_id": null,
-      "tvg_chno": 695,
+      "tvg_chno": 697,
       "name_ar": "ANT1",
       "name_en": "ANT1",
       "country": "GR",
@@ -195,7 +222,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -203,7 +230,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -211,9 +238,9 @@
     {
       "id": "AstraTV.gr",
       "code": "AST-GR-001",
-      "index": 741,
+      "index": 745,
       "tvg_id": null,
-      "tvg_chno": 841,
+      "tvg_chno": 845,
       "name_ar": "Astra TV",
       "name_en": "Astra TV",
       "country": "GR",
@@ -222,7 +249,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -230,7 +257,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -238,9 +265,9 @@
     {
       "id": "BarazaTV.gr",
       "code": "BAR-GR-001",
-      "index": 909,
+      "index": 913,
       "tvg_id": null,
-      "tvg_chno": 1009,
+      "tvg_chno": 1013,
       "name_ar": "Baraza TV",
       "name_en": "Baraza TV",
       "country": "GR",
@@ -249,7 +276,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -257,7 +284,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -265,9 +292,9 @@
     {
       "id": "BarazaTVDeepHouse.gr",
       "code": "BAR-GR-002",
-      "index": 910,
+      "index": 914,
       "tvg_id": null,
-      "tvg_chno": 1010,
+      "tvg_chno": 1014,
       "name_ar": "Baraza TV Deep House",
       "name_en": "Baraza TV Deep House",
       "country": "GR",
@@ -276,7 +303,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -284,7 +311,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -292,9 +319,9 @@
     {
       "id": "BarazaTVRelaxing.gr",
       "code": "BAR-GR-003",
-      "index": 911,
+      "index": 915,
       "tvg_id": null,
-      "tvg_chno": 1011,
+      "tvg_chno": 1015,
       "name_ar": "Baraza TV Relaxing",
       "name_en": "Baraza TV Relaxing",
       "country": "GR",
@@ -303,7 +330,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -311,7 +338,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -319,9 +346,9 @@
     {
       "id": "BestTV.gr",
       "code": "BES-GR-001",
-      "index": 1022,
+      "index": 1027,
       "tvg_id": null,
-      "tvg_chno": 1122,
+      "tvg_chno": 1127,
       "name_ar": "Best TV",
       "name_en": "Best TV",
       "country": "GR",
@@ -330,7 +357,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -338,7 +365,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -346,7 +373,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -354,9 +381,9 @@
     {
       "id": "BlueSkyTV.gr",
       "code": "BLU-GR-001",
-      "index": 1113,
+      "index": 1118,
       "tvg_id": null,
-      "tvg_chno": 1213,
+      "tvg_chno": 1218,
       "name_ar": "Blue Sky TV",
       "name_en": "Blue Sky TV",
       "country": "GR",
@@ -365,7 +392,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -373,7 +400,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -381,7 +408,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -389,9 +416,9 @@
     {
       "id": "CenterTV.gr",
       "code": "CEN-GR-001",
-      "index": 1680,
+      "index": 1686,
       "tvg_id": null,
-      "tvg_chno": 1780,
+      "tvg_chno": 1786,
       "name_ar": "Center TV",
       "name_en": "Center TV",
       "country": "GR",
@@ -400,7 +427,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -408,7 +435,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -416,9 +443,9 @@
     {
       "id": "Channel8.gr",
       "code": "CHA-GR-001",
-      "index": 1714,
+      "index": 1720,
       "tvg_id": null,
-      "tvg_chno": 1814,
+      "tvg_chno": 1820,
       "name_ar": "Channel 8",
       "name_en": "Channel 8",
       "country": "GR",
@@ -427,7 +454,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -435,7 +462,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -443,7 +470,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         },
         {
@@ -451,7 +478,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         },
         {
@@ -459,17 +486,44 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "Choice.gr",
+      "code": "CHO-GR-001",
+      "index": 1777,
+      "tvg_id": null,
+      "tvg_chno": 1877,
+      "name_ar": "Choice",
+      "name_en": "Choice",
+      "country": "GR",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://eu1.streams.gr:8081/choicetv/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "CorfuChannel.gr",
       "code": "COR-GR-001",
-      "index": 2034,
+      "index": 2041,
       "tvg_id": null,
-      "tvg_chno": 2134,
+      "tvg_chno": 2141,
       "name_ar": "Corfu Channel",
       "name_en": "Corfu Channel",
       "country": "GR",
@@ -478,7 +532,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -486,7 +540,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -494,9 +548,9 @@
     {
       "id": "EgnatiaTV.gr",
       "code": "EGN-GR-001",
-      "index": 2525,
+      "index": 2530,
       "tvg_id": null,
-      "tvg_chno": 2625,
+      "tvg_chno": 2630,
       "name_ar": "Egnatia TV",
       "name_en": "Egnatia TV",
       "country": "GR",
@@ -505,7 +559,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -513,7 +567,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -521,7 +575,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -529,9 +583,9 @@
     {
       "id": "EllinikosFM.gr",
       "code": "ELL-GR-001",
-      "index": 2563,
+      "index": 2568,
       "tvg_id": null,
-      "tvg_chno": 2663,
+      "tvg_chno": 2668,
       "name_ar": "Ellinikos FM",
       "name_en": "Ellinikos FM",
       "country": "GR",
@@ -540,7 +594,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -548,7 +602,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -556,9 +610,9 @@
     {
       "id": "ENAChannel.gr",
       "code": "ENA-GR-001",
-      "index": 2598,
+      "index": 2603,
       "tvg_id": null,
-      "tvg_chno": 2698,
+      "tvg_chno": 2703,
       "name_ar": "ENA Channel",
       "name_en": "ENA Channel",
       "country": "GR",
@@ -567,7 +621,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -575,7 +629,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -583,9 +637,9 @@
     {
       "id": "EpilogesTV.gr",
       "code": "EPI-GR-001",
-      "index": 2633,
+      "index": 2638,
       "tvg_id": null,
-      "tvg_chno": 2733,
+      "tvg_chno": 2738,
       "name_ar": "Epiloges TV",
       "name_en": "Epiloges TV",
       "country": "GR",
@@ -594,7 +648,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -602,7 +656,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -610,9 +664,9 @@
     {
       "id": "EpirusTV1.gr",
       "code": "EPI-GR-002",
-      "index": 2634,
+      "index": 2639,
       "tvg_id": null,
-      "tvg_chno": 2734,
+      "tvg_chno": 2739,
       "name_ar": "Epirus TV1",
       "name_en": "Epirus TV1",
       "country": "GR",
@@ -621,7 +675,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -629,7 +683,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -637,9 +691,9 @@
     {
       "id": "EpsilonTV.gr",
       "code": "EPS-GR-001",
-      "index": 2636,
+      "index": 2641,
       "tvg_id": null,
-      "tvg_chno": 2736,
+      "tvg_chno": 2741,
       "name_ar": "Epsilon TV",
       "name_en": "Epsilon TV",
       "country": "GR",
@@ -648,7 +702,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -656,7 +710,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -664,9 +718,9 @@
     {
       "id": "ERTCosmos.gr",
       "code": "ERT-GR-001",
-      "index": 2642,
+      "index": 2647,
       "tvg_id": null,
-      "tvg_chno": 2742,
+      "tvg_chno": 2747,
       "name_ar": "ERT Cosmos",
       "name_en": "ERT Cosmos",
       "country": "GR",
@@ -675,7 +729,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -683,7 +737,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -691,7 +745,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -699,9 +753,9 @@
     {
       "id": "ERTKids.gr",
       "code": "ERT-GR-002",
-      "index": 2645,
+      "index": 2650,
       "tvg_id": null,
-      "tvg_chno": 2745,
+      "tvg_chno": 2750,
       "name_ar": "ERT Kids",
       "name_en": "ERT Kids",
       "country": "GR",
@@ -710,7 +764,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -718,7 +772,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -726,9 +780,9 @@
     {
       "id": "ERTNews.gr",
       "code": "ERT-GR-003",
-      "index": 2646,
+      "index": 2651,
       "tvg_id": null,
-      "tvg_chno": 2746,
+      "tvg_chno": 2751,
       "name_ar": "ERT News",
       "name_en": "ERT News",
       "country": "GR",
@@ -737,7 +791,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -745,7 +799,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -753,7 +807,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -761,9 +815,9 @@
     {
       "id": "ExtraProNews.gr",
       "code": "EXT-GR-001",
-      "index": 2752,
+      "index": 2757,
       "tvg_id": null,
-      "tvg_chno": 2852,
+      "tvg_chno": 2857,
       "name_ar": "Extra ProNews",
       "name_en": "Extra ProNews",
       "country": "GR",
@@ -772,7 +826,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -780,7 +834,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -788,9 +842,9 @@
     {
       "id": "FarosTV2.gr",
       "code": "FAR-GR-001",
-      "index": 2783,
+      "index": 2788,
       "tvg_id": null,
-      "tvg_chno": 2883,
+      "tvg_chno": 2888,
       "name_ar": "Faros TV2",
       "name_en": "Faros TV2",
       "country": "GR",
@@ -799,25 +853,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://s1.cystream.net/live/faros2/playlist.m3u8",
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
-          "is_working": false
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "GnomiTV.gr",
       "code": "GNO-GR-001",
-      "index": 3089,
+      "index": 3094,
       "tvg_id": null,
-      "tvg_chno": 3189,
+      "tvg_chno": 3194,
       "name_ar": "Gnomi TV",
       "name_en": "Gnomi TV",
       "country": "GR",
@@ -826,7 +880,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -834,7 +888,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -842,9 +896,9 @@
     {
       "id": "GroovyTV.gr",
       "code": "GRO-GR-001",
-      "index": 3158,
+      "index": 3163,
       "tvg_id": null,
-      "tvg_chno": 3258,
+      "tvg_chno": 3263,
       "name_ar": "Groovy TV",
       "name_en": "Groovy TV",
       "country": "GR",
@@ -853,7 +907,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -861,7 +915,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -869,9 +923,9 @@
     {
       "id": "HellenicParliamentTV.gr",
       "code": "HEL-GR-001",
-      "index": 3271,
+      "index": 3277,
       "tvg_id": null,
-      "tvg_chno": 3371,
+      "tvg_chno": 3377,
       "name_ar": "Hellenic Parliament TV",
       "name_en": "Hellenic Parliament TV",
       "country": "GR",
@@ -880,7 +934,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -888,7 +942,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -896,7 +950,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -904,9 +958,9 @@
     {
       "id": "HlektraTV.gr",
       "code": "HLE-GR-001",
-      "index": 3342,
+      "index": 3348,
       "tvg_id": null,
-      "tvg_chno": 3442,
+      "tvg_chno": 3448,
       "name_ar": "Hlektra TV",
       "name_en": "Hlektra TV",
       "country": "GR",
@@ -915,7 +969,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -923,7 +977,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -931,7 +985,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -939,9 +993,9 @@
     {
       "id": "IonianTV.gr",
       "code": "ION-GR-001",
-      "index": 3587,
+      "index": 3593,
       "tvg_id": null,
-      "tvg_chno": 3687,
+      "tvg_chno": 3693,
       "name_ar": "Ionian TV",
       "name_en": "Ionian TV",
       "country": "GR",
@@ -950,7 +1004,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -958,7 +1012,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -966,7 +1020,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -974,9 +1028,9 @@
     {
       "id": "KontraChannel.gr",
       "code": "KON-GR-001",
-      "index": 3988,
+      "index": 3997,
       "tvg_id": null,
-      "tvg_chno": 4088,
+      "tvg_chno": 4097,
       "name_ar": "Kontra Channel",
       "name_en": "Kontra Channel",
       "country": "GR",
@@ -985,7 +1039,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -993,7 +1047,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1001,9 +1055,9 @@
     {
       "id": "KosTV.gr",
       "code": "KOS-GR-001",
-      "index": 3995,
+      "index": 4004,
       "tvg_id": null,
-      "tvg_chno": 4095,
+      "tvg_chno": 4104,
       "name_ar": "Kos TV",
       "name_en": "Kos TV",
       "country": "GR",
@@ -1012,7 +1066,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1020,7 +1074,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1028,9 +1082,9 @@
     {
       "id": "KritiTV.gr",
       "code": "KRI-GR-001",
-      "index": 4004,
+      "index": 4013,
       "tvg_id": null,
-      "tvg_chno": 4104,
+      "tvg_chno": 4113,
       "name_ar": "Kriti TV",
       "name_en": "Kriti TV",
       "country": "GR",
@@ -1039,7 +1093,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1047,7 +1101,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1055,9 +1109,9 @@
     {
       "id": "LepantoTV.gr",
       "code": "LEP-GR-001",
-      "index": 4187,
+      "index": 4196,
       "tvg_id": null,
-      "tvg_chno": 4287,
+      "tvg_chno": 4296,
       "name_ar": "Lepanto TV",
       "name_en": "Lepanto TV",
       "country": "GR",
@@ -1066,7 +1120,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1074,7 +1128,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1082,9 +1136,9 @@
     {
       "id": "MegaNews.gr",
       "code": "MEG-GR-001",
-      "index": 4557,
+      "index": 4566,
       "tvg_id": null,
-      "tvg_chno": 4657,
+      "tvg_chno": 4666,
       "name_ar": "Mega News",
       "name_en": "Mega News",
       "country": "GR",
@@ -1093,7 +1147,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1101,7 +1155,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1109,9 +1163,9 @@
     {
       "id": "MesogeiosTV.gr",
       "code": "MES-GR-001",
-      "index": 4584,
+      "index": 4593,
       "tvg_id": null,
-      "tvg_chno": 4684,
+      "tvg_chno": 4693,
       "name_ar": "Mesogeios TV",
       "name_en": "Mesogeios TV",
       "country": "GR",
@@ -1120,7 +1174,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1128,7 +1182,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1136,9 +1190,9 @@
     {
       "id": "MessatidaTV.gr",
       "code": "MES-GR-002",
-      "index": 4585,
+      "index": 4594,
       "tvg_id": null,
-      "tvg_chno": 4685,
+      "tvg_chno": 4694,
       "name_ar": "Messatida TV",
       "name_en": "Messatida TV",
       "country": "GR",
@@ -1147,7 +1201,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1155,7 +1209,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1163,9 +1217,9 @@
     {
       "id": "NaftemporikiTV.gr",
       "code": "NAF-GR-001",
-      "index": 4924,
+      "index": 4933,
       "tvg_id": null,
-      "tvg_chno": 5024,
+      "tvg_chno": 5033,
       "name_ar": "Naftemporiki TV",
       "name_en": "Naftemporiki TV",
       "country": "GR",
@@ -1174,7 +1228,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1182,7 +1236,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1190,9 +1244,9 @@
     {
       "id": "NeaTV.gr",
       "code": "NEA-GR-001",
-      "index": 5013,
+      "index": 5022,
       "tvg_id": null,
-      "tvg_chno": 5113,
+      "tvg_chno": 5122,
       "name_ar": "Nea TV",
       "name_en": "Nea TV",
       "country": "GR",
@@ -1201,7 +1255,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1209,7 +1263,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -1217,7 +1271,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1225,9 +1279,9 @@
     {
       "id": "NotioiTV.gr",
       "code": "NOT-GR-001",
-      "index": 5190,
+      "index": 5199,
       "tvg_id": null,
-      "tvg_chno": 5290,
+      "tvg_chno": 5299,
       "name_ar": "Notioi TV",
       "name_en": "Notioi TV",
       "country": "GR",
@@ -1236,7 +1290,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1244,7 +1298,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1252,9 +1306,9 @@
     {
       "id": "NRG91.gr",
       "code": "NRG-GR-001",
-      "index": 5229,
+      "index": 5238,
       "tvg_id": null,
-      "tvg_chno": 5329,
+      "tvg_chno": 5338,
       "name_ar": "NRG 91",
       "name_en": "NRG 91",
       "country": "GR",
@@ -1263,7 +1317,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1271,7 +1325,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1279,9 +1333,9 @@
     {
       "id": "OpenTV.gr",
       "code": "OPE-GR-001",
-      "index": 5439,
+      "index": 5448,
       "tvg_id": null,
-      "tvg_chno": 5539,
+      "tvg_chno": 5548,
       "name_ar": "Open TV",
       "name_en": "Open TV",
       "country": "GR",
@@ -1290,7 +1344,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1298,7 +1352,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1306,9 +1360,9 @@
     {
       "id": "PanikTV.gr",
       "code": "PAN-GR-001",
-      "index": 5525,
+      "index": 5534,
       "tvg_id": null,
-      "tvg_chno": 5625,
+      "tvg_chno": 5634,
       "name_ar": "Panik TV",
       "name_en": "Panik TV",
       "country": "GR",
@@ -1317,7 +1371,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1325,7 +1379,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1333,9 +1387,9 @@
     {
       "id": "PellaTV.gr",
       "code": "PEL-GR-001",
-      "index": 5599,
+      "index": 5609,
       "tvg_id": null,
-      "tvg_chno": 5699,
+      "tvg_chno": 5709,
       "name_ar": "Pella TV",
       "name_en": "Pella TV",
       "country": "GR",
@@ -1344,7 +1398,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1352,7 +1406,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -1360,7 +1414,61 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "PronewsTV.gr",
+      "code": "PRO-GR-001",
+      "index": 6103,
+      "tvg_id": null,
+      "tvg_chno": 6203,
+      "name_ar": "Pronews TV",
+      "name_en": "Pronews TV",
+      "country": "GR",
+      "language": "unknown",
+      "category": "news",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://pro.free.hr:3887/live/pronewslive.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "RealMusicTV.gr",
+      "code": "REA-GR-001",
+      "index": 6475,
+      "tvg_id": null,
+      "tvg_chno": 6575,
+      "name_ar": "Real Music TV",
+      "name_en": "Real Music TV",
+      "country": "GR",
+      "language": "unknown",
+      "category": "music",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://webtv.topwebhost.gr:3302/stream/play.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1368,9 +1476,9 @@
     {
       "id": "ReloadPlay.gr",
       "code": "REL-GR-001",
-      "index": 6528,
+      "index": 6539,
       "tvg_id": null,
-      "tvg_chno": 6628,
+      "tvg_chno": 6639,
       "name_ar": "Reload Play",
       "name_en": "Reload Play",
       "country": "GR",
@@ -1379,7 +1487,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1387,7 +1495,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1395,9 +1503,9 @@
     {
       "id": "SamiakiTV.gr",
       "code": "SAM-GR-001",
-      "index": 6882,
+      "index": 6894,
       "tvg_id": null,
-      "tvg_chno": 6982,
+      "tvg_chno": 6994,
       "name_ar": "Samiaki TV",
       "name_en": "Samiaki TV",
       "country": "GR",
@@ -1406,7 +1514,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1414,7 +1522,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1422,9 +1530,9 @@
     {
       "id": "StarChannelInternational.gr",
       "code": "STA-GR-001",
-      "index": 7358,
+      "index": 7371,
       "tvg_id": null,
-      "tvg_chno": 7458,
+      "tvg_chno": 7471,
       "name_ar": "Star Channel International",
       "name_en": "Star Channel International",
       "country": "GR",
@@ -1433,7 +1541,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1441,7 +1549,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -1449,7 +1557,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1457,9 +1565,9 @@
     {
       "id": "StarKentrikisElladas.gr",
       "code": "STA-GR-002",
-      "index": 7365,
+      "index": 7378,
       "tvg_id": null,
-      "tvg_chno": 7465,
+      "tvg_chno": 7478,
       "name_ar": "Star Kentrikis Elladas",
       "name_en": "Star Kentrikis Elladas",
       "country": "GR",
@@ -1468,7 +1576,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1476,7 +1584,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1484,9 +1592,9 @@
     {
       "id": "SyrosTV1.gr",
       "code": "SYR-GR-001",
-      "index": 7556,
+      "index": 7569,
       "tvg_id": null,
-      "tvg_chno": 7656,
+      "tvg_chno": 7669,
       "name_ar": "Syros TV1",
       "name_en": "Syros TV1",
       "country": "GR",
@@ -1495,7 +1603,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1503,7 +1611,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1511,9 +1619,9 @@
     {
       "id": "Telekriti.gr",
       "code": "TEL-GR-001",
-      "index": 7746,
+      "index": 7760,
       "tvg_id": null,
-      "tvg_chno": 7846,
+      "tvg_chno": 7860,
       "name_ar": "Telekriti",
       "name_en": "Telekriti",
       "country": "GR",
@@ -1522,7 +1630,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1530,7 +1638,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1538,9 +1646,9 @@
     {
       "id": "ThrakiNetTV.gr",
       "code": "THR-GR-001",
-      "index": 8012,
+      "index": 8026,
       "tvg_id": null,
-      "tvg_chno": 8112,
+      "tvg_chno": 8126,
       "name_ar": "Thraki Net TV",
       "name_en": "Thraki Net TV",
       "country": "GR",
@@ -1549,7 +1657,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1557,7 +1665,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1565,9 +1673,9 @@
     {
       "id": "TopChannel.gr",
       "code": "TOP-GR-001",
-      "index": 8115,
+      "index": 8130,
       "tvg_id": null,
-      "tvg_chno": 8215,
+      "tvg_chno": 8230,
       "name_ar": "Top Channel",
       "name_en": "Top Channel",
       "country": "GR",
@@ -1576,7 +1684,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1584,7 +1692,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1592,9 +1700,9 @@
     {
       "id": "TRT.gr",
       "code": "TRT-GR-001",
-      "index": 8204,
+      "index": 8219,
       "tvg_id": null,
-      "tvg_chno": 8304,
+      "tvg_chno": 8319,
       "name_ar": "TRT",
       "name_en": "TRT",
       "country": "GR",
@@ -1603,7 +1711,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1611,7 +1719,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         },
         {
@@ -1619,7 +1727,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1627,9 +1735,9 @@
     {
       "id": "TV100.gr",
       "code": "TVX-GR-001",
-      "index": 8264,
+      "index": 8279,
       "tvg_id": null,
-      "tvg_chno": 8364,
+      "tvg_chno": 8379,
       "name_ar": "TV 100",
       "name_en": "TV 100",
       "country": "GR",
@@ -1638,7 +1746,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1646,7 +1754,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -1654,7 +1762,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1662,9 +1770,9 @@
     {
       "id": "TVCreta.gr",
       "code": "TVC-GR-001",
-      "index": 8411,
+      "index": 8426,
       "tvg_id": null,
-      "tvg_chno": 8511,
+      "tvg_chno": 8526,
       "name_ar": "TV Creta",
       "name_en": "TV Creta",
       "country": "GR",
@@ -1673,7 +1781,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1681,7 +1789,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         },
         {
@@ -1689,7 +1797,34 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TVRodopi.gr",
+      "code": "TVR-GR-001",
+      "index": 8659,
+      "tvg_id": null,
+      "tvg_chno": 8759,
+      "name_ar": "TV Rodopi",
+      "name_en": "TV Rodopi",
+      "country": "GR",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1697,9 +1832,9 @@
     {
       "id": "VerginaTV.gr",
       "code": "VER-GR-001",
-      "index": 8949,
+      "index": 8966,
       "tvg_id": null,
-      "tvg_chno": 9049,
+      "tvg_chno": 9066,
       "name_ar": "Vergina TV",
       "name_en": "Vergina TV",
       "country": "GR",
@@ -1708,7 +1843,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1716,7 +1851,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1724,9 +1859,9 @@
     {
       "id": "Xplore.gr",
       "code": "XPL-GR-001",
-      "index": 9268,
+      "index": 9289,
       "tvg_id": null,
-      "tvg_chno": 9368,
+      "tvg_chno": 9389,
       "name_ar": "Xplore",
       "name_en": "Xplore",
       "country": "GR",
@@ -1735,7 +1870,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1743,7 +1878,7 @@
           "quality": "714p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1751,9 +1886,9 @@
     {
       "id": "ZouglaTV.gr",
       "code": "ZOU-GR-001",
-      "index": 9412,
+      "index": 9433,
       "tvg_id": null,
-      "tvg_chno": 9512,
+      "tvg_chno": 9533,
       "name_ar": "Zougla TV",
       "name_en": "Zougla TV",
       "country": "GR",
@@ -1762,7 +1897,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1770,7 +1905,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1778,9 +1913,9 @@
     {
       "id": "ert1",
       "code": "ERT-GR-004",
-      "index": 9596,
+      "index": 9617,
       "tvg_id": null,
-      "tvg_chno": 9696,
+      "tvg_chno": 9717,
       "name_ar": "ERT 1 Ⓖ",
       "name_en": "ERT 1 Ⓖ",
       "country": "GR",
@@ -1789,7 +1924,7 @@
       "logo": "https://i.imgur.com/WWMe8IY.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1797,7 +1932,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1805,9 +1940,9 @@
     {
       "id": "ert2",
       "code": "ERT-GR-005",
-      "index": 9597,
+      "index": 9618,
       "tvg_id": null,
-      "tvg_chno": 9697,
+      "tvg_chno": 9718,
       "name_ar": "ERT 2 Ⓖ",
       "name_en": "ERT 2 Ⓖ",
       "country": "GR",
@@ -1816,7 +1951,7 @@
       "logo": "https://i.imgur.com/pcusPFl.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1824,7 +1959,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1832,9 +1967,9 @@
     {
       "id": "ert3",
       "code": "ERT-GR-006",
-      "index": 9598,
+      "index": 9619,
       "tvg_id": null,
-      "tvg_chno": 9698,
+      "tvg_chno": 9719,
       "name_ar": "ERT 3 Ⓖ",
       "name_en": "ERT 3 Ⓖ",
       "country": "GR",
@@ -1843,7 +1978,7 @@
       "logo": "https://i.imgur.com/KyhzDRm.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1851,7 +1986,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -1859,9 +1994,9 @@
     {
       "id": "ertsports1",
       "code": "ERT-GR-007",
-      "index": 9599,
+      "index": 9620,
       "tvg_id": null,
-      "tvg_chno": 9699,
+      "tvg_chno": 9720,
       "name_ar": "ERT Sports 1",
       "name_en": "ERT Sports 1",
       "country": "GR",
@@ -1870,7 +2005,7 @@
       "logo": "https://i.imgur.com/gebWmAB.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1878,7 +2013,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1886,9 +2021,9 @@
     {
       "id": "ertsports2",
       "code": "ERT-GR-008",
-      "index": 9600,
+      "index": 9621,
       "tvg_id": null,
-      "tvg_chno": 9700,
+      "tvg_chno": 9721,
       "name_ar": "ERT Sports 2",
       "name_en": "ERT Sports 2",
       "country": "GR",
@@ -1897,7 +2032,7 @@
       "logo": "https://i.imgur.com/gebWmAB.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1905,7 +2040,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1913,9 +2048,9 @@
     {
       "id": "ertsports3",
       "code": "ERT-GR-009",
-      "index": 9601,
+      "index": 9622,
       "tvg_id": null,
-      "tvg_chno": 9701,
+      "tvg_chno": 9722,
       "name_ar": "ERT Sports 3",
       "name_en": "ERT Sports 3",
       "country": "GR",
@@ -1924,7 +2059,7 @@
       "logo": "https://i.imgur.com/gebWmAB.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1932,7 +2067,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1940,9 +2075,9 @@
     {
       "id": "ertsports4",
       "code": "ERT-GR-010",
-      "index": 9602,
+      "index": 9623,
       "tvg_id": null,
-      "tvg_chno": 9702,
+      "tvg_chno": 9723,
       "name_ar": "ERT Sports 4",
       "name_en": "ERT Sports 4",
       "country": "GR",
@@ -1951,7 +2086,7 @@
       "logo": "https://i.imgur.com/gebWmAB.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1959,7 +2094,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1967,9 +2102,9 @@
     {
       "id": "skai",
       "code": "SKA-GR-001",
-      "index": 9603,
+      "index": 9624,
       "tvg_id": null,
-      "tvg_chno": 9703,
+      "tvg_chno": 9724,
       "name_ar": "Skai TV",
       "name_en": "Skai TV",
       "country": "GR",
@@ -1978,7 +2113,7 @@
       "logo": "https://i.imgur.com/TSg7B8X.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1986,7 +2121,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -1994,9 +2129,9 @@
     {
       "id": "mak",
       "code": "MAK-GR-001",
-      "index": 9604,
+      "index": 9625,
       "tvg_id": null,
-      "tvg_chno": 9704,
+      "tvg_chno": 9725,
       "name_ar": "MAK TV",
       "name_en": "MAK TV",
       "country": "GR",
@@ -2005,7 +2140,7 @@
       "logo": "https://i.imgur.com/90iDHbQ.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2013,7 +2148,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": false
         }
       ]
@@ -2021,9 +2156,9 @@
     {
       "id": "mad",
       "code": "MAD-GR-001",
-      "index": 9605,
+      "index": 9626,
       "tvg_id": null,
-      "tvg_chno": 9705,
+      "tvg_chno": 9726,
       "name_ar": "Mad Ⓨ",
       "name_en": "Mad Ⓨ",
       "country": "GR",
@@ -2032,7 +2167,7 @@
       "logo": "https://i.imgur.com/OTTxxGe.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2040,7 +2175,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -2048,9 +2183,9 @@
     {
       "id": "dion",
       "code": "DIO-GR-001",
-      "index": 9606,
+      "index": 9627,
       "tvg_id": null,
-      "tvg_chno": 9706,
+      "tvg_chno": 9727,
       "name_ar": "DION",
       "name_en": "DION",
       "country": "GR",
@@ -2059,7 +2194,7 @@
       "logo": "https://i.imgur.com/13MverN.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2067,7 +2202,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -2075,9 +2210,9 @@
     {
       "id": "pontos",
       "code": "PON-GR-001",
-      "index": 9607,
+      "index": 9628,
       "tvg_id": null,
-      "tvg_chno": 9707,
+      "tvg_chno": 9728,
       "name_ar": "Pontos",
       "name_en": "Pontos",
       "country": "GR",
@@ -2086,7 +2221,7 @@
       "logo": "https://i.imgur.com/sbTxP6o.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2094,7 +2229,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -2102,9 +2237,9 @@
     {
       "id": "lychnos",
       "code": "LYC-GR-001",
-      "index": 9608,
+      "index": 9629,
       "tvg_id": null,
-      "tvg_chno": 9708,
+      "tvg_chno": 9729,
       "name_ar": "Lychnos",
       "name_en": "Lychnos",
       "country": "GR",
@@ -2113,7 +2248,7 @@
       "logo": "hhttps://i.imgur.com/JYSlBfY.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2121,7 +2256,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -2129,9 +2264,9 @@
     {
       "id": "91nrg",
       "code": "NRG-GR-002",
-      "index": 9609,
+      "index": 9630,
       "tvg_id": null,
-      "tvg_chno": 9709,
+      "tvg_chno": 9730,
       "name_ar": "91NRG",
       "name_en": "91NRG",
       "country": "GR",
@@ -2140,7 +2275,7 @@
       "logo": "https://i.imgur.com/g1pCRRG.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2148,7 +2283,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -2156,9 +2291,9 @@
     {
       "id": "thessalia",
       "code": "THE-GR-001",
-      "index": 9610,
+      "index": 9631,
       "tvg_id": null,
-      "tvg_chno": 9710,
+      "tvg_chno": 9731,
       "name_ar": "Thessalia",
       "name_en": "Thessalia",
       "country": "GR",
@@ -2167,7 +2302,7 @@
       "logo": "https://i.imgur.com/KXz67LY.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2175,7 +2310,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -2183,9 +2318,9 @@
     {
       "id": "deltaevros",
       "code": "DEL-GR-001",
-      "index": 9611,
+      "index": 9632,
       "tvg_id": null,
-      "tvg_chno": 9711,
+      "tvg_chno": 9732,
       "name_ar": "Delta Evros",
       "name_en": "Delta Evros",
       "country": "GR",
@@ -2194,7 +2329,7 @@
       "logo": "https://i.imgur.com/PDfSkRF.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2202,7 +2337,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
@@ -2210,9 +2345,9 @@
     {
       "id": "kriti1",
       "code": "KRI-GR-002",
-      "index": 9612,
+      "index": 9633,
       "tvg_id": null,
-      "tvg_chno": 9712,
+      "tvg_chno": 9733,
       "name_ar": "Kriti 1",
       "name_en": "Kriti 1",
       "country": "GR",
@@ -2221,7 +2356,7 @@
       "logo": "https://i.imgur.com/C1ucQeC.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-03T01:39:02.627844+00:00",
+      "last_checked": "2026-12-04T03:57:57.110947+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2229,11 +2364,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-03T01:39:02.627844+00:00",
+          "last_checked": "2026-12-04T03:57:57.110947+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-03T01:39:02.627844+00:00"
+  "last_updated": "2026-12-04T03:57:57.110947+00:00"
 }
