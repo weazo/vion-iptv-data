@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "UY",
-  "total_channels": 8,
+  "total_channels": 9,
   "channels": [
     {
       "id": "CanalALMA.uy",
       "code": "CAN-UY-001",
-      "index": 1439,
+      "index": 1443,
       "tvg_id": null,
-      "tvg_chno": 1539,
+      "tvg_chno": 1543,
       "name_ar": "Canal ALMA",
       "name_en": "Canal ALMA",
       "country": "UY",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +33,9 @@
     {
       "id": "CanalMas.uy",
       "code": "CAN-UY-002",
-      "index": 1489,
+      "index": 1493,
       "tvg_id": null,
-      "tvg_chno": 1589,
+      "tvg_chno": 1593,
       "name_ar": "Canal Mas",
       "name_en": "Canal Mas",
       "country": "UY",
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +52,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         },
         {
@@ -60,7 +60,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         }
       ]
@@ -68,9 +68,9 @@
     {
       "id": "CanalOncePlus.uy",
       "code": "CAN-UY-003",
-      "index": 1499,
+      "index": 1503,
       "tvg_id": null,
-      "tvg_chno": 1599,
+      "tvg_chno": 1603,
       "name_ar": "Canal Once Plus",
       "name_en": "Canal Once Plus",
       "country": "UY",
@@ -79,7 +79,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": true,
       "streams": [
         {
@@ -87,7 +87,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         }
       ]
@@ -95,9 +95,9 @@
     {
       "id": "DesdeElSurTV.uy",
       "code": "DES-UY-001",
-      "index": 2280,
+      "index": 2285,
       "tvg_id": null,
-      "tvg_chno": 2380,
+      "tvg_chno": 2385,
       "name_ar": "Desde El Sur TV",
       "name_en": "Desde El Sur TV",
       "country": "UY",
@@ -106,7 +106,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": true,
       "streams": [
         {
@@ -114,7 +114,34 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "DSportsUruguayPremium.uy",
+      "code": "DSP-UY-001",
+      "index": 2451,
+      "tvg_id": null,
+      "tvg_chno": 2551,
+      "name_ar": "DSports Uruguay Premium",
+      "name_en": "DSports Uruguay Premium",
+      "country": "UY",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         }
       ]
@@ -122,9 +149,9 @@
     {
       "id": "LaElegidaTelevision.uy",
       "code": "LAE-UY-001",
-      "index": 4080,
+      "index": 4090,
       "tvg_id": null,
-      "tvg_chno": 4180,
+      "tvg_chno": 4190,
       "name_ar": "La Elegida Television",
       "name_en": "La Elegida Television",
       "country": "UY",
@@ -133,7 +160,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": true,
       "streams": [
         {
@@ -141,7 +168,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         }
       ]
@@ -149,9 +176,9 @@
     {
       "id": "MisionVidaTV.uy",
       "code": "MIS-UY-001",
-      "index": 4671,
+      "index": 4685,
       "tvg_id": null,
-      "tvg_chno": 4771,
+      "tvg_chno": 4785,
       "name_ar": "Mision Vida TV",
       "name_en": "Mision Vida TV",
       "country": "UY",
@@ -160,7 +187,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": true,
       "streams": [
         {
@@ -168,7 +195,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         }
       ]
@@ -176,9 +203,9 @@
     {
       "id": "TVUniversalUruguay.uy",
       "code": "TVU-UY-001",
-      "index": 8755,
+      "index": 8772,
       "tvg_id": null,
-      "tvg_chno": 8855,
+      "tvg_chno": 8872,
       "name_ar": "TV Universal Uruguay",
       "name_en": "TV Universal Uruguay",
       "country": "UY",
@@ -187,7 +214,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": true,
       "streams": [
         {
@@ -195,7 +222,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": true
         }
       ]
@@ -203,9 +230,9 @@
     {
       "id": "UCL.uy",
       "code": "UCL-UY-001",
-      "index": 8802,
+      "index": 8819,
       "tvg_id": null,
-      "tvg_chno": 8902,
+      "tvg_chno": 8919,
       "name_ar": "UCL",
       "name_en": "UCL",
       "country": "UY",
@@ -214,7 +241,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-04T03:57:57.110947+00:00",
+      "last_checked": "2026-12-05T11:34:54.329414+00:00",
       "is_working": false,
       "streams": [
         {
@@ -222,11 +249,11 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-04T03:57:57.110947+00:00",
+          "last_checked": "2026-12-05T11:34:54.329414+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-04T03:57:57.110947+00:00"
+  "last_updated": "2026-12-05T11:34:54.329414+00:00"
 }
