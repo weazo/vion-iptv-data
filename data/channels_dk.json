@@ -1,14 +1,41 @@
 {
   "version": "1.0.0",
   "country": "DK",
-  "total_channels": 17,
+  "total_channels": 22,
   "channels": [
+    {
+      "id": "6eren.dk",
+      "code": "ERE-DK-001",
+      "index": 129,
+      "tvg_id": null,
+      "tvg_chno": 229,
+      "name_ar": "6'eren",
+      "name_en": "6'eren",
+      "country": "DK",
+      "language": "unknown",
+      "category": "documentary",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
+        }
+      ]
+    },
     {
       "id": "DR1.dk",
       "code": "DRX-DK-001",
-      "index": 2429,
+      "index": 2468,
       "tvg_id": null,
-      "tvg_chno": 2529,
+      "tvg_chno": 2568,
       "name_ar": "DR1",
       "name_en": "DR1",
       "country": "DK",
@@ -17,23 +44,31 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
+        },
+        {
+          "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
         },
         {
           "url": "https://drlive01texthls.akamaized.net/hls/live/2014186/drlive01text/master.m3u8",
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
         }
       ]
@@ -41,9 +76,9 @@
     {
       "id": "DR2.dk",
       "code": "DRX-DK-002",
-      "index": 2430,
+      "index": 2469,
       "tvg_id": null,
-      "tvg_chno": 2530,
+      "tvg_chno": 2569,
       "name_ar": "DR2",
       "name_en": "DR2",
       "country": "DK",
@@ -52,7 +87,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": false,
       "streams": [
         {
@@ -60,7 +95,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
         },
         {
@@ -68,7 +103,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
         }
       ]
@@ -76,9 +111,9 @@
     {
       "id": "DRRamasjang.dk",
       "code": "DRR-DK-001",
-      "index": 2447,
+      "index": 2486,
       "tvg_id": null,
-      "tvg_chno": 2547,
+      "tvg_chno": 2586,
       "name_ar": "DR Ramasjang",
       "name_en": "DR Ramasjang",
       "country": "DK",
@@ -87,23 +122,31 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
+        },
+        {
+          "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1249122834",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
         },
         {
           "url": "https://drlive03texthls.akamaized.net/hls/live/2014191/drlive03text/master.m3u8",
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
         }
       ]
@@ -111,9 +154,9 @@
     {
       "id": "DRTV.dk",
       "code": "DRT-DK-001",
-      "index": 2448,
+      "index": 2487,
       "tvg_id": null,
-      "tvg_chno": 2548,
+      "tvg_chno": 2587,
       "name_ar": "DRTV",
       "name_en": "DRTV",
       "country": "DK",
@@ -122,7 +165,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -130,17 +173,79 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "Kanal4.dk",
+      "code": "KAN-DK-001",
+      "index": 3890,
+      "tvg_id": null,
+      "tvg_chno": 3990,
+      "name_ar": "Kanal 4",
+      "name_en": "Kanal 4",
+      "country": "DK",
+      "language": "unknown",
+      "category": "entertainment",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "Kanal5.dk",
+      "code": "KAN-DK-002",
+      "index": 3891,
+      "tvg_id": null,
+      "tvg_chno": 3991,
+      "name_ar": "Kanal 5",
+      "name_en": "Kanal 5",
+      "country": "DK",
+      "language": "unknown",
+      "category": "entertainment",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
+        },
+        {
+          "url": "https://teve.mk/tvstanici/2/playlist.m3u8",
+          "quality": "unknown",
+          "protocol": "hls",
+          "priority": 5,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KanalHovedstaden.dk",
-      "code": "KAN-DK-001",
-      "index": 3856,
+      "code": "KAN-DK-003",
+      "index": 3902,
       "tvg_id": null,
-      "tvg_chno": 3956,
+      "tvg_chno": 4002,
       "name_ar": "Kanal Hovedstaden",
       "name_en": "Kanal Hovedstaden",
       "country": "DK",
@@ -149,25 +254,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "http://khkbh.dk:8080/hls/livestream/index.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
-          "is_working": true
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "KKRtv.dk",
       "code": "KKR-DK-001",
-      "index": 3980,
+      "index": 4025,
       "tvg_id": null,
-      "tvg_chno": 4080,
+      "tvg_chno": 4125,
       "name_ar": "KKRtv",
       "name_en": "KKRtv",
       "country": "DK",
@@ -176,7 +281,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": false,
       "streams": [
         {
@@ -184,7 +289,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
         },
         {
@@ -192,7 +297,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
         }
       ]
@@ -200,9 +305,9 @@
     {
       "id": "TV2Bornholm.dk",
       "code": "TVB-DK-001",
-      "index": 8348,
+      "index": 8385,
       "tvg_id": null,
-      "tvg_chno": 8448,
+      "tvg_chno": 8485,
       "name_ar": "TV 2/Bornholm",
       "name_en": "TV 2/Bornholm",
       "country": "DK",
@@ -211,7 +316,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -219,7 +324,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
@@ -227,9 +332,9 @@
     {
       "id": "TV2Fyn.dk",
       "code": "TVF-DK-001",
-      "index": 8350,
+      "index": 8387,
       "tvg_id": null,
-      "tvg_chno": 8450,
+      "tvg_chno": 8487,
       "name_ar": "TV 2 Fyn",
       "name_en": "TV 2 Fyn",
       "country": "DK",
@@ -238,7 +343,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -246,7 +351,61 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TV2News.dk",
+      "code": "TVN-DK-001",
+      "index": 8389,
+      "tvg_id": null,
+      "tvg_chno": 8489,
+      "name_ar": "TV 2 News",
+      "name_en": "TV 2 News",
+      "country": "DK",
+      "language": "unknown",
+      "category": "news",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TV2Sport.dk",
+      "code": "TVS-DK-001",
+      "index": 8391,
+      "tvg_id": null,
+      "tvg_chno": 8491,
+      "name_ar": "TV 2 Sport",
+      "name_en": "TV 2 Sport",
+      "country": "DK",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
@@ -254,9 +413,9 @@
     {
       "id": "TVfromtheDanishParliament.dk",
       "code": "TVF-DK-002",
-      "index": 8521,
+      "index": 8560,
       "tvg_id": null,
-      "tvg_chno": 8621,
+      "tvg_chno": 8660,
       "name_ar": "TV from the Danish Parliament",
       "name_en": "TV from the Danish Parliament",
       "country": "DK",
@@ -265,7 +424,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -273,7 +432,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
@@ -281,9 +440,9 @@
     {
       "id": "TVMarineret.dk",
       "code": "TVM-DK-001",
-      "index": 8596,
+      "index": 8635,
       "tvg_id": null,
-      "tvg_chno": 8696,
+      "tvg_chno": 8735,
       "name_ar": "TVMarineret",
       "name_en": "TVMarineret",
       "country": "DK",
@@ -292,7 +451,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -300,17 +459,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TVStorbyen.dk",
-      "code": "TVS-DK-001",
-      "index": 8782,
+      "code": "TVS-DK-002",
+      "index": 8821,
       "tvg_id": null,
-      "tvg_chno": 8882,
+      "tvg_chno": 8921,
       "name_ar": "TV Storbyen",
       "name_en": "TV Storbyen",
       "country": "DK",
@@ -319,7 +478,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": false,
       "streams": [
         {
@@ -327,7 +486,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": false
         }
       ]
@@ -335,9 +494,9 @@
     {
       "id": "folketinget",
       "code": "FOL-DK-001",
-      "index": 9613,
+      "index": 9656,
       "tvg_id": null,
-      "tvg_chno": 9713,
+      "tvg_chno": 9756,
       "name_ar": "Folketinget TV",
       "name_en": "Folketinget TV",
       "country": "DK",
@@ -346,7 +505,7 @@
       "logo": "https://i.imgur.com/RqQDUzX.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -354,17 +513,17 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "syd",
-      "code": "TVS-DK-002",
-      "index": 9614,
+      "code": "TVS-DK-003",
+      "index": 9657,
       "tvg_id": null,
-      "tvg_chno": 9714,
+      "tvg_chno": 9757,
       "name_ar": "TV Syd+",
       "name_en": "TV Syd+",
       "country": "DK",
@@ -373,7 +532,7 @@
       "logo": "https://i.imgur.com/k2jf591.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -381,17 +540,17 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "2st",
-      "code": "TVS-DK-003",
-      "index": 9615,
+      "code": "TVS-DK-004",
+      "index": 9658,
       "tvg_id": null,
-      "tvg_chno": 9715,
+      "tvg_chno": 9758,
       "name_ar": "TV 2/Øst",
       "name_en": "TV 2/Øst",
       "country": "DK",
@@ -400,7 +559,7 @@
       "logo": "https://i.imgur.com/H9l6Ulw.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -408,17 +567,17 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "2nord",
-      "code": "TVN-DK-001",
-      "index": 9616,
+      "code": "TVN-DK-002",
+      "index": 9659,
       "tvg_id": null,
-      "tvg_chno": 9716,
+      "tvg_chno": 9759,
       "name_ar": "TV 2/Nord",
       "name_en": "TV 2/Nord",
       "country": "DK",
@@ -427,7 +586,7 @@
       "logo": "https://i.imgur.com/tEJ22UW.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -435,7 +594,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
@@ -443,9 +602,9 @@
     {
       "id": "midtvest",
       "code": "TVM-DK-002",
-      "index": 9617,
+      "index": 9660,
       "tvg_id": null,
-      "tvg_chno": 9717,
+      "tvg_chno": 9760,
       "name_ar": "TV/Midt-Vest",
       "name_en": "TV/Midt-Vest",
       "country": "DK",
@@ -454,7 +613,7 @@
       "logo": "https://i.imgur.com/OU7xIVa.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -462,17 +621,17 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "2stjylland",
-      "code": "TVS-DK-004",
-      "index": 9618,
+      "code": "TVS-DK-005",
+      "index": 9661,
       "tvg_id": null,
-      "tvg_chno": 9718,
+      "tvg_chno": 9761,
       "name_ar": "TV 2/Østjylland",
       "name_en": "TV 2/Østjylland",
       "country": "DK",
@@ -481,7 +640,7 @@
       "logo": "https://i.imgur.com/qEUXjHp.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -489,11 +648,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-06T11:26:13.083189+00:00"
+  "last_updated": "2026-12-07T12:44:00.733006+00:00"
 }

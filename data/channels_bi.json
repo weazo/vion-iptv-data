@@ -1,14 +1,41 @@
 {
   "version": "1.0.0",
   "country": "BI",
-  "total_channels": 2,
+  "total_channels": 3,
   "channels": [
+    {
+      "id": "BujaTV.bi",
+      "code": "BUJ-BI-001",
+      "index": 1286,
+      "tvg_id": null,
+      "tvg_chno": 1386,
+      "name_ar": "Buja TV",
+      "name_en": "Buja TV",
+      "country": "BI",
+      "language": "unknown",
+      "category": "entertainment",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "is_working": true
+        }
+      ]
+    },
     {
       "id": "RTNBDivertissement.bi",
       "code": "RTN-BI-001",
-      "index": 6754,
+      "index": 6792,
       "tvg_id": null,
-      "tvg_chno": 6854,
+      "tvg_chno": 6892,
       "name_ar": "RTNB Divertissement",
       "name_en": "RTNB Divertissement",
       "country": "BI",
@@ -17,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +52,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +60,9 @@
     {
       "id": "RTNBTV.bi",
       "code": "RTN-BI-002",
-      "index": 6755,
+      "index": 6793,
       "tvg_id": null,
-      "tvg_chno": 6855,
+      "tvg_chno": 6893,
       "name_ar": "RTNB TV",
       "name_en": "RTNB TV",
       "country": "BI",
@@ -44,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-06T11:26:13.083189+00:00",
+      "last_checked": "2026-12-07T12:44:00.733006+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,11 +79,11 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-06T11:26:13.083189+00:00",
+          "last_checked": "2026-12-07T12:44:00.733006+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-06T11:26:13.083189+00:00"
+  "last_updated": "2026-12-07T12:44:00.733006+00:00"
 }
