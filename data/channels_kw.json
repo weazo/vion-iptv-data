@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "KW",
-  "total_channels": 9,
+  "total_channels": 10,
   "channels": [
     {
       "id": "Ch4TeenDocumentary.kw",
       "code": "CHT-KW-001",
-      "index": 1746,
+      "index": 1737,
       "tvg_id": null,
-      "tvg_chno": 1846,
+      "tvg_chno": 1837,
       "name_ar": "Ch4Teen Documentary",
       "name_en": "Ch4Teen Documentary",
       "country": "KW",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,17 +25,60 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         }
       ]
     },
     {
-      "id": "KTVAlQurain.kw",
+      "id": "KTV1.kw",
       "code": "KTV-KW-001",
-      "index": 4090,
+      "index": 4056,
       "tvg_id": null,
-      "tvg_chno": 4190,
+      "tvg_chno": 4156,
+      "name_ar": "KTV 1",
+      "name_en": "KTV 1",
+      "country": "KW",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "is_working": true
+        },
+        {
+          "url": "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8",
+          "quality": "360p",
+          "protocol": "hls",
+          "priority": 3,
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "is_working": true
+        },
+        {
+          "url": "http://stream.mcquack.net/270/index.m3u8",
+          "quality": "unknown",
+          "protocol": "hls",
+          "priority": 5,
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "KTVAlQurain.kw",
+      "code": "KTV-KW-002",
+      "index": 4057,
+      "tvg_id": null,
+      "tvg_chno": 4157,
       "name_ar": "KTV Al Qurain",
       "name_en": "KTV Al Qurain",
       "country": "KW",
@@ -44,7 +87,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,17 +95,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KTVArabe.kw",
-      "code": "KTV-KW-002",
-      "index": 4091,
+      "code": "KTV-KW-003",
+      "index": 4058,
       "tvg_id": null,
-      "tvg_chno": 4191,
+      "tvg_chno": 4158,
       "name_ar": "KTV Arabe",
       "name_en": "KTV Arabe",
       "country": "KW",
@@ -71,7 +114,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,17 +122,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KTVEthraa.kw",
-      "code": "KTV-KW-003",
-      "index": 4093,
+      "code": "KTV-KW-004",
+      "index": 4060,
       "tvg_id": null,
-      "tvg_chno": 4193,
+      "tvg_chno": 4160,
       "name_ar": "KTV Ethraa",
       "name_en": "KTV Ethraa",
       "country": "KW",
@@ -98,7 +141,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,17 +149,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KTVNews.kw",
-      "code": "KTV-KW-004",
-      "index": 4094,
+      "code": "KTV-KW-005",
+      "index": 4061,
       "tvg_id": null,
-      "tvg_chno": 4194,
+      "tvg_chno": 4161,
       "name_ar": "KTV News",
       "name_en": "KTV News",
       "country": "KW",
@@ -125,7 +168,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": true,
       "streams": [
         {
@@ -133,7 +176,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         },
         {
@@ -141,7 +184,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         },
         {
@@ -149,17 +192,17 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KTVSport.kw",
-      "code": "KTV-KW-005",
-      "index": 4095,
+      "code": "KTV-KW-006",
+      "index": 4062,
       "tvg_id": null,
-      "tvg_chno": 4195,
+      "tvg_chno": 4162,
       "name_ar": "KTV Sport",
       "name_en": "KTV Sport",
       "country": "KW",
@@ -168,7 +211,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": true,
       "streams": [
         {
@@ -176,17 +219,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KTVSportPlus.kw",
-      "code": "KTV-KW-006",
-      "index": 4096,
+      "code": "KTV-KW-007",
+      "index": 4063,
       "tvg_id": null,
-      "tvg_chno": 4196,
+      "tvg_chno": 4163,
       "name_ar": "KTV Sport Plus",
       "name_en": "KTV Sport Plus",
       "country": "KW",
@@ -195,7 +238,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": true,
       "streams": [
         {
@@ -203,7 +246,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": true
         }
       ]
@@ -211,9 +254,9 @@
     {
       "id": "MarinaTV.kw",
       "code": "MAR-KW-001",
-      "index": 4497,
+      "index": 4461,
       "tvg_id": null,
-      "tvg_chno": 4597,
+      "tvg_chno": 4561,
       "name_ar": "Marina TV",
       "name_en": "Marina TV",
       "country": "KW",
@@ -222,7 +265,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": false,
       "streams": [
         {
@@ -230,7 +273,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": false
         }
       ]
@@ -238,9 +281,9 @@
     {
       "id": "RitmuTV.kw",
       "code": "RIT-KW-001",
-      "index": 6679,
+      "index": 6623,
       "tvg_id": null,
-      "tvg_chno": 6779,
+      "tvg_chno": 6723,
       "name_ar": "Ritmu TV",
       "name_en": "Ritmu TV",
       "country": "KW",
@@ -249,7 +292,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-07T12:44:00.733006+00:00",
+      "last_checked": "2026-12-08T14:01:23.942317+00:00",
       "is_working": false,
       "streams": [
         {
@@ -257,11 +300,11 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-07T12:44:00.733006+00:00",
+          "last_checked": "2026-12-08T14:01:23.942317+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-07T12:44:00.733006+00:00"
+  "last_updated": "2026-12-08T14:01:23.942317+00:00"
 }
