@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "country": "SN",
-  "total_channels": 14,
+  "total_channels": 15,
   "channels": [
     {
       "id": "A2iMusic.sn",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": true
         }
       ]
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": false,
       "streams": [
         {
@@ -52,7 +52,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": false
         }
       ]
@@ -71,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +79,34 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "AhlouSunnahTV.sn",
+      "code": "AHL-SN-001",
+      "index": 328,
+      "tvg_id": null,
+      "tvg_chno": 428,
+      "name_ar": "Ahlou Sunnah TV",
+      "name_en": "Ahlou Sunnah TV",
+      "country": "SN",
+      "language": "unknown",
+      "category": "religious",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://tv.sunnahmediagroupe.com/index.m3u8",
+          "quality": null,
+          "protocol": "hls",
+          "priority": 3,
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +114,9 @@
     {
       "id": "AmaniTV.sn",
       "code": "AMA-SN-001",
-      "index": 505,
+      "index": 506,
       "tvg_id": null,
-      "tvg_chno": 605,
+      "tvg_chno": 606,
       "name_ar": "Amani TV",
       "name_en": "Amani TV",
       "country": "SN",
@@ -98,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": false,
       "streams": [
         {
@@ -106,7 +133,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": false
         }
       ]
@@ -114,9 +141,9 @@
     {
       "id": "ChabibaTV.sn",
       "code": "CHA-SN-001",
-      "index": 1738,
+      "index": 1740,
       "tvg_id": null,
-      "tvg_chno": 1838,
+      "tvg_chno": 1840,
       "name_ar": "Chabiba TV",
       "name_en": "Chabiba TV",
       "country": "SN",
@@ -125,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": false,
       "streams": [
         {
@@ -133,7 +160,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": false
         }
       ]
@@ -141,9 +168,9 @@
     {
       "id": "CNMTV.sn",
       "code": "CNM-SN-001",
-      "index": 1990,
+      "index": 1993,
       "tvg_id": null,
-      "tvg_chno": 2090,
+      "tvg_chno": 2093,
       "name_ar": "CNM TV",
       "name_en": "CNM TV",
       "country": "SN",
@@ -152,7 +179,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": false,
       "streams": [
         {
@@ -160,7 +187,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": false
         }
       ]
@@ -168,9 +195,9 @@
     {
       "id": "Diaspora24.sn",
       "code": "DIA-SN-001",
-      "index": 2344,
+      "index": 2346,
       "tvg_id": null,
-      "tvg_chno": 2444,
+      "tvg_chno": 2446,
       "name_ar": "Diaspora 24",
       "name_en": "Diaspora 24",
       "country": "SN",
@@ -179,25 +206,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
-          "is_working": true
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "GMSTV.sn",
       "code": "GMS-SN-001",
-      "index": 3126,
+      "index": 3129,
       "tvg_id": null,
-      "tvg_chno": 3226,
+      "tvg_chno": 3229,
       "name_ar": "GMS TV",
       "name_en": "GMS TV",
       "country": "SN",
@@ -206,7 +233,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": true,
       "streams": [
         {
@@ -214,7 +241,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": true
         }
       ]
@@ -222,9 +249,9 @@
     {
       "id": "LougaTV.sn",
       "code": "LOU-SN-001",
-      "index": 4312,
+      "index": 4313,
       "tvg_id": null,
-      "tvg_chno": 4412,
+      "tvg_chno": 4413,
       "name_ar": "Louga TV",
       "name_en": "Louga TV",
       "country": "SN",
@@ -233,7 +260,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": true,
       "streams": [
         {
@@ -241,7 +268,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": true
         }
       ]
@@ -249,9 +276,9 @@
     {
       "id": "OneNationTV.sn",
       "code": "ONE-SN-001",
-      "index": 5435,
+      "index": 5437,
       "tvg_id": null,
-      "tvg_chno": 5535,
+      "tvg_chno": 5537,
       "name_ar": "One Nation TV",
       "name_en": "One Nation TV",
       "country": "SN",
@@ -260,7 +287,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": false,
       "streams": [
         {
@@ -268,7 +295,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": false
         }
       ]
@@ -276,9 +303,9 @@
     {
       "id": "SenewebTV.sn",
       "code": "SEN-SN-001",
-      "index": 7029,
+      "index": 7031,
       "tvg_id": null,
-      "tvg_chno": 7129,
+      "tvg_chno": 7131,
       "name_ar": "Seneweb TV",
       "name_en": "Seneweb TV",
       "country": "SN",
@@ -287,7 +314,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": true,
       "streams": [
         {
@@ -295,7 +322,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": true
         }
       ]
@@ -303,9 +330,9 @@
     {
       "id": "SenJeunesTV.sn",
       "code": "SEN-SN-002",
-      "index": 7031,
+      "index": 7033,
       "tvg_id": null,
-      "tvg_chno": 7131,
+      "tvg_chno": 7133,
       "name_ar": "SenJeunes TV",
       "name_en": "SenJeunes TV",
       "country": "SN",
@@ -314,25 +341,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
-          "is_working": false
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "SunuLabelTV.sn",
       "code": "SUN-SN-001",
-      "index": 7484,
+      "index": 7487,
       "tvg_id": null,
-      "tvg_chno": 7584,
+      "tvg_chno": 7587,
       "name_ar": "SunuLabel TV",
       "name_en": "SunuLabel TV",
       "country": "SN",
@@ -341,7 +368,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": false,
       "streams": [
         {
@@ -349,7 +376,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": false
         }
       ]
@@ -357,9 +384,9 @@
     {
       "id": "TeleMusikSenegal.sn",
       "code": "TEL-SN-001",
-      "index": 7811,
+      "index": 7814,
       "tvg_id": null,
-      "tvg_chno": 7911,
+      "tvg_chno": 7914,
       "name_ar": "TeleMusik Senegal",
       "name_en": "TeleMusik Senegal",
       "country": "SN",
@@ -368,7 +395,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-08T14:01:23.942317+00:00",
+      "last_checked": "2026-12-09T16:01:04.876296+00:00",
       "is_working": false,
       "streams": [
         {
@@ -376,11 +403,11 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-08T14:01:23.942317+00:00",
+          "last_checked": "2026-12-09T16:01:04.876296+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-08T14:01:23.942317+00:00"
+  "last_updated": "2026-12-09T16:01:04.876296+00:00"
 }
