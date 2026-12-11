@@ -1,68 +1,14 @@
 {
   "version": "1.0.0",
   "country": "CO",
-  "total_channels": 130,
+  "total_channels": 129,
   "channels": [
-    {
-      "id": "AlertaBogota.co",
-      "code": "ALE-CO-001",
-      "index": 385,
-      "tvg_id": null,
-      "tvg_chno": 485,
-      "name_ar": "Alerta Bogota",
-      "name_en": "Alerta Bogota",
-      "country": "CO",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://mdstrm.com/live-stream-playlist/69b2cdf98815b9b6c48c2532.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "AmagaTelevision.co",
-      "code": "AMA-CO-001",
-      "index": 504,
-      "tvg_id": null,
-      "tvg_chno": 604,
-      "name_ar": "Amaga Television",
-      "name_en": "Amaga Television",
-      "country": "CO",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://viewhn.com/amagatelevision/sdfUYWKegHKRPpSirG/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
     {
       "id": "ANCTelevision.co",
       "code": "ANC-CO-001",
-      "index": 563,
+      "index": 557,
       "tvg_id": null,
-      "tvg_chno": 663,
+      "tvg_chno": 657,
       "name_ar": "ANC Television",
       "name_en": "ANC Television",
       "country": "CO",
@@ -71,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +25,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +33,9 @@
     {
       "id": "ATVColombia.co",
       "code": "ATV-CO-001",
-      "index": 802,
+      "index": 794,
       "tvg_id": null,
-      "tvg_chno": 902,
+      "tvg_chno": 894,
       "name_ar": "ATV Colombia",
       "name_en": "ATV Colombia",
       "country": "CO",
@@ -98,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,7 +52,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -114,9 +60,9 @@
     {
       "id": "AupurTelevision.co",
       "code": "AUP-CO-001",
-      "index": 815,
+      "index": 807,
       "tvg_id": null,
-      "tvg_chno": 915,
+      "tvg_chno": 907,
       "name_ar": "Aupur Television",
       "name_en": "Aupur Television",
       "country": "CO",
@@ -125,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -133,7 +79,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -141,9 +87,9 @@
     {
       "id": "AvivamientoTV.co",
       "code": "AVI-CO-001",
-      "index": 837,
+      "index": 830,
       "tvg_id": null,
-      "tvg_chno": 937,
+      "tvg_chno": 930,
       "name_ar": "Avivamiento TV",
       "name_en": "Avivamiento TV",
       "country": "CO",
@@ -152,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -160,7 +106,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -168,9 +114,9 @@
     {
       "id": "BendicionChannel.co",
       "code": "BEN-CO-001",
-      "index": 1032,
+      "index": 1024,
       "tvg_id": null,
-      "tvg_chno": 1132,
+      "tvg_chno": 1124,
       "name_ar": "Bendicion Channel",
       "name_en": "Bendicion Channel",
       "country": "CO",
@@ -179,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -187,7 +133,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -195,9 +141,9 @@
     {
       "id": "BluRadio.co",
       "code": "BLU-CO-001",
-      "index": 1141,
+      "index": 1133,
       "tvg_id": null,
-      "tvg_chno": 1241,
+      "tvg_chno": 1233,
       "name_ar": "Blu Radio",
       "name_en": "Blu Radio",
       "country": "CO",
@@ -206,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -214,7 +160,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -222,9 +168,9 @@
     {
       "id": "BuenisimaRadioTV.co",
       "code": "BUE-CO-001",
-      "index": 1268,
+      "index": 1260,
       "tvg_id": null,
-      "tvg_chno": 1368,
+      "tvg_chno": 1360,
       "name_ar": "Buenisima Radio TV",
       "name_en": "Buenisima Radio TV",
       "country": "CO",
@@ -233,7 +179,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -241,7 +187,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -249,9 +195,9 @@
     {
       "id": "BUMTelevision.co",
       "code": "BUM-CO-001",
-      "index": 1275,
+      "index": 1267,
       "tvg_id": null,
-      "tvg_chno": 1375,
+      "tvg_chno": 1367,
       "name_ar": "BUM Television",
       "name_en": "BUM Television",
       "country": "CO",
@@ -260,7 +206,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -268,7 +214,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -276,7 +222,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -284,9 +230,9 @@
     {
       "id": "Cablenoticias.co",
       "code": "CAB-CO-001",
-      "index": 1299,
+      "index": 1291,
       "tvg_id": null,
-      "tvg_chno": 1399,
+      "tvg_chno": 1391,
       "name_ar": "Cablenoticias",
       "name_en": "Cablenoticias",
       "country": "CO",
@@ -295,7 +241,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -303,7 +249,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -311,7 +257,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -319,9 +265,9 @@
     {
       "id": "CaliTV.co",
       "code": "CAL-CO-001",
-      "index": 1317,
+      "index": 1308,
       "tvg_id": null,
-      "tvg_chno": 1417,
+      "tvg_chno": 1408,
       "name_ar": "CaliTV",
       "name_en": "CaliTV",
       "country": "CO",
@@ -330,7 +276,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -338,7 +284,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -346,9 +292,9 @@
     {
       "id": "Canal1.co",
       "code": "CAN-CO-001",
-      "index": 1330,
+      "index": 1321,
       "tvg_id": null,
-      "tvg_chno": 1430,
+      "tvg_chno": 1421,
       "name_ar": "Canal 1",
       "name_en": "Canal 1",
       "country": "CO",
@@ -357,7 +303,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -365,7 +311,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -373,7 +319,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -381,7 +327,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -389,7 +335,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -397,7 +343,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -405,7 +351,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -413,7 +359,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -421,7 +367,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -429,9 +375,9 @@
     {
       "id": "Canal12Valledupar.co",
       "code": "CAN-CO-002",
-      "index": 1344,
+      "index": 1335,
       "tvg_id": null,
-      "tvg_chno": 1444,
+      "tvg_chno": 1435,
       "name_ar": "Canal 12 Valledupar",
       "name_en": "Canal 12 Valledupar",
       "country": "CO",
@@ -440,7 +386,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -448,44 +394,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
     },
     {
-      "id": "Canal14Codazzi.co",
-      "code": "CAN-CO-003",
-      "index": 1362,
-      "tvg_id": null,
-      "tvg_chno": 1462,
-      "name_ar": "Canal 14 Codazzi",
-      "name_en": "Canal 14 Codazzi",
-      "country": "CO",
-      "language": "unknown",
-      "category": "entertainment",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://eu1.servers10.com:8081/8056/index.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
       "id": "Canal2AlpavisionNeiva.co",
-      "code": "CAN-CO-004",
-      "index": 1383,
+      "code": "CAN-CO-003",
+      "index": 1372,
       "tvg_id": null,
-      "tvg_chno": 1483,
+      "tvg_chno": 1472,
       "name_ar": "Canal 2 Alpavision Neiva",
       "name_en": "Canal 2 Alpavision Neiva",
       "country": "CO",
@@ -494,7 +413,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -502,7 +421,34 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "Canal55TelemoriscoTV.co",
+      "code": "CAN-CO-004",
+      "index": 1411,
+      "tvg_id": null,
+      "tvg_chno": 1511,
+      "name_ar": "Canal 55 Telemorisco TV",
+      "name_en": "Canal 55 Telemorisco TV",
+      "country": "CO",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://canal.mediaserver.com.co/live/telemorisco.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -510,9 +456,9 @@
     {
       "id": "Canal8Sincelejo.co",
       "code": "CAN-CO-005",
-      "index": 1454,
+      "index": 1444,
       "tvg_id": null,
-      "tvg_chno": 1554,
+      "tvg_chno": 1544,
       "name_ar": "Canal 8 Sincelejo",
       "name_en": "Canal 8 Sincelejo",
       "country": "CO",
@@ -521,7 +467,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -529,7 +475,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -537,9 +483,9 @@
     {
       "id": "Canal9Cosespu.co",
       "code": "CAN-CO-006",
-      "index": 1459,
+      "index": 1449,
       "tvg_id": null,
-      "tvg_chno": 1559,
+      "tvg_chno": 1549,
       "name_ar": "Canal 9 Cosespu",
       "name_en": "Canal 9 Cosespu",
       "country": "CO",
@@ -548,7 +494,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -556,7 +502,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -564,9 +510,9 @@
     {
       "id": "CanalC.co",
       "code": "CAN-CO-007",
-      "index": 1466,
+      "index": 1456,
       "tvg_id": null,
-      "tvg_chno": 1566,
+      "tvg_chno": 1556,
       "name_ar": "Canal C",
       "name_en": "Canal C",
       "country": "CO",
@@ -575,7 +521,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -583,7 +529,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -591,9 +537,9 @@
     {
       "id": "CanalCalimaTV.co",
       "code": "CAN-CO-008",
-      "index": 1467,
+      "index": 1457,
       "tvg_id": null,
-      "tvg_chno": 1567,
+      "tvg_chno": 1557,
       "name_ar": "Canal Calima TV",
       "name_en": "Canal Calima TV",
       "country": "CO",
@@ -602,7 +548,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -610,7 +556,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -618,9 +564,9 @@
     {
       "id": "CanalCapital.co",
       "code": "CAN-CO-009",
-      "index": 1468,
+      "index": 1458,
       "tvg_id": null,
-      "tvg_chno": 1568,
+      "tvg_chno": 1558,
       "name_ar": "Canal Capital",
       "name_en": "Canal Capital",
       "country": "CO",
@@ -629,7 +575,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -637,7 +583,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -645,7 +591,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -653,7 +599,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -661,7 +607,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -669,9 +615,9 @@
     {
       "id": "CanalCartagena.co",
       "code": "CAN-CO-010",
-      "index": 1470,
+      "index": 1460,
       "tvg_id": null,
-      "tvg_chno": 1570,
+      "tvg_chno": 1560,
       "name_ar": "Canal Cartagena",
       "name_en": "Canal Cartagena",
       "country": "CO",
@@ -680,7 +626,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -688,7 +634,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -696,9 +642,9 @@
     {
       "id": "CanalCineDios.co",
       "code": "CAN-CO-011",
-      "index": 1474,
+      "index": 1464,
       "tvg_id": null,
-      "tvg_chno": 1574,
+      "tvg_chno": 1564,
       "name_ar": "Canal Cine Dios",
       "name_en": "Canal Cine Dios",
       "country": "CO",
@@ -707,7 +653,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -715,7 +661,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -723,9 +669,9 @@
     {
       "id": "CanalCongreso.co",
       "code": "CAN-CO-012",
-      "index": 1476,
+      "index": 1466,
       "tvg_id": null,
-      "tvg_chno": 1576,
+      "tvg_chno": 1566,
       "name_ar": "Canal Congreso",
       "name_en": "Canal Congreso",
       "country": "CO",
@@ -734,7 +680,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -742,7 +688,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -750,7 +696,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -758,9 +704,9 @@
     {
       "id": "CanalDos.co",
       "code": "CAN-CO-013",
-      "index": 1489,
+      "index": 1478,
       "tvg_id": null,
-      "tvg_chno": 1589,
+      "tvg_chno": 1578,
       "name_ar": "Canal Dos",
       "name_en": "Canal Dos",
       "country": "CO",
@@ -769,7 +715,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -777,7 +723,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -785,7 +731,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -793,9 +739,9 @@
     {
       "id": "CanalInstitucional.co",
       "code": "CAN-CO-014",
-      "index": 1506,
+      "index": 1495,
       "tvg_id": null,
-      "tvg_chno": 1606,
+      "tvg_chno": 1595,
       "name_ar": "Canal Institucional",
       "name_en": "Canal Institucional",
       "country": "CO",
@@ -804,7 +750,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -812,7 +758,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -820,7 +766,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -828,7 +774,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -836,7 +782,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -844,7 +790,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -852,9 +798,9 @@
     {
       "id": "CanalMasTelevision.co",
       "code": "CAN-CO-015",
-      "index": 1517,
+      "index": 1506,
       "tvg_id": null,
-      "tvg_chno": 1617,
+      "tvg_chno": 1606,
       "name_ar": "Canal Mas Television",
       "name_en": "Canal Mas Television",
       "country": "CO",
@@ -863,68 +809,33 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://movil.ejeserver.com/live/teledoradahd.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": true
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": false
         },
         {
           "url": "https://video.ejeserver.com/live/teledoradahd.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "CanalMundoVision.co",
-      "code": "CAN-CO-016",
-      "index": 1522,
-      "tvg_id": null,
-      "tvg_chno": 1622,
-      "name_ar": "Canal Mundo Vision",
-      "name_en": "Canal Mundo Vision",
-      "country": "CO",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://movil.ejeserver.com/live/mundovisiontv.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://video.ejeserver.com/live/mundovisiontv.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "CanalNets.co",
-      "code": "CAN-CO-017",
-      "index": 1524,
+      "code": "CAN-CO-016",
+      "index": 1512,
       "tvg_id": null,
-      "tvg_chno": 1624,
+      "tvg_chno": 1612,
       "name_ar": "Canal Nets",
       "name_en": "Canal Nets",
       "country": "CO",
@@ -933,7 +844,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -941,7 +852,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -949,17 +860,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "CanalOracionConSon.co",
-      "code": "CAN-CO-018",
-      "index": 1527,
+      "code": "CAN-CO-017",
+      "index": 1515,
       "tvg_id": null,
-      "tvg_chno": 1627,
+      "tvg_chno": 1615,
       "name_ar": "Canal Oracion Con Son",
       "name_en": "Canal Oracion Con Son",
       "country": "CO",
@@ -968,7 +879,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -976,17 +887,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "CanalPyC.co",
-      "code": "CAN-CO-019",
-      "index": 1535,
+      "code": "CAN-CO-018",
+      "index": 1523,
       "tvg_id": null,
-      "tvg_chno": 1635,
+      "tvg_chno": 1623,
       "name_ar": "Canal PyC",
       "name_en": "Canal PyC",
       "country": "CO",
@@ -995,7 +906,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1003,17 +914,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "CanalRCN.co",
-      "code": "CAN-CO-020",
-      "index": 1536,
+      "code": "CAN-CO-019",
+      "index": 1524,
       "tvg_id": null,
-      "tvg_chno": 1636,
+      "tvg_chno": 1624,
       "name_ar": "Canal RCN",
       "name_en": "Canal RCN",
       "country": "CO",
@@ -1022,7 +933,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1030,7 +941,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1038,7 +949,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1046,7 +957,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1054,7 +965,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1062,7 +973,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1070,7 +981,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1078,7 +989,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1086,7 +997,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1094,7 +1005,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1102,7 +1013,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1110,7 +1021,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1118,7 +1029,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1126,7 +1037,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1134,17 +1045,17 @@
           "quality": "480p",
           "protocol": "unknown",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "CanalTelefamilia.co",
-      "code": "CAN-CO-021",
-      "index": 1554,
+      "code": "CAN-CO-020",
+      "index": 1542,
       "tvg_id": null,
-      "tvg_chno": 1654,
+      "tvg_chno": 1642,
       "name_ar": "Canal Telefamilia",
       "name_en": "Canal Telefamilia",
       "country": "CO",
@@ -1153,7 +1064,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1161,17 +1072,17 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "CanalTelesantiago.co",
-      "code": "CAN-CO-022",
-      "index": 1555,
+      "code": "CAN-CO-021",
+      "index": 1543,
       "tvg_id": null,
-      "tvg_chno": 1655,
+      "tvg_chno": 1643,
       "name_ar": "Canal Telesantiago",
       "name_en": "Canal Telesantiago",
       "country": "CO",
@@ -1180,7 +1091,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1188,17 +1099,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "CanalTRO.co",
-      "code": "CAN-CO-023",
-      "index": 1557,
+      "code": "CAN-CO-022",
+      "index": 1545,
       "tvg_id": null,
-      "tvg_chno": 1657,
+      "tvg_chno": 1645,
       "name_ar": "Canal TRO",
       "name_en": "Canal TRO",
       "country": "CO",
@@ -1207,7 +1118,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1215,7 +1126,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1223,7 +1134,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1231,7 +1142,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1239,7 +1150,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1247,17 +1158,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "CanalWomtv.co",
-      "code": "CAN-CO-024",
-      "index": 1563,
+      "code": "CAN-CO-023",
+      "index": 1551,
       "tvg_id": null,
-      "tvg_chno": 1663,
+      "tvg_chno": 1651,
       "name_ar": "Canal Womtv",
       "name_en": "Canal Womtv",
       "country": "CO",
@@ -1266,7 +1177,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1274,17 +1185,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "CanicaTV.co",
-      "code": "CAN-CO-025",
-      "index": 1572,
+      "code": "CAN-CO-024",
+      "index": 1560,
       "tvg_id": null,
-      "tvg_chno": 1672,
+      "tvg_chno": 1660,
       "name_ar": "Canica TV",
       "name_en": "Canica TV",
       "country": "CO",
@@ -1293,7 +1204,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1301,7 +1212,7 @@
           "quality": "240p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -1309,9 +1220,9 @@
     {
       "id": "CaracolHD2.co",
       "code": "CAR-CO-001",
-      "index": 1595,
+      "index": 1582,
       "tvg_id": null,
-      "tvg_chno": 1695,
+      "tvg_chno": 1682,
       "name_ar": "Caracol HD2",
       "name_en": "Caracol HD2",
       "country": "CO",
@@ -1320,7 +1231,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1328,7 +1239,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1336,7 +1247,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1344,7 +1255,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -1352,9 +1263,9 @@
     {
       "id": "CaracolInternacional.co",
       "code": "CAR-CO-002",
-      "index": 1596,
+      "index": 1583,
       "tvg_id": null,
-      "tvg_chno": 1696,
+      "tvg_chno": 1683,
       "name_ar": "Caracol Internacional",
       "name_en": "Caracol Internacional",
       "country": "CO",
@@ -1363,7 +1274,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1371,7 +1282,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1379,7 +1290,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1387,7 +1298,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1395,7 +1306,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1403,7 +1314,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1411,7 +1322,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1419,7 +1330,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1427,7 +1338,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1435,7 +1346,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -1443,9 +1354,9 @@
     {
       "id": "CaracolTV.co",
       "code": "CAR-CO-003",
-      "index": 1597,
+      "index": 1584,
       "tvg_id": null,
-      "tvg_chno": 1697,
+      "tvg_chno": 1684,
       "name_ar": "Caracol TV",
       "name_en": "Caracol TV",
       "country": "CO",
@@ -1454,23 +1365,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
-        {
-          "url": "http://38.190.100.202:8000/play/a09v/index.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        },
         {
           "url": "http://38.211.118.56:50002/play/a0gq/index.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1478,7 +1381,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1486,7 +1389,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1494,7 +1397,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1502,7 +1405,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1510,7 +1413,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1518,7 +1421,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1526,7 +1429,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1534,7 +1437,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1542,7 +1445,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1550,7 +1453,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1558,7 +1461,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1566,7 +1469,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1574,7 +1477,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1582,7 +1485,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1590,7 +1493,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1598,7 +1501,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1606,7 +1509,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1614,7 +1517,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1622,7 +1525,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1630,7 +1533,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1638,7 +1541,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1646,7 +1549,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1654,7 +1557,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1662,7 +1565,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1670,7 +1573,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1678,7 +1581,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1686,7 +1589,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1694,7 +1597,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1702,7 +1605,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1710,7 +1613,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1718,7 +1621,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1726,7 +1629,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1734,7 +1637,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1742,7 +1645,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1750,7 +1653,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1758,7 +1661,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1766,15 +1669,15 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": true
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": false
         },
         {
           "url": "http://200.122.223.13:55000/play/canal-caracol-banda-ku/index.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1782,7 +1685,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1790,7 +1693,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1798,7 +1701,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1806,7 +1709,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1814,7 +1717,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1822,7 +1725,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1830,7 +1733,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -1838,7 +1741,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -1846,9 +1749,9 @@
     {
       "id": "CitytvBogota.co",
       "code": "CIT-CO-001",
-      "index": 1905,
+      "index": 1893,
       "tvg_id": null,
-      "tvg_chno": 2005,
+      "tvg_chno": 1993,
       "name_ar": "Citytv Bogota",
       "name_en": "Citytv Bogota",
       "country": "CO",
@@ -1857,7 +1760,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1865,23 +1768,15 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
-        },
-        {
-          "url": "http://190.61.47.54:8000/play/a03l/index.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
         },
         {
           "url": "http://200.122.223.13:55000/play/city-tv-banda-ku/index.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -1889,9 +1784,9 @@
     {
       "id": "ClaroMusicaTV.co",
       "code": "CLA-CO-001",
-      "index": 1922,
+      "index": 1910,
       "tvg_id": null,
-      "tvg_chno": 2022,
+      "tvg_chno": 2010,
       "name_ar": "Claro Musica TV",
       "name_en": "Claro Musica TV",
       "country": "CO",
@@ -1900,7 +1795,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1908,7 +1803,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1916,7 +1811,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -1924,9 +1819,9 @@
     {
       "id": "CMBTelevision.co",
       "code": "CMB-CO-001",
-      "index": 1955,
+      "index": 1943,
       "tvg_id": null,
-      "tvg_chno": 2055,
+      "tvg_chno": 2043,
       "name_ar": "CMB Television",
       "name_en": "CMB Television",
       "country": "CO",
@@ -1935,7 +1830,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1943,7 +1838,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1951,7 +1846,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -1959,9 +1854,9 @@
     {
       "id": "CNCBugavision.co",
       "code": "CNC-CO-001",
-      "index": 1976,
+      "index": 1964,
       "tvg_id": null,
-      "tvg_chno": 2076,
+      "tvg_chno": 2064,
       "name_ar": "CNC Bugavision",
       "name_en": "CNC Bugavision",
       "country": "CO",
@@ -1970,7 +1865,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1978,7 +1873,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -1986,7 +1881,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -1994,9 +1889,9 @@
     {
       "id": "CNCMedellin.co",
       "code": "CNC-CO-002",
-      "index": 1978,
+      "index": 1966,
       "tvg_id": null,
-      "tvg_chno": 2078,
+      "tvg_chno": 2066,
       "name_ar": "CNC Medellin",
       "name_en": "CNC Medellin",
       "country": "CO",
@@ -2005,7 +1900,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2013,7 +1908,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -2021,7 +1916,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2029,9 +1924,9 @@
     {
       "id": "CNCPereira.co",
       "code": "CNC-CO-003",
-      "index": 1979,
+      "index": 1967,
       "tvg_id": null,
-      "tvg_chno": 2079,
+      "tvg_chno": 2067,
       "name_ar": "CNC Pereira",
       "name_en": "CNC Pereira",
       "country": "CO",
@@ -2040,7 +1935,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2048,7 +1943,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2056,9 +1951,9 @@
     {
       "id": "CNCSantanderdeQuilichao.co",
       "code": "CNC-CO-004",
-      "index": 1980,
+      "index": 1968,
       "tvg_id": null,
-      "tvg_chno": 2080,
+      "tvg_chno": 2068,
       "name_ar": "CNC Santander de Quilichao",
       "name_en": "CNC Santander de Quilichao",
       "country": "CO",
@@ -2067,7 +1962,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2075,7 +1970,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2083,7 +1978,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2091,9 +1986,9 @@
     {
       "id": "CNCTulua.co",
       "code": "CNC-CO-005",
-      "index": 1981,
+      "index": 1969,
       "tvg_id": null,
-      "tvg_chno": 2081,
+      "tvg_chno": 2069,
       "name_ar": "CNC Tulua",
       "name_en": "CNC Tulua",
       "country": "CO",
@@ -2102,7 +1997,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2110,7 +2005,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2118,9 +2013,9 @@
     {
       "id": "CNCValledupar.co",
       "code": "CNC-CO-006",
-      "index": 1982,
+      "index": 1970,
       "tvg_id": null,
-      "tvg_chno": 2082,
+      "tvg_chno": 2070,
       "name_ar": "CNC Valledupar",
       "name_en": "CNC Valledupar",
       "country": "CO",
@@ -2129,7 +2024,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2137,7 +2032,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2145,9 +2040,9 @@
     {
       "id": "Cosmovision.co",
       "code": "COS-CO-001",
-      "index": 2078,
+      "index": 2066,
       "tvg_id": null,
-      "tvg_chno": 2178,
+      "tvg_chno": 2166,
       "name_ar": "Cosmovision",
       "name_en": "Cosmovision",
       "country": "CO",
@@ -2156,7 +2051,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2164,7 +2059,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2172,9 +2067,9 @@
     {
       "id": "CristiaccionPlus.co",
       "code": "CRI-CO-001",
-      "index": 2109,
+      "index": 2096,
       "tvg_id": null,
-      "tvg_chno": 2209,
+      "tvg_chno": 2196,
       "name_ar": "Cristiaccion Plus",
       "name_en": "Cristiaccion Plus",
       "country": "CO",
@@ -2183,7 +2078,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2191,7 +2086,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2199,9 +2094,9 @@
     {
       "id": "Cristovision.co",
       "code": "CRI-CO-002",
-      "index": 2111,
+      "index": 2098,
       "tvg_id": null,
-      "tvg_chno": 2211,
+      "tvg_chno": 2198,
       "name_ar": "Cristovision",
       "name_en": "Cristovision",
       "country": "CO",
@@ -2210,7 +2105,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2218,7 +2113,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2226,15 +2121,7 @@
           "quality": "576i",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        },
-        {
-          "url": "http://186.148.196.82:8001/play/a0c3",
-          "quality": null,
-          "protocol": "unknown",
-          "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2242,9 +2129,9 @@
     {
       "id": "Eduvision.co",
       "code": "EDU-CO-001",
-      "index": 2556,
+      "index": 2543,
       "tvg_id": null,
-      "tvg_chno": 2656,
+      "tvg_chno": 2643,
       "name_ar": "Eduvision",
       "name_en": "Eduvision",
       "country": "CO",
@@ -2253,7 +2140,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2261,7 +2148,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2269,9 +2156,9 @@
     {
       "id": "ElCanalco.co",
       "code": "ELC-CO-001",
-      "index": 2576,
+      "index": 2563,
       "tvg_id": null,
-      "tvg_chno": 2676,
+      "tvg_chno": 2663,
       "name_ar": "ElCanal.co",
       "name_en": "ElCanal.co",
       "country": "CO",
@@ -2280,7 +2167,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2288,7 +2175,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2296,9 +2183,9 @@
     {
       "id": "ElMundodelCampo.co",
       "code": "ELM-CO-001",
-      "index": 2602,
+      "index": 2589,
       "tvg_id": null,
-      "tvg_chno": 2702,
+      "tvg_chno": 2689,
       "name_ar": "El Mundo del Campo",
       "name_en": "El Mundo del Campo",
       "country": "CO",
@@ -2307,7 +2194,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2315,7 +2202,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2323,44 +2210,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "EmisoraComunitaria1041FM.co",
-      "code": "EMI-CO-001",
-      "index": 2628,
-      "tvg_id": null,
-      "tvg_chno": 2728,
-      "name_ar": "Emisora Comunitaria 104.1 FM",
-      "name_en": "Emisora Comunitaria 104.1 FM",
-      "country": "CO",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://104florencia.co/wp-admin/admin-ajax.php?action=frp_hls_proxy&url=https://streamyes.alsolnet.com/comunitariafm/live/playlist.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "EnlaceTelevision.co",
       "code": "ENL-CO-001",
-      "index": 2648,
+      "index": 2635,
       "tvg_id": null,
-      "tvg_chno": 2748,
+      "tvg_chno": 2735,
       "name_ar": "Enlace Television",
       "name_en": "Enlace Television",
       "country": "CO",
@@ -2369,7 +2229,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2377,7 +2237,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2385,9 +2245,9 @@
     {
       "id": "Eureka.co",
       "code": "EUR-CO-001",
-      "index": 2738,
+      "index": 2724,
       "tvg_id": null,
-      "tvg_chno": 2838,
+      "tvg_chno": 2824,
       "name_ar": "Eureka",
       "name_en": "Eureka",
       "country": "CO",
@@ -2396,7 +2256,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2404,34 +2264,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "FiestaTV.co",
-      "code": "FIE-CO-001",
-      "index": 2859,
-      "tvg_id": null,
-      "tvg_chno": 2959,
-      "name_ar": "Fiesta TV",
-      "name_en": "Fiesta TV",
-      "country": "CO",
-      "language": "unknown",
-      "category": "music",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2439,9 +2272,9 @@
     {
       "id": "FrecuenciaFTV.co",
       "code": "FRE-CO-001",
-      "index": 2969,
+      "index": 2953,
       "tvg_id": null,
-      "tvg_chno": 3069,
+      "tvg_chno": 3053,
       "name_ar": "Frecuencia F TV",
       "name_en": "Frecuencia F TV",
       "country": "CO",
@@ -2450,7 +2283,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2458,44 +2291,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "HeliconiaRadioTV.co",
-      "code": "HEL-CO-001",
-      "index": 3302,
-      "tvg_id": null,
-      "tvg_chno": 3402,
-      "name_ar": "Heliconia Radio TV",
-      "name_en": "Heliconia Radio TV",
-      "country": "CO",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://eu1.servers10.com:8081/8178/index.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "HuilaTV.co",
       "code": "HUI-CO-001",
-      "index": 3460,
+      "index": 3446,
       "tvg_id": null,
-      "tvg_chno": 3560,
+      "tvg_chno": 3546,
       "name_ar": "Huila TV",
       "name_en": "Huila TV",
       "country": "CO",
@@ -2504,7 +2310,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2512,7 +2318,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2520,9 +2326,9 @@
     {
       "id": "KaluTV.co",
       "code": "KAL-CO-001",
-      "index": 3836,
+      "index": 3819,
       "tvg_id": null,
-      "tvg_chno": 3936,
+      "tvg_chno": 3919,
       "name_ar": "Kalu TV",
       "name_en": "Kalu TV",
       "country": "CO",
@@ -2531,7 +2337,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2539,69 +2345,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "LaHermandadSalsera.co",
-      "code": "LAH-CO-001",
-      "index": 4105,
-      "tvg_id": null,
-      "tvg_chno": 4205,
-      "name_ar": "La Hermandad Salsera",
-      "name_en": "La Hermandad Salsera",
-      "country": "CO",
-      "language": "unknown",
-      "category": "music",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "LaKalle.co",
-      "code": "LAK-CO-001",
-      "index": 4109,
-      "tvg_id": null,
-      "tvg_chno": 4209,
-      "name_ar": "La Kalle",
-      "name_en": "La Kalle",
-      "country": "CO",
-      "language": "unknown",
-      "category": "music",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": true,
-      "streams": [
-        {
-          "url": "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2609,9 +2353,9 @@
     {
       "id": "LaMoradaRadioTV.co",
       "code": "LAM-CO-001",
-      "index": 4120,
+      "index": 4101,
       "tvg_id": null,
-      "tvg_chno": 4220,
+      "tvg_chno": 4201,
       "name_ar": "La Morada Radio TV",
       "name_en": "La Morada Radio TV",
       "country": "CO",
@@ -2620,7 +2364,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2628,7 +2372,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2636,9 +2380,9 @@
     {
       "id": "MarsellaTV.co",
       "code": "MAR-CO-001",
-      "index": 4456,
+      "index": 4437,
       "tvg_id": null,
-      "tvg_chno": 4556,
+      "tvg_chno": 4537,
       "name_ar": "Marsella TV",
       "name_en": "Marsella TV",
       "country": "CO",
@@ -2647,7 +2391,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2655,7 +2399,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2663,9 +2407,9 @@
     {
       "id": "MasMusicaFM.co",
       "code": "MAS-CO-001",
-      "index": 4465,
+      "index": 4446,
       "tvg_id": null,
-      "tvg_chno": 4565,
+      "tvg_chno": 4546,
       "name_ar": "MasMusica FM",
       "name_en": "MasMusica FM",
       "country": "CO",
@@ -2674,7 +2418,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2682,7 +2426,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2690,34 +2434,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "MasNorteTV.co",
-      "code": "MAS-CO-002",
-      "index": 4467,
-      "tvg_id": null,
-      "tvg_chno": 4567,
-      "name_ar": "Mas Norte TV",
-      "name_en": "Mas Norte TV",
-      "country": "CO",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://live.arnoproducciones.com/hls/norte.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2725,9 +2442,9 @@
     {
       "id": "MCITelevision.co",
       "code": "MCI-CO-001",
-      "index": 4540,
+      "index": 4520,
       "tvg_id": null,
-      "tvg_chno": 4640,
+      "tvg_chno": 4620,
       "name_ar": "MCI Television",
       "name_en": "MCI Television",
       "country": "CO",
@@ -2736,7 +2453,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -2744,17 +2461,179 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "MemoriasdelCorazon.co",
+      "code": "MEM-CO-001",
+      "index": 4579,
+      "tvg_id": null,
+      "tvg_chno": 4679,
+      "name_ar": "Memorias del Corazon",
+      "name_en": "Memorias del Corazon",
+      "country": "CO",
+      "language": "unknown",
+      "category": "music",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://190.60.41.52:25000/play/a051/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "MemoriasTVClassic.co",
+      "code": "MEM-CO-002",
+      "index": 4580,
+      "tvg_id": null,
+      "tvg_chno": 4680,
+      "name_ar": "Memorias TV Classic",
+      "name_en": "Memorias TV Classic",
+      "country": "CO",
+      "language": "unknown",
+      "category": "music",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://190.60.41.52:25000/play/a050/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "MemoriasTVFilm.co",
+      "code": "MEM-CO-003",
+      "index": 4581,
+      "tvg_id": null,
+      "tvg_chno": 4681,
+      "name_ar": "Memorias TV Film",
+      "name_en": "Memorias TV Film",
+      "country": "CO",
+      "language": "unknown",
+      "category": "movies",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://190.60.41.52:25000/play/a052/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "MemoriasTVSeries.co",
+      "code": "MEM-CO-004",
+      "index": 4582,
+      "tvg_id": null,
+      "tvg_chno": 4682,
+      "name_ar": "Memorias TV Series",
+      "name_en": "Memorias TV Series",
+      "country": "CO",
+      "language": "unknown",
+      "category": "series",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "MemoriasTVToons.co",
+      "code": "MEM-CO-005",
+      "index": 4583,
+      "tvg_id": null,
+      "tvg_chno": 4683,
+      "name_ar": "Memorias TV Toons",
+      "name_en": "Memorias TV Toons",
+      "country": "CO",
+      "language": "unknown",
+      "category": "kids",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://190.60.41.52:25000/play/a054/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "MemoriasTVTropical.co",
+      "code": "MEM-CO-006",
+      "index": 4584,
+      "tvg_id": null,
+      "tvg_chno": 4684,
+      "name_ar": "Memorias TV Tropical",
+      "name_en": "Memorias TV Tropical",
+      "country": "CO",
+      "language": "unknown",
+      "category": "music",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://190.60.41.52:25000/play/a055/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "Momento24.co",
       "code": "MOM-CO-001",
-      "index": 4734,
+      "index": 4723,
       "tvg_id": null,
-      "tvg_chno": 4834,
+      "tvg_chno": 4823,
       "name_ar": "Momento24",
       "name_en": "Momento24",
       "country": "CO",
@@ -2763,7 +2642,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2771,44 +2650,17 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "NexoTV.co",
-      "code": "NEX-CO-001",
-      "index": 5122,
-      "tvg_id": null,
-      "tvg_chno": 5222,
-      "name_ar": "Nexo TV",
-      "name_en": "Nexo TV",
-      "country": "CO",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://vs20.live.opencaster.com/nexotv_7576198a/index.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "NoticiasRCN.co",
       "code": "NOT-CO-001",
-      "index": 5204,
+      "index": 5191,
       "tvg_id": null,
-      "tvg_chno": 5304,
+      "tvg_chno": 5291,
       "name_ar": "Noticias RCN",
       "name_en": "Noticias RCN",
       "country": "CO",
@@ -2817,7 +2669,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2825,7 +2677,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2833,9 +2685,9 @@
     {
       "id": "Noticiero90Minutos.co",
       "code": "NOT-CO-002",
-      "index": 5205,
+      "index": 5192,
       "tvg_id": null,
-      "tvg_chno": 5305,
+      "tvg_chno": 5292,
       "name_ar": "Noticiero 90 Minutos",
       "name_en": "Noticiero 90 Minutos",
       "country": "CO",
@@ -2844,7 +2696,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2852,7 +2704,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2860,9 +2712,9 @@
     {
       "id": "NSTV.co",
       "code": "NST-CO-001",
-      "index": 5260,
+      "index": 5247,
       "tvg_id": null,
-      "tvg_chno": 5360,
+      "tvg_chno": 5347,
       "name_ar": "NSTV",
       "name_en": "NSTV",
       "country": "CO",
@@ -2871,7 +2723,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2879,7 +2731,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2887,7 +2739,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -2895,9 +2747,9 @@
     {
       "id": "NTN24.co",
       "code": "NTN-CO-001",
-      "index": 5272,
+      "index": 5259,
       "tvg_id": null,
-      "tvg_chno": 5372,
+      "tvg_chno": 5359,
       "name_ar": "NTN24",
       "name_en": "NTN24",
       "country": "CO",
@@ -2906,7 +2758,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2914,7 +2766,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2922,7 +2774,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2930,7 +2782,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2938,7 +2790,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2946,7 +2798,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -2954,9 +2806,9 @@
     {
       "id": "NuestraTeleInternacional.co",
       "code": "NUE-CO-001",
-      "index": 5284,
+      "index": 5271,
       "tvg_id": null,
-      "tvg_chno": 5384,
+      "tvg_chno": 5371,
       "name_ar": "Nuestra Tele Internacional",
       "name_en": "Nuestra Tele Internacional",
       "country": "CO",
@@ -2965,7 +2817,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2973,7 +2825,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -2981,7 +2833,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2989,7 +2841,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -2997,7 +2849,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3005,9 +2857,9 @@
     {
       "id": "OasisTV.co",
       "code": "OAS-CO-001",
-      "index": 5310,
+      "index": 5297,
       "tvg_id": null,
-      "tvg_chno": 5410,
+      "tvg_chno": 5397,
       "name_ar": "Oasis TV",
       "name_en": "Oasis TV",
       "country": "CO",
@@ -3016,7 +2868,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3024,7 +2876,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3032,9 +2884,9 @@
     {
       "id": "OndambientalTV.co",
       "code": "OND-CO-001",
-      "index": 5400,
+      "index": 5390,
       "tvg_id": null,
-      "tvg_chno": 5500,
+      "tvg_chno": 5490,
       "name_ar": "Ondambiental TV",
       "name_en": "Ondambiental TV",
       "country": "CO",
@@ -3043,7 +2895,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -3051,7 +2903,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -3059,9 +2911,9 @@
     {
       "id": "OrigenChannel.co",
       "code": "ORI-CO-001",
-      "index": 5465,
+      "index": 5454,
       "tvg_id": null,
-      "tvg_chno": 5565,
+      "tvg_chno": 5554,
       "name_ar": "Origen Channel",
       "name_en": "Origen Channel",
       "country": "CO",
@@ -3070,25 +2922,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": true
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "PancheTelevision.co",
       "code": "PAN-CO-001",
-      "index": 5527,
+      "index": 5516,
       "tvg_id": null,
-      "tvg_chno": 5627,
+      "tvg_chno": 5616,
       "name_ar": "Panche Television",
       "name_en": "Panche Television",
       "country": "CO",
@@ -3097,7 +2949,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -3105,7 +2957,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -3113,9 +2965,9 @@
     {
       "id": "ParrandaVallenata.co",
       "code": "PAR-CO-001",
-      "index": 5558,
+      "index": 5546,
       "tvg_id": null,
-      "tvg_chno": 5658,
+      "tvg_chno": 5646,
       "name_ar": "Parranda Vallenata",
       "name_en": "Parranda Vallenata",
       "country": "CO",
@@ -3124,7 +2976,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3132,7 +2984,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3140,9 +2992,9 @@
     {
       "id": "RadiolaTV.co",
       "code": "RAD-CO-001",
-      "index": 6288,
+      "index": 6273,
       "tvg_id": null,
-      "tvg_chno": 6388,
+      "tvg_chno": 6373,
       "name_ar": "Radiola TV",
       "name_en": "Radiola TV",
       "country": "CO",
@@ -3151,7 +3003,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3159,7 +3011,34 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "Radionica.co",
+      "code": "RAD-CO-002",
+      "index": 6284,
+      "tvg_id": null,
+      "tvg_chno": 6384,
+      "name_ar": "Radionica",
+      "name_en": "Radionica",
+      "country": "CO",
+      "language": "unknown",
+      "category": "music",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3167,9 +3046,9 @@
     {
       "id": "RaizalTV.co",
       "code": "RAI-CO-001",
-      "index": 6396,
+      "index": 6381,
       "tvg_id": null,
-      "tvg_chno": 6496,
+      "tvg_chno": 6481,
       "name_ar": "Raizal TV",
       "name_en": "Raizal TV",
       "country": "CO",
@@ -3178,25 +3057,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "http://200.122.223.13:55000/play/raizal-tv-ses-6/index.m3u8",
+          "url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "RanchenatoTV.co",
       "code": "RAN-CO-001",
-      "index": 6419,
+      "index": 6404,
       "tvg_id": null,
-      "tvg_chno": 6519,
+      "tvg_chno": 6504,
       "name_ar": "Ranchenato TV",
       "name_en": "Ranchenato TV",
       "country": "CO",
@@ -3205,7 +3084,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3213,7 +3092,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3221,9 +3100,9 @@
     {
       "id": "RCNHD2.co",
       "code": "RCN-CO-001",
-      "index": 6444,
+      "index": 6429,
       "tvg_id": null,
-      "tvg_chno": 6544,
+      "tvg_chno": 6529,
       "name_ar": "RCN HD2",
       "name_en": "RCN HD2",
       "country": "CO",
@@ -3232,7 +3111,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3240,7 +3119,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3248,9 +3127,9 @@
     {
       "id": "RCNMas.co",
       "code": "RCN-CO-002",
-      "index": 6445,
+      "index": 6430,
       "tvg_id": null,
-      "tvg_chno": 6545,
+      "tvg_chno": 6530,
       "name_ar": "RCN Mas",
       "name_en": "RCN Mas",
       "country": "CO",
@@ -3259,7 +3138,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3267,7 +3146,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3275,7 +3154,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3283,7 +3162,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3291,7 +3170,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3299,7 +3178,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3307,7 +3186,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3315,7 +3194,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3323,9 +3202,9 @@
     {
       "id": "RCNNovelas.co",
       "code": "RCN-CO-003",
-      "index": 6446,
+      "index": 6431,
       "tvg_id": null,
-      "tvg_chno": 6546,
+      "tvg_chno": 6531,
       "name_ar": "RCN Novelas",
       "name_en": "RCN Novelas",
       "country": "CO",
@@ -3334,7 +3213,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3342,7 +3221,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3350,7 +3229,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3358,7 +3237,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3366,7 +3245,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3374,7 +3253,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3382,7 +3261,7 @@
           "quality": "480p",
           "protocol": "unknown",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3390,7 +3269,7 @@
           "quality": "480p",
           "protocol": "unknown",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3398,9 +3277,9 @@
     {
       "id": "Reyali.co",
       "code": "REY-CO-001",
-      "index": 6564,
+      "index": 6549,
       "tvg_id": null,
-      "tvg_chno": 6664,
+      "tvg_chno": 6649,
       "name_ar": "Reyali",
       "name_en": "Reyali",
       "country": "CO",
@@ -3409,7 +3288,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3417,7 +3296,7 @@
           "quality": "614p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3425,9 +3304,9 @@
     {
       "id": "RumbaTV.co",
       "code": "RUM-CO-001",
-      "index": 6780,
+      "index": 6765,
       "tvg_id": null,
-      "tvg_chno": 6880,
+      "tvg_chno": 6865,
       "name_ar": "Rumba TV",
       "name_en": "Rumba TV",
       "country": "CO",
@@ -3436,7 +3315,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3444,7 +3323,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3452,7 +3331,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3460,7 +3339,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3468,7 +3347,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3476,7 +3355,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3484,9 +3363,9 @@
     {
       "id": "SalsaGordaTelevision.co",
       "code": "SAL-CO-001",
-      "index": 6860,
+      "index": 6845,
       "tvg_id": null,
-      "tvg_chno": 6960,
+      "tvg_chno": 6945,
       "name_ar": "Salsa Gorda Television",
       "name_en": "Salsa Gorda Television",
       "country": "CO",
@@ -3495,7 +3374,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3503,7 +3382,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3511,9 +3390,9 @@
     {
       "id": "SalsaLatinaFM.co",
       "code": "SAL-CO-002",
-      "index": 6861,
+      "index": 6846,
       "tvg_id": null,
-      "tvg_chno": 6961,
+      "tvg_chno": 6946,
       "name_ar": "Salsa Latina FM",
       "name_en": "Salsa Latina FM",
       "country": "CO",
@@ -3522,7 +3401,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -3530,7 +3409,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -3538,9 +3417,9 @@
     {
       "id": "SantelTV.co",
       "code": "SAN-CO-001",
-      "index": 6914,
+      "index": 6898,
       "tvg_id": null,
-      "tvg_chno": 7014,
+      "tvg_chno": 6998,
       "name_ar": "Santel TV",
       "name_en": "Santel TV",
       "country": "CO",
@@ -3549,7 +3428,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3557,7 +3436,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3565,9 +3444,9 @@
     {
       "id": "SatelCanal4.co",
       "code": "SAT-CO-001",
-      "index": 6932,
+      "index": 6916,
       "tvg_id": null,
-      "tvg_chno": 7032,
+      "tvg_chno": 7016,
       "name_ar": "Satel Canal 4",
       "name_en": "Satel Canal 4",
       "country": "CO",
@@ -3576,25 +3455,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://server.asilivehd.com/live/canal4tv.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": true
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "SenalColombia.co",
       "code": "SEN-CO-001",
-      "index": 6996,
+      "index": 6980,
       "tvg_id": null,
-      "tvg_chno": 7096,
+      "tvg_chno": 7080,
       "name_ar": "Senal Colombia",
       "name_en": "Senal Colombia",
       "country": "CO",
@@ -3603,7 +3482,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3611,7 +3490,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3619,7 +3498,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3627,7 +3506,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3635,7 +3514,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3643,9 +3522,9 @@
     {
       "id": "SoonaTV.co",
       "code": "SOO-CO-001",
-      "index": 7238,
+      "index": 7223,
       "tvg_id": null,
-      "tvg_chno": 7338,
+      "tvg_chno": 7323,
       "name_ar": "Soona TV",
       "name_en": "Soona TV",
       "country": "CO",
@@ -3654,25 +3533,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": true
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "StreamForce360.co",
       "code": "STR-CO-001",
-      "index": 7413,
+      "index": 7398,
       "tvg_id": null,
-      "tvg_chno": 7513,
+      "tvg_chno": 7498,
       "name_ar": "StreamForce 360",
       "name_en": "StreamForce 360",
       "country": "CO",
@@ -3681,7 +3560,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3689,7 +3568,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3697,9 +3576,9 @@
     {
       "id": "SupermusicaTV.co",
       "code": "SUP-CO-001",
-      "index": 7468,
+      "index": 7453,
       "tvg_id": null,
-      "tvg_chno": 7568,
+      "tvg_chno": 7553,
       "name_ar": "Supermusica TV",
       "name_en": "Supermusica TV",
       "country": "CO",
@@ -3708,7 +3587,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3716,7 +3595,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3724,9 +3603,9 @@
     {
       "id": "SuramTV.co",
       "code": "SUR-CO-001",
-      "index": 7485,
+      "index": 7470,
       "tvg_id": null,
-      "tvg_chno": 7585,
+      "tvg_chno": 7570,
       "name_ar": "Suram TV",
       "name_en": "Suram TV",
       "country": "CO",
@@ -3735,7 +3614,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3743,7 +3622,34 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TDIColombia.co",
+      "code": "TDI-CO-001",
+      "index": 7628,
+      "tvg_id": null,
+      "tvg_chno": 7728,
+      "name_ar": "TDI Colombia",
+      "name_en": "TDI Colombia",
+      "country": "CO",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3751,9 +3657,9 @@
     {
       "id": "TeleAmiga.co",
       "code": "TEL-CO-001",
-      "index": 7680,
+      "index": 7663,
       "tvg_id": null,
-      "tvg_chno": 7780,
+      "tvg_chno": 7763,
       "name_ar": "Tele Amiga",
       "name_en": "Tele Amiga",
       "country": "CO",
@@ -3762,7 +3668,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -3770,7 +3676,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3778,7 +3684,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -3786,9 +3692,9 @@
     {
       "id": "TeleAndes.co",
       "code": "TEL-CO-002",
-      "index": 7681,
+      "index": 7664,
       "tvg_id": null,
-      "tvg_chno": 7781,
+      "tvg_chno": 7764,
       "name_ar": "TeleAndes",
       "name_en": "TeleAndes",
       "country": "CO",
@@ -3797,7 +3703,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3805,7 +3711,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3813,9 +3719,9 @@
     {
       "id": "Teleantioquia.co",
       "code": "TEL-CO-003",
-      "index": 7685,
+      "index": 7668,
       "tvg_id": null,
-      "tvg_chno": 7785,
+      "tvg_chno": 7768,
       "name_ar": "Teleantioquia",
       "name_en": "Teleantioquia",
       "country": "CO",
@@ -3824,7 +3730,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3832,7 +3738,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3840,7 +3746,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3848,7 +3754,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3856,7 +3762,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3864,7 +3770,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3872,7 +3778,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3880,7 +3786,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3888,7 +3794,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -3896,9 +3802,9 @@
     {
       "id": "TeleantioquiaPlus.co",
       "code": "TEL-CO-004",
-      "index": 7686,
+      "index": 7669,
       "tvg_id": null,
-      "tvg_chno": 7786,
+      "tvg_chno": 7769,
       "name_ar": "Teleantioquia Plus",
       "name_en": "Teleantioquia Plus",
       "country": "CO",
@@ -3907,7 +3813,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -3915,7 +3821,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -3923,9 +3829,9 @@
     {
       "id": "Telebolivar.co",
       "code": "TEL-CO-005",
-      "index": 7694,
+      "index": 7677,
       "tvg_id": null,
-      "tvg_chno": 7794,
+      "tvg_chno": 7777,
       "name_ar": "Telebolivar",
       "name_en": "Telebolivar",
       "country": "CO",
@@ -3934,7 +3840,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3942,7 +3848,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -3950,9 +3856,9 @@
     {
       "id": "Telecafe.co",
       "code": "TEL-CO-006",
-      "index": 7697,
+      "index": 7680,
       "tvg_id": null,
-      "tvg_chno": 7797,
+      "tvg_chno": 7780,
       "name_ar": "Telecafe",
       "name_en": "Telecafe",
       "country": "CO",
@@ -3961,7 +3867,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3969,7 +3875,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3977,7 +3883,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -3985,7 +3891,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -3993,7 +3899,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4001,7 +3907,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4009,7 +3915,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4017,9 +3923,9 @@
     {
       "id": "Telecaribe.co",
       "code": "TEL-CO-007",
-      "index": 7701,
+      "index": 7684,
       "tvg_id": null,
-      "tvg_chno": 7801,
+      "tvg_chno": 7784,
       "name_ar": "Telecaribe",
       "name_en": "Telecaribe",
       "country": "CO",
@@ -4028,7 +3934,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4036,7 +3942,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4044,7 +3950,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -4052,7 +3958,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -4060,7 +3966,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4068,7 +3974,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4076,9 +3982,9 @@
     {
       "id": "TelecaribePlus.co",
       "code": "TEL-CO-008",
-      "index": 7702,
+      "index": 7685,
       "tvg_id": null,
-      "tvg_chno": 7802,
+      "tvg_chno": 7785,
       "name_ar": "Telecaribe Plus",
       "name_en": "Telecaribe Plus",
       "country": "CO",
@@ -4087,7 +3993,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4095,7 +4001,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4103,9 +4009,9 @@
     {
       "id": "Teleislas.co",
       "code": "TEL-CO-009",
-      "index": 7747,
+      "index": 7730,
       "tvg_id": null,
-      "tvg_chno": 7847,
+      "tvg_chno": 7830,
       "name_ar": "Teleislas",
       "name_en": "Teleislas",
       "country": "CO",
@@ -4114,7 +4020,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4122,7 +4028,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -4130,7 +4036,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4138,7 +4044,7 @@
           "quality": "486p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4146,9 +4052,9 @@
     {
       "id": "Telemedellin.co",
       "code": "TEL-CO-010",
-      "index": 7766,
+      "index": 7750,
       "tvg_id": null,
-      "tvg_chno": 7866,
+      "tvg_chno": 7850,
       "name_ar": "Telemedellin",
       "name_en": "Telemedellin",
       "country": "CO",
@@ -4157,7 +4063,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4165,7 +4071,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -4173,7 +4079,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4181,9 +4087,9 @@
     {
       "id": "TeleMocoaCanal10.co",
       "code": "TEL-CO-011",
-      "index": 7776,
+      "index": 7760,
       "tvg_id": null,
-      "tvg_chno": 7876,
+      "tvg_chno": 7860,
       "name_ar": "Tele Mocoa Canal 10",
       "name_en": "Tele Mocoa Canal 10",
       "country": "CO",
@@ -4192,7 +4098,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4200,7 +4106,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4208,9 +4114,9 @@
     {
       "id": "TeleNostalgia.co",
       "code": "TEL-CO-012",
-      "index": 7791,
+      "index": 7776,
       "tvg_id": null,
-      "tvg_chno": 7891,
+      "tvg_chno": 7876,
       "name_ar": "TeleNostalgia",
       "name_en": "TeleNostalgia",
       "country": "CO",
@@ -4219,7 +4125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4227,7 +4133,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4235,7 +4141,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4243,7 +4149,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4251,9 +4157,9 @@
     {
       "id": "Telepacifico.co",
       "code": "TEL-CO-013",
-      "index": 7803,
+      "index": 7788,
       "tvg_id": null,
-      "tvg_chno": 7903,
+      "tvg_chno": 7888,
       "name_ar": "Telepacifico",
       "name_en": "Telepacifico",
       "country": "CO",
@@ -4262,7 +4168,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4270,7 +4176,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4278,7 +4184,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -4286,7 +4192,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4294,7 +4200,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4302,9 +4208,9 @@
     {
       "id": "Telepetroleo.co",
       "code": "TEL-CO-014",
-      "index": 7808,
+      "index": 7793,
       "tvg_id": null,
-      "tvg_chno": 7908,
+      "tvg_chno": 7893,
       "name_ar": "Telepetroleo",
       "name_en": "Telepetroleo",
       "country": "CO",
@@ -4313,7 +4219,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4321,7 +4227,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4329,9 +4235,9 @@
     {
       "id": "TeleQuindio.co",
       "code": "TEL-CO-015",
-      "index": 7815,
+      "index": 7800,
       "tvg_id": null,
-      "tvg_chno": 7915,
+      "tvg_chno": 7900,
       "name_ar": "TeleQuindio",
       "name_en": "TeleQuindio",
       "country": "CO",
@@ -4340,7 +4246,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4348,7 +4254,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4356,9 +4262,9 @@
     {
       "id": "Telesangil.co",
       "code": "TEL-CO-016",
-      "index": 7830,
+      "index": 7815,
       "tvg_id": null,
-      "tvg_chno": 7930,
+      "tvg_chno": 7915,
       "name_ar": "Telesangil",
       "name_en": "Telesangil",
       "country": "CO",
@@ -4367,7 +4273,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4375,17 +4281,44 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     },
     {
-      "id": "TeleSucre.co",
+      "id": "TeleSanJacinto.co",
       "code": "TEL-CO-017",
-      "index": 7838,
+      "index": 7816,
       "tvg_id": null,
-      "tvg_chno": 7938,
+      "tvg_chno": 7916,
+      "name_ar": "Tele San Jacinto",
+      "name_en": "Tele San Jacinto",
+      "country": "CO",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TeleSucre.co",
+      "code": "TEL-CO-018",
+      "index": 7824,
+      "tvg_id": null,
+      "tvg_chno": 7924,
       "name_ar": "TeleSucre",
       "name_en": "TeleSucre",
       "country": "CO",
@@ -4394,7 +4327,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4402,17 +4335,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "TeleVid.co",
-      "code": "TEL-CO-018",
-      "index": 7859,
+      "code": "TEL-CO-019",
+      "index": 7845,
       "tvg_id": null,
-      "tvg_chno": 7959,
+      "tvg_chno": 7945,
       "name_ar": "Tele Vid",
       "name_en": "Tele Vid",
       "country": "CO",
@@ -4421,7 +4354,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4429,7 +4362,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -4437,7 +4370,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4445,9 +4378,9 @@
     {
       "id": "TeveColombia.co",
       "code": "TEV-CO-001",
-      "index": 7918,
+      "index": 7903,
       "tvg_id": null,
-      "tvg_chno": 8018,
+      "tvg_chno": 8003,
       "name_ar": "TeveColombia",
       "name_en": "TeveColombia",
       "country": "CO",
@@ -4456,7 +4389,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4464,7 +4397,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4472,9 +4405,9 @@
     {
       "id": "Trece.co",
       "code": "TRE-CO-001",
-      "index": 8187,
+      "index": 8172,
       "tvg_id": null,
-      "tvg_chno": 8287,
+      "tvg_chno": 8272,
       "name_ar": "Trece",
       "name_en": "Trece",
       "country": "CO",
@@ -4483,7 +4416,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4491,7 +4424,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4499,7 +4432,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4507,9 +4440,9 @@
     {
       "id": "TuUniversoTV.co",
       "code": "TUU-CO-001",
-      "index": 8268,
+      "index": 8253,
       "tvg_id": null,
-      "tvg_chno": 8368,
+      "tvg_chno": 8353,
       "name_ar": "Tu Universo TV",
       "name_en": "Tu Universo TV",
       "country": "CO",
@@ -4518,7 +4451,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4526,7 +4459,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4534,9 +4467,9 @@
     {
       "id": "TV3LaPlata.co",
       "code": "TVL-CO-001",
-      "index": 8293,
+      "index": 8278,
       "tvg_id": null,
-      "tvg_chno": 8393,
+      "tvg_chno": 8378,
       "name_ar": "TV3 La Plata",
       "name_en": "TV3 La Plata",
       "country": "CO",
@@ -4545,7 +4478,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4553,7 +4486,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4561,9 +4494,9 @@
     {
       "id": "TVGolfoUraba.co",
       "code": "TVG-CO-001",
-      "index": 8468,
+      "index": 8454,
       "tvg_id": null,
-      "tvg_chno": 8568,
+      "tvg_chno": 8554,
       "name_ar": "TV Golfo Uraba",
       "name_en": "TV Golfo Uraba",
       "country": "CO",
@@ -4572,7 +4505,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4580,7 +4513,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4588,9 +4521,9 @@
     {
       "id": "TVGracia.co",
       "code": "TVG-CO-002",
-      "index": 8470,
+      "index": 8456,
       "tvg_id": null,
-      "tvg_chno": 8570,
+      "tvg_chno": 8556,
       "name_ar": "TVGracia",
       "name_en": "TVGracia",
       "country": "CO",
@@ -4599,15 +4532,42 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TVIpiales.co",
+      "code": "TVI-CO-001",
+      "index": 8471,
+      "tvg_id": null,
+      "tvg_chno": 8571,
+      "name_ar": "TV Ipiales",
+      "name_en": "TV Ipiales",
+      "country": "CO",
+      "language": "unknown",
+      "category": "religious",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://server.asilivehd.com/live/tvipiale.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4615,9 +4575,9 @@
     {
       "id": "TVNGlobal.co",
       "code": "TVN-CO-001",
-      "index": 8559,
+      "index": 8546,
       "tvg_id": null,
-      "tvg_chno": 8659,
+      "tvg_chno": 8646,
       "name_ar": "TVN Global",
       "name_en": "TVN Global",
       "country": "CO",
@@ -4626,7 +4586,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4634,7 +4594,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4642,9 +4602,9 @@
     {
       "id": "TVRivera.co",
       "code": "TVR-CO-001",
-      "index": 8646,
+      "index": 8633,
       "tvg_id": null,
-      "tvg_chno": 8746,
+      "tvg_chno": 8733,
       "name_ar": "TV Rivera",
       "name_en": "TV Rivera",
       "country": "CO",
@@ -4653,7 +4613,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4661,42 +4621,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://video.ejeserver.com/live/tvrivera.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "UltraCasanareTV.co",
-      "code": "ULT-CO-001",
-      "index": 8801,
-      "tvg_id": null,
-      "tvg_chno": 8901,
-      "name_ar": "Ultra Casanare TV",
-      "name_en": "Ultra Casanare TV",
-      "country": "CO",
-      "language": "unknown",
-      "category": "entertainment",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://eu1.servers10.com:8081/8072/index.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
@@ -4704,9 +4629,9 @@
     {
       "id": "UMCTV.co",
       "code": "UMC-CO-001",
-      "index": 8808,
+      "index": 8795,
       "tvg_id": null,
-      "tvg_chno": 8908,
+      "tvg_chno": 8895,
       "name_ar": "UMC TV",
       "name_en": "UMC TV",
       "country": "CO",
@@ -4715,7 +4640,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4723,7 +4648,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4731,9 +4656,9 @@
     {
       "id": "VeoTelevision.co",
       "code": "VEO-CO-001",
-      "index": 8945,
+      "index": 8932,
       "tvg_id": null,
-      "tvg_chno": 9045,
+      "tvg_chno": 9032,
       "name_ar": "Veo Television",
       "name_en": "Veo Television",
       "country": "CO",
@@ -4742,7 +4667,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4750,7 +4675,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4758,9 +4683,9 @@
     {
       "id": "WinPlusFutbol.co",
       "code": "WIN-CO-001",
-      "index": 9201,
+      "index": 9188,
       "tvg_id": null,
-      "tvg_chno": 9301,
+      "tvg_chno": 9288,
       "name_ar": "Win+ Futbol",
       "name_en": "Win+ Futbol",
       "country": "CO",
@@ -4769,7 +4694,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4777,7 +4702,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         }
       ]
@@ -4785,9 +4710,9 @@
     {
       "id": "WinSports.co",
       "code": "WIN-CO-002",
-      "index": 9202,
+      "index": 9189,
       "tvg_id": null,
-      "tvg_chno": 9302,
+      "tvg_chno": 9289,
       "name_ar": "Win Sports",
       "name_en": "Win Sports",
       "country": "CO",
@@ -4796,7 +4721,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-10T17:46:00.882235+00:00",
+      "last_checked": "2026-12-11T19:04:30.800589+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4804,7 +4729,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4812,7 +4737,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": true
         },
         {
@@ -4820,7 +4745,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         },
         {
@@ -4828,11 +4753,11 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-10T17:46:00.882235+00:00",
+          "last_checked": "2026-12-11T19:04:30.800589+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-10T17:46:00.882235+00:00"
+  "last_updated": "2026-12-11T19:04:30.800589+00:00"
 }
