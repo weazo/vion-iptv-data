@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "CI",
-  "total_channels": 15,
+  "total_channels": 16,
   "channels": [
     {
       "id": "7Info.ci",
       "code": "INF-CI-001",
-      "index": 131,
+      "index": 134,
       "tvg_id": null,
-      "tvg_chno": 231,
+      "tvg_chno": 234,
       "name_ar": "7 Info",
       "name_en": "7 Info",
       "country": "CI",
@@ -17,15 +17,23 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": true,
       "streams": [
+        {
+          "url": "https://stream.7info.net/live/7info/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
+          "is_working": false
+        },
         {
           "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +41,9 @@
     {
       "id": "A12TV.ci",
       "code": "ATV-CI-001",
-      "index": 160,
+      "index": 163,
       "tvg_id": null,
-      "tvg_chno": 260,
+      "tvg_chno": 263,
       "name_ar": "A12 TV",
       "name_en": "A12 TV",
       "country": "CI",
@@ -44,7 +52,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -52,7 +60,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -60,9 +68,9 @@
     {
       "id": "AfrocultureTV.ci",
       "code": "AFR-CI-001",
-      "index": 304,
+      "index": 307,
       "tvg_id": null,
-      "tvg_chno": 404,
+      "tvg_chno": 407,
       "name_ar": "Afroculture TV",
       "name_en": "Afroculture TV",
       "country": "CI",
@@ -71,7 +79,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +87,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +95,9 @@
     {
       "id": "AfroMagicChannel.ci",
       "code": "AFR-CI-002",
-      "index": 306,
+      "index": 309,
       "tvg_id": null,
-      "tvg_chno": 406,
+      "tvg_chno": 409,
       "name_ar": "Afro Magic Channel",
       "name_en": "Afro Magic Channel",
       "country": "CI",
@@ -98,7 +106,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -106,7 +114,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         },
         {
@@ -114,7 +122,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -122,9 +130,9 @@
     {
       "id": "BenieTV.ci",
       "code": "BEN-CI-001",
-      "index": 1026,
+      "index": 1035,
       "tvg_id": null,
-      "tvg_chno": 1126,
+      "tvg_chno": 1135,
       "name_ar": "Benie TV",
       "name_en": "Benie TV",
       "country": "CI",
@@ -133,7 +141,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": true,
       "streams": [
         {
@@ -141,7 +149,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": true
         }
       ]
@@ -149,9 +157,9 @@
     {
       "id": "ChampionTV.ci",
       "code": "CHA-CI-001",
-      "index": 1726,
+      "index": 1740,
       "tvg_id": null,
-      "tvg_chno": 1826,
+      "tvg_chno": 1840,
       "name_ar": "Champion TV",
       "name_en": "Champion TV",
       "country": "CI",
@@ -160,7 +168,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": true,
       "streams": [
         {
@@ -168,7 +176,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": true
         }
       ]
@@ -176,9 +184,9 @@
     {
       "id": "EcclesiaTV.ci",
       "code": "ECC-CI-001",
-      "index": 2516,
+      "index": 2537,
       "tvg_id": null,
-      "tvg_chno": 2616,
+      "tvg_chno": 2637,
       "name_ar": "Ecclesia TV",
       "name_en": "Ecclesia TV",
       "country": "CI",
@@ -187,7 +195,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -195,7 +203,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -203,9 +211,9 @@
     {
       "id": "ExploitsTV.ci",
       "code": "EXP-CI-001",
-      "index": 2758,
+      "index": 2780,
       "tvg_id": null,
-      "tvg_chno": 2858,
+      "tvg_chno": 2880,
       "name_ar": "Exploits TV",
       "name_en": "Exploits TV",
       "country": "CI",
@@ -214,7 +222,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -222,7 +230,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -230,9 +238,9 @@
     {
       "id": "GuideLoveTV.ci",
       "code": "GUI-CI-001",
-      "index": 3197,
+      "index": 3222,
       "tvg_id": null,
-      "tvg_chno": 3297,
+      "tvg_chno": 3322,
       "name_ar": "Guide Love TV",
       "name_en": "Guide Love TV",
       "country": "CI",
@@ -241,7 +249,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -249,7 +257,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -257,9 +265,9 @@
     {
       "id": "IvoireChannel.ci",
       "code": "IVO-CI-001",
-      "index": 3660,
+      "index": 3687,
       "tvg_id": null,
-      "tvg_chno": 3760,
+      "tvg_chno": 3787,
       "name_ar": "Ivoire Channel",
       "name_en": "Ivoire Channel",
       "country": "CI",
@@ -268,7 +276,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": true,
       "streams": [
         {
@@ -276,7 +284,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": true
         }
       ]
@@ -284,9 +292,9 @@
     {
       "id": "LMTVFrench.ci",
       "code": "LMT-CI-001",
-      "index": 4241,
+      "index": 4268,
       "tvg_id": null,
-      "tvg_chno": 4341,
+      "tvg_chno": 4368,
       "name_ar": "LM TV French",
       "name_en": "LM TV French",
       "country": "CI",
@@ -295,7 +303,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -303,7 +311,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -311,9 +319,9 @@
     {
       "id": "NovelaChannel.ci",
       "code": "NOV-CI-001",
-      "index": 5201,
+      "index": 5230,
       "tvg_id": null,
-      "tvg_chno": 5301,
+      "tvg_chno": 5330,
       "name_ar": "Novela Channel",
       "name_en": "Novela Channel",
       "country": "CI",
@@ -322,7 +330,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -330,7 +338,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -338,9 +346,9 @@
     {
       "id": "RefletTV.ci",
       "code": "REF-CI-001",
-      "index": 6485,
+      "index": 6531,
       "tvg_id": null,
-      "tvg_chno": 6585,
+      "tvg_chno": 6631,
       "name_ar": "Reflet TV",
       "name_en": "Reflet TV",
       "country": "CI",
@@ -349,7 +357,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -357,7 +365,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -365,9 +373,9 @@
     {
       "id": "RTI1.ci",
       "code": "RTI-CI-001",
-      "index": 6658,
+      "index": 6703,
       "tvg_id": null,
-      "tvg_chno": 6758,
+      "tvg_chno": 6803,
       "name_ar": "RTI 1",
       "name_en": "RTI 1",
       "country": "CI",
@@ -376,7 +384,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -384,7 +392,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         },
         {
@@ -392,7 +400,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
         }
       ]
@@ -400,9 +408,9 @@
     {
       "id": "SerieMax.ci",
       "code": "SER-CI-001",
-      "index": 6992,
+      "index": 7039,
       "tvg_id": null,
-      "tvg_chno": 7092,
+      "tvg_chno": 7139,
       "name_ar": "Serie Max",
       "name_en": "Serie Max",
       "country": "CI",
@@ -411,7 +419,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-12T17:47:59.173911+00:00",
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
       "is_working": false,
       "streams": [
         {
@@ -419,11 +427,38 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-12T17:47:59.173911+00:00",
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
           "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "TVAlBayane.ci",
+      "code": "TVA-CI-001",
+      "index": 8357,
+      "tvg_id": null,
+      "tvg_chno": 8457,
+      "name_ar": "TV Al Bayane",
+      "name_en": "TV Al Bayane",
+      "country": "CI",
+      "language": "unknown",
+      "category": "religious",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-13T17:05:18.590051+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://api.albayane.ci/streams/tv/playlist.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-13T17:05:18.590051+00:00",
+          "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-12T17:47:59.173911+00:00"
+  "last_updated": "2026-12-13T17:05:18.590051+00:00"
 }
