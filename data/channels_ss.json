@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "country": "SS",
+  "total_channels": 1,
+  "channels": [
+    {
+      "id": "SSBCTV.ss",
+      "code": "SSB-SS-001",
+      "index": 7402,
+      "tvg_id": null,
+      "tvg_chno": 7502,
+      "name_ar": "SSBC TV",
+      "name_en": "SSBC TV",
+      "country": "SS",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "is_working": true
+        }
+      ]
+    }
+  ],
+  "last_updated": "2026-12-16T14:02:33.279279+00:00"
+}
