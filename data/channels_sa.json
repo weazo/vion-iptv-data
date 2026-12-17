@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "country": "SA",
-  "total_channels": 60,
+  "total_channels": 64,
   "channels": [
     {
       "id": "316Channel.sa",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +52,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -60,9 +60,9 @@
     {
       "id": "Aflam.sa",
       "code": "AFL-SA-001",
-      "index": 292,
+      "index": 293,
       "tvg_id": null,
-      "tvg_chno": 392,
+      "tvg_chno": 393,
       "name_ar": "Aflam",
       "name_en": "Aflam",
       "country": "SA",
@@ -71,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +79,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +87,9 @@
     {
       "id": "AlAlamAlYawm.sa",
       "code": "ALA-SA-001",
-      "index": 361,
+      "index": 362,
       "tvg_id": null,
-      "tvg_chno": 461,
+      "tvg_chno": 462,
       "name_ar": "Al Alam Al Yawm",
       "name_en": "Al Alam Al Yawm",
       "country": "SA",
@@ -98,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,7 +106,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -125,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -133,7 +133,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -141,7 +141,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -160,7 +160,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -168,15 +168,23 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         },
         {
           "url": "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8",
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -195,7 +203,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -203,7 +211,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -211,7 +219,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -219,7 +227,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -238,7 +246,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -246,8 +254,16 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/18.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
@@ -265,15 +281,23 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        },
         {
           "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -281,7 +305,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -289,7 +313,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -297,7 +321,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -316,7 +340,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -324,7 +348,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -343,7 +367,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -351,7 +375,15 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/12.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -370,7 +402,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -378,15 +410,23 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         },
         {
           "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8",
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -394,7 +434,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -413,7 +453,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -421,7 +461,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -440,15 +480,23 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        },
         {
           "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -456,7 +504,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -464,7 +512,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -472,9 +520,9 @@
     {
       "id": "AlwesamTV.sa",
       "code": "ALW-SA-001",
-      "index": 514,
+      "index": 513,
       "tvg_id": null,
-      "tvg_chno": 614,
+      "tvg_chno": 613,
       "name_ar": "Alwesam TV",
       "name_en": "Alwesam TV",
       "country": "SA",
@@ -483,7 +531,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -491,7 +539,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -499,9 +547,9 @@
     {
       "id": "AsharqDiscovery.sa",
       "code": "ASH-SA-001",
-      "index": 751,
+      "index": 750,
       "tvg_id": null,
-      "tvg_chno": 851,
+      "tvg_chno": 850,
       "name_ar": "Asharq Discovery",
       "name_en": "Asharq Discovery",
       "country": "SA",
@@ -510,7 +558,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -518,7 +566,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -526,9 +574,9 @@
     {
       "id": "AsharqDocumentary.sa",
       "code": "ASH-SA-002",
-      "index": 752,
+      "index": 751,
       "tvg_id": null,
-      "tvg_chno": 852,
+      "tvg_chno": 851,
       "name_ar": "Asharq Documentary",
       "name_en": "Asharq Documentary",
       "country": "SA",
@@ -537,7 +585,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -545,7 +593,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -553,9 +601,9 @@
     {
       "id": "AsharqNews.sa",
       "code": "ASH-SA-003",
-      "index": 753,
+      "index": 752,
       "tvg_id": null,
-      "tvg_chno": 853,
+      "tvg_chno": 852,
       "name_ar": "Asharq News",
       "name_en": "Asharq News",
       "country": "SA",
@@ -564,7 +612,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -572,7 +620,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -580,7 +628,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -588,7 +636,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -596,7 +644,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -604,9 +652,9 @@
     {
       "id": "AsharqRadio.sa",
       "code": "ASH-SA-004",
-      "index": 754,
+      "index": 753,
       "tvg_id": null,
-      "tvg_chno": 854,
+      "tvg_chno": 853,
       "name_ar": "Asharq Radio",
       "name_en": "Asharq Radio",
       "country": "SA",
@@ -615,7 +663,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -623,7 +671,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -631,9 +679,9 @@
     {
       "id": "AtfalMawahebTV.sa",
       "code": "ATF-SA-001",
-      "index": 795,
+      "index": 794,
       "tvg_id": null,
-      "tvg_chno": 895,
+      "tvg_chno": 894,
       "name_ar": "Atfal & Mawaheb TV",
       "name_en": "Atfal & Mawaheb TV",
       "country": "SA",
@@ -642,7 +690,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -650,7 +698,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -658,7 +706,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -666,9 +714,9 @@
     {
       "id": "BabAlHara.sa",
       "code": "BAB-SA-001",
-      "index": 904,
+      "index": 903,
       "tvg_id": null,
-      "tvg_chno": 1004,
+      "tvg_chno": 1003,
       "name_ar": "Bab Al Hara",
       "name_en": "Bab Al Hara",
       "country": "SA",
@@ -677,7 +725,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -685,7 +733,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -704,7 +752,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -712,7 +760,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -720,9 +768,9 @@
     {
       "id": "DrPalTV.sa",
       "code": "DRP-SA-001",
-      "index": 2488,
+      "index": 2487,
       "tvg_id": null,
-      "tvg_chno": 2588,
+      "tvg_chno": 2587,
       "name_ar": "Dr Pal TV",
       "name_en": "Dr Pal TV",
       "country": "SA",
@@ -731,7 +779,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -739,7 +787,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -747,9 +795,9 @@
     {
       "id": "Fairuz.sa",
       "code": "FAI-SA-001",
-      "index": 2823,
+      "index": 2821,
       "tvg_id": null,
-      "tvg_chno": 2923,
+      "tvg_chno": 2921,
       "name_ar": "Fairuz",
       "name_en": "Fairuz",
       "country": "SA",
@@ -758,7 +806,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -766,7 +814,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -774,9 +822,9 @@
     {
       "id": "HolyQuranRadio.sa",
       "code": "HOL-SA-001",
-      "index": 3428,
+      "index": 3407,
       "tvg_id": null,
-      "tvg_chno": 3528,
+      "tvg_chno": 3507,
       "name_ar": "Holy Quran Radio",
       "name_en": "Holy Quran Radio",
       "country": "SA",
@@ -785,7 +833,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -793,17 +841,25 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "IqraaAfricaEurope.sa",
       "code": "IQR-SA-001",
-      "index": 3658,
+      "index": 3637,
       "tvg_id": null,
-      "tvg_chno": 3758,
+      "tvg_chno": 3737,
       "name_ar": "Iqraa Africa & Europe",
       "name_en": "Iqraa Africa & Europe",
       "country": "SA",
@@ -812,7 +868,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -820,7 +876,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -828,9 +884,9 @@
     {
       "id": "IqraaArabic.sa",
       "code": "IQR-SA-002",
-      "index": 3659,
+      "index": 3638,
       "tvg_id": null,
-      "tvg_chno": 3759,
+      "tvg_chno": 3738,
       "name_ar": "Iqraa Arabic",
       "name_en": "Iqraa Arabic",
       "country": "SA",
@@ -839,7 +895,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -847,7 +903,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -855,9 +911,9 @@
     {
       "id": "IqraaQuran.sa",
       "code": "IQR-SA-003",
-      "index": 3660,
+      "index": 3639,
       "tvg_id": null,
-      "tvg_chno": 3760,
+      "tvg_chno": 3739,
       "name_ar": "Iqraa Quran",
       "name_en": "Iqraa Quran",
       "country": "SA",
@@ -866,7 +922,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -874,7 +930,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -882,9 +938,9 @@
     {
       "id": "JeddahRadio.sa",
       "code": "JED-SA-001",
-      "index": 3755,
+      "index": 3738,
       "tvg_id": null,
-      "tvg_chno": 3855,
+      "tvg_chno": 3838,
       "name_ar": "Jeddah Radio",
       "name_en": "Jeddah Radio",
       "country": "SA",
@@ -893,7 +949,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -901,7 +957,123 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/15.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "KSASports1.sa",
+      "code": "KSA-SA-001",
+      "index": 4052,
+      "tvg_id": null,
+      "tvg_chno": 4152,
+      "name_ar": "KSA Sports 1",
+      "name_en": "KSA Sports 1",
+      "country": "SA",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "KSASports2.sa",
+      "code": "KSA-SA-002",
+      "index": 4053,
+      "tvg_id": null,
+      "tvg_chno": 4153,
+      "name_ar": "KSA Sports 2",
+      "name_en": "KSA Sports 2",
+      "country": "SA",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "KSASports3.sa",
+      "code": "KSA-SA-003",
+      "index": 4054,
+      "tvg_id": null,
+      "tvg_chno": 4154,
+      "name_ar": "KSA Sports 3",
+      "name_en": "KSA Sports 3",
+      "country": "SA",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "KSASports4.sa",
+      "code": "KSA-SA-004",
+      "index": 4055,
+      "tvg_id": null,
+      "tvg_chno": 4155,
+      "name_ar": "KSA Sports 4",
+      "name_en": "KSA Sports 4",
+      "country": "SA",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
+      "streams": [
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -909,9 +1081,9 @@
     {
       "id": "LBC.sa",
       "code": "LBC-SA-001",
-      "index": 4216,
+      "index": 4201,
       "tvg_id": null,
-      "tvg_chno": 4316,
+      "tvg_chno": 4301,
       "name_ar": "LBC",
       "name_en": "LBC",
       "country": "SA",
@@ -920,7 +1092,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -928,7 +1100,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -936,7 +1108,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -944,7 +1116,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -952,9 +1124,9 @@
     {
       "id": "MajidAlMohandis.sa",
       "code": "MAJ-SA-001",
-      "index": 4434,
+      "index": 4420,
       "tvg_id": null,
-      "tvg_chno": 4534,
+      "tvg_chno": 4520,
       "name_ar": "Majid Al Mohandis",
       "name_en": "Majid Al Mohandis",
       "country": "SA",
@@ -963,7 +1135,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -971,7 +1143,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -979,9 +1151,9 @@
     {
       "id": "MakkahTV.sa",
       "code": "MAK-SA-001",
-      "index": 4438,
+      "index": 4424,
       "tvg_id": null,
-      "tvg_chno": 4538,
+      "tvg_chno": 4524,
       "name_ar": "Makkah TV",
       "name_en": "Makkah TV",
       "country": "SA",
@@ -990,7 +1162,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -998,7 +1170,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -1006,7 +1178,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1014,9 +1186,9 @@
     {
       "id": "Maraya.sa",
       "code": "MAR-SA-001",
-      "index": 4475,
+      "index": 4461,
       "tvg_id": null,
-      "tvg_chno": 4575,
+      "tvg_chno": 4561,
       "name_ar": "Maraya",
       "name_en": "Maraya",
       "country": "SA",
@@ -1025,7 +1197,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1033,7 +1205,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1041,9 +1213,9 @@
     {
       "id": "MBCLoud.sa",
       "code": "MBC-SA-001",
-      "index": 4567,
+      "index": 4553,
       "tvg_id": null,
-      "tvg_chno": 4667,
+      "tvg_chno": 4653,
       "name_ar": "MBC Loud",
       "name_en": "MBC Loud",
       "country": "SA",
@@ -1052,7 +1224,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1060,7 +1232,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1068,9 +1240,9 @@
     {
       "id": "MBCMasrDrama.sa",
       "code": "MBC-SA-002",
-      "index": 4570,
+      "index": 4556,
       "tvg_id": null,
-      "tvg_chno": 4670,
+      "tvg_chno": 4656,
       "name_ar": "MBC Masr Drama",
       "name_en": "MBC Masr Drama",
       "country": "SA",
@@ -1079,7 +1251,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1087,7 +1259,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1095,9 +1267,9 @@
     {
       "id": "MBCMax.sa",
       "code": "MBC-SA-003",
-      "index": 4572,
+      "index": 4558,
       "tvg_id": null,
-      "tvg_chno": 4672,
+      "tvg_chno": 4658,
       "name_ar": "MBC Max",
       "name_en": "MBC Max",
       "country": "SA",
@@ -1106,7 +1278,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1114,7 +1286,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -1122,7 +1294,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1130,9 +1302,9 @@
     {
       "id": "MBCMood.sa",
       "code": "MBC-SA-004",
-      "index": 4573,
+      "index": 4559,
       "tvg_id": null,
-      "tvg_chno": 4673,
+      "tvg_chno": 4659,
       "name_ar": "MBC Mood",
       "name_en": "MBC Mood",
       "country": "SA",
@@ -1141,7 +1313,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1149,7 +1321,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -1157,7 +1329,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1165,9 +1337,9 @@
     {
       "id": "MohammedAbdo.sa",
       "code": "MOH-SA-001",
-      "index": 4776,
+      "index": 4762,
       "tvg_id": null,
-      "tvg_chno": 4876,
+      "tvg_chno": 4862,
       "name_ar": "Mohammed Abdo",
       "name_en": "Mohammed Abdo",
       "country": "SA",
@@ -1176,7 +1348,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1184,7 +1356,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1192,9 +1364,9 @@
     {
       "id": "MoviesAction.sa",
       "code": "MOV-SA-001",
-      "index": 4830,
+      "index": 4816,
       "tvg_id": null,
-      "tvg_chno": 4930,
+      "tvg_chno": 4916,
       "name_ar": "Movies Action",
       "name_en": "Movies Action",
       "country": "SA",
@@ -1203,7 +1375,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1211,7 +1383,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1219,9 +1391,9 @@
     {
       "id": "MoviesThriller.sa",
       "code": "MOV-SA-002",
-      "index": 4836,
+      "index": 4821,
       "tvg_id": null,
-      "tvg_chno": 4936,
+      "tvg_chno": 4921,
       "name_ar": "Movies Thriller",
       "name_en": "Movies Thriller",
       "country": "SA",
@@ -1230,7 +1402,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1238,7 +1410,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1246,9 +1418,9 @@
     {
       "id": "NidaeAlIslamRadio.sa",
       "code": "NID-SA-001",
-      "index": 5200,
+      "index": 5184,
       "tvg_id": null,
-      "tvg_chno": 5300,
+      "tvg_chno": 5284,
       "name_ar": "Nidae AlIslam Radio",
       "name_en": "Nidae AlIslam Radio",
       "country": "SA",
@@ -1257,15 +1429,23 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/14.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1273,9 +1453,9 @@
     {
       "id": "PanoramaFM.sa",
       "code": "PAN-SA-001",
-      "index": 5588,
+      "index": 5572,
       "tvg_id": null,
-      "tvg_chno": 5688,
+      "tvg_chno": 5672,
       "name_ar": "Panorama FM",
       "name_en": "Panorama FM",
       "country": "SA",
@@ -1284,7 +1464,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1292,7 +1472,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -1300,7 +1480,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1308,9 +1488,9 @@
     {
       "id": "RabehSaqer.sa",
       "code": "RAB-SA-001",
-      "index": 6274,
+      "index": 6256,
       "tvg_id": null,
-      "tvg_chno": 6374,
+      "tvg_chno": 6356,
       "name_ar": "Rabeh Saqer",
       "name_en": "Rabeh Saqer",
       "country": "SA",
@@ -1319,7 +1499,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1327,7 +1507,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1335,9 +1515,9 @@
     {
       "id": "RashidAlMajed.sa",
       "code": "RAS-SA-001",
-      "index": 6489,
+      "index": 6473,
       "tvg_id": null,
-      "tvg_chno": 6589,
+      "tvg_chno": 6573,
       "name_ar": "Rashid AlMajed",
       "name_en": "Rashid AlMajed",
       "country": "SA",
@@ -1346,7 +1526,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1354,7 +1534,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1362,9 +1542,9 @@
     {
       "id": "RotanaCinemaKSA.sa",
       "code": "ROT-SA-001",
-      "index": 6697,
+      "index": 6683,
       "tvg_id": null,
-      "tvg_chno": 6797,
+      "tvg_chno": 6783,
       "name_ar": "Rotana Cinema KSA",
       "name_en": "Rotana Cinema KSA",
       "country": "SA",
@@ -1373,7 +1553,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1381,7 +1561,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -1389,7 +1569,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1397,9 +1577,9 @@
     {
       "id": "RotanaClassic.sa",
       "code": "ROT-SA-002",
-      "index": 6698,
+      "index": 6684,
       "tvg_id": null,
-      "tvg_chno": 6798,
+      "tvg_chno": 6784,
       "name_ar": "Rotana Classic",
       "name_en": "Rotana Classic",
       "country": "SA",
@@ -1408,7 +1588,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1416,7 +1596,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -1424,7 +1604,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -1432,7 +1612,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1440,9 +1620,9 @@
     {
       "id": "RotanaClip.sa",
       "code": "ROT-SA-003",
-      "index": 6699,
+      "index": 6685,
       "tvg_id": null,
-      "tvg_chno": 6799,
+      "tvg_chno": 6785,
       "name_ar": "Rotana Clip",
       "name_en": "Rotana Clip",
       "country": "SA",
@@ -1451,7 +1631,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1459,7 +1639,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -1467,7 +1647,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1475,9 +1655,9 @@
     {
       "id": "RotanaComedy.sa",
       "code": "ROT-SA-004",
-      "index": 6700,
+      "index": 6686,
       "tvg_id": null,
-      "tvg_chno": 6800,
+      "tvg_chno": 6786,
       "name_ar": "Rotana Comedy",
       "name_en": "Rotana Comedy",
       "country": "SA",
@@ -1486,7 +1666,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1494,7 +1674,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1502,9 +1682,9 @@
     {
       "id": "RotanaDrama.sa",
       "code": "ROT-SA-005",
-      "index": 6701,
+      "index": 6687,
       "tvg_id": null,
-      "tvg_chno": 6801,
+      "tvg_chno": 6787,
       "name_ar": "Rotana Drama",
       "name_en": "Rotana Drama",
       "country": "SA",
@@ -1513,7 +1693,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1521,7 +1701,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1529,9 +1709,9 @@
     {
       "id": "RotanaFMKSA.sa",
       "code": "ROT-SA-006",
-      "index": 6702,
+      "index": 6688,
       "tvg_id": null,
-      "tvg_chno": 6802,
+      "tvg_chno": 6788,
       "name_ar": "Rotana FM KSA",
       "name_en": "Rotana FM KSA",
       "country": "SA",
@@ -1540,7 +1720,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1548,7 +1728,7 @@
           "quality": "720p",
           "protocol": "rtmp",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1556,9 +1736,9 @@
     {
       "id": "RotanaKhalijia.sa",
       "code": "ROT-SA-007",
-      "index": 6703,
+      "index": 6689,
       "tvg_id": null,
-      "tvg_chno": 6803,
+      "tvg_chno": 6789,
       "name_ar": "Rotana Khalijia",
       "name_en": "Rotana Khalijia",
       "country": "SA",
@@ -1567,7 +1747,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1575,7 +1755,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1583,9 +1763,9 @@
     {
       "id": "RotanaMusic.sa",
       "code": "ROT-SA-008",
-      "index": 6704,
+      "index": 6690,
       "tvg_id": null,
-      "tvg_chno": 6804,
+      "tvg_chno": 6790,
       "name_ar": "Rotana Music",
       "name_en": "Rotana Music",
       "country": "SA",
@@ -1594,7 +1774,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1602,7 +1782,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -1610,7 +1790,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1618,9 +1798,9 @@
     {
       "id": "SaudiaRadio.sa",
       "code": "SAU-SA-001",
-      "index": 6999,
+      "index": 6985,
       "tvg_id": null,
-      "tvg_chno": 7099,
+      "tvg_chno": 7085,
       "name_ar": "Saudia Radio",
       "name_en": "Saudia Radio",
       "country": "SA",
@@ -1629,7 +1809,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1637,17 +1817,25 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/11.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "SaudiThaqafiyaTV.sa",
       "code": "SAU-SA-002",
-      "index": 7000,
+      "index": 6986,
       "tvg_id": null,
-      "tvg_chno": 7100,
+      "tvg_chno": 7086,
       "name_ar": "Saudi Thaqafiya TV",
       "name_en": "Saudi Thaqafiya TV",
       "country": "SA",
@@ -1656,7 +1844,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1664,7 +1852,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1672,9 +1860,9 @@
     {
       "id": "SBC.sa",
       "code": "SBC-SA-001",
-      "index": 7006,
+      "index": 6992,
       "tvg_id": null,
-      "tvg_chno": 7106,
+      "tvg_chno": 7092,
       "name_ar": "SBC",
       "name_en": "SBC",
       "country": "SA",
@@ -1683,7 +1871,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1691,17 +1879,25 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "Tarab.sa",
       "code": "TAR-SA-001",
-      "index": 7674,
+      "index": 7661,
       "tvg_id": null,
-      "tvg_chno": 7774,
+      "tvg_chno": 7761,
       "name_ar": "Tarab",
       "name_en": "Tarab",
       "country": "SA",
@@ -1710,7 +1906,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1718,7 +1914,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1726,9 +1922,9 @@
     {
       "id": "ThikrayatTV.sa",
       "code": "THI-SA-001",
-      "index": 8086,
+      "index": 8072,
       "tvg_id": null,
-      "tvg_chno": 8186,
+      "tvg_chno": 8172,
       "name_ar": "Thikrayat TV",
       "name_en": "Thikrayat TV",
       "country": "SA",
@@ -1737,7 +1933,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1745,17 +1941,25 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "sbcsaudiarabia",
       "code": "SBC-SA-002",
-      "index": 10217,
+      "index": 10196,
       "tvg_id": null,
-      "tvg_chno": 10317,
+      "tvg_chno": 10296,
       "name_ar": "SBC Saudi Arabia",
       "name_en": "SBC Saudi Arabia",
       "country": "SA",
@@ -1764,7 +1968,7 @@
       "logo": "https://i.imgur.com/9JSQglj.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1772,7 +1976,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1780,9 +1984,9 @@
     {
       "id": "rotanaciip",
       "code": "ROT-SA-009",
-      "index": 10218,
+      "index": 10197,
       "tvg_id": null,
-      "tvg_chno": 10318,
+      "tvg_chno": 10297,
       "name_ar": "Rotana Ciip",
       "name_en": "Rotana Ciip",
       "country": "SA",
@@ -1791,7 +1995,7 @@
       "logo": "https://i.imgur.com/nhREk0o.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1799,7 +2003,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1807,9 +2011,9 @@
     {
       "id": "alhadathالعربية",
       "code": "ALH-SA-002",
-      "index": 10359,
+      "index": 10334,
       "tvg_id": null,
-      "tvg_chno": 10459,
+      "tvg_chno": 10434,
       "name_ar": "Al Hadath العربية",
       "name_en": "Al Hadath العربية",
       "country": "SA",
@@ -1818,7 +2022,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Al_Hadath_TV_logo_2023.svg",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1826,11 +2030,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-16T14:02:33.279279+00:00"
+  "last_updated": "2026-12-17T09:19:35.387738+00:00"
 }

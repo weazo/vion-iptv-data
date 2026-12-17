@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "country": "TR",
-  "total_channels": 181,
+  "total_channels": 146,
   "channels": [
     {
       "id": "4UTV.tr",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +33,9 @@
     {
       "id": "AfroturkTV.tr",
       "code": "AFR-TR-001",
-      "index": 311,
+      "index": 312,
       "tvg_id": null,
-      "tvg_chno": 411,
+      "tvg_chno": 412,
       "name_ar": "Afroturk TV",
       "name_en": "Afroturk TV",
       "country": "TR",
@@ -44,25 +44,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
+          "url": "https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "AHaber.tr",
       "code": "AHA-TR-001",
-      "index": 328,
+      "index": 329,
       "tvg_id": null,
-      "tvg_chno": 428,
+      "tvg_chno": 429,
       "name_ar": "A Haber",
       "name_en": "A Haber",
       "country": "TR",
@@ -71,25 +71,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "AksuTV.tr",
       "code": "AKS-TR-001",
-      "index": 354,
+      "index": 355,
       "tvg_id": null,
-      "tvg_chno": 454,
+      "tvg_chno": 455,
       "name_ar": "Aksu TV",
       "name_en": "Aksu TV",
       "country": "TR",
@@ -98,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,35 +106,8 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "AlanyaPostaTV.tr",
-      "code": "ALA-TR-001",
-      "index": 365,
-      "tvg_id": null,
-      "tvg_chno": 465,
-      "name_ar": "Alanya Posta TV",
-      "name_en": "Alanya Posta TV",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
@@ -152,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -160,7 +133,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -179,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -187,7 +160,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -195,7 +168,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -214,25 +187,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8",
-          "quality": "1080p",
+          "url": "https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8",
+          "quality": "720p",
           "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "priority": 2,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "AlZahraTVTurkic.tr",
       "code": "ALZ-TR-001",
-      "index": 520,
+      "index": 519,
       "tvg_id": null,
-      "tvg_chno": 620,
+      "tvg_chno": 619,
       "name_ar": "Al-Zahra TV Turkic",
       "name_en": "Al-Zahra TV Turkic",
       "country": "TR",
@@ -241,7 +214,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -249,7 +222,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -257,9 +230,9 @@
     {
       "id": "AnadoluNetTV.tr",
       "code": "ANA-TR-001",
-      "index": 570,
+      "index": 569,
       "tvg_id": null,
-      "tvg_chno": 670,
+      "tvg_chno": 669,
       "name_ar": "Anadolu Net TV",
       "name_en": "Anadolu Net TV",
       "country": "TR",
@@ -268,7 +241,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -276,7 +249,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -284,9 +257,9 @@
     {
       "id": "ANews.tr",
       "code": "ANE-TR-001",
-      "index": 584,
+      "index": 583,
       "tvg_id": null,
-      "tvg_chno": 684,
+      "tvg_chno": 683,
       "name_ar": "A News",
       "name_en": "A News",
       "country": "TR",
@@ -295,7 +268,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -303,7 +276,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -311,9 +284,9 @@
     {
       "id": "APara.tr",
       "code": "APA-TR-001",
-      "index": 675,
+      "index": 674,
       "tvg_id": null,
-      "tvg_chno": 775,
+      "tvg_chno": 774,
       "name_ar": "A Para",
       "name_en": "A Para",
       "country": "TR",
@@ -322,25 +295,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "ArasTV.tr",
       "code": "ARA-TR-001",
-      "index": 695,
+      "index": 694,
       "tvg_id": null,
-      "tvg_chno": 795,
+      "tvg_chno": 794,
       "name_ar": "Aras TV",
       "name_en": "Aras TV",
       "country": "TR",
@@ -349,7 +322,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -357,7 +330,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -365,9 +338,9 @@
     {
       "id": "ASpor.tr",
       "code": "ASP-TR-001",
-      "index": 775,
+      "index": 774,
       "tvg_id": null,
-      "tvg_chno": 875,
+      "tvg_chno": 874,
       "name_ar": "A Spor",
       "name_en": "A Spor",
       "country": "TR",
@@ -376,16 +349,16 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
@@ -403,7 +376,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -411,43 +384,8 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "ATVAvrupa.tr",
-      "code": "ATV-TR-002",
-      "index": 815,
-      "tvg_id": null,
-      "tvg_chno": 915,
-      "name_ar": "ATV Avrupa",
-      "name_en": "ATV Avrupa",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
@@ -465,23 +403,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
-        {
-          "url": "http://185.234.111.229:8000/play/a05u",
-          "quality": "1080p",
-          "protocol": "unknown",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
         {
           "url": "https://tv.ensonhaber.com/benguturk/benguturk.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -500,7 +430,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -508,16 +438,8 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
@@ -535,7 +457,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -543,7 +465,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -562,7 +484,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -570,7 +492,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -589,7 +511,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -597,23 +519,15 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
-          "url": "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8",
+          "url": "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "http://193.123.61.120:3000/kanal/bloomberght",
-          "quality": null,
-          "protocol": "unknown",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -632,7 +546,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -640,35 +554,8 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "BursaTV.tr",
-      "code": "BUR-TR-001",
-      "index": 1295,
-      "tvg_id": null,
-      "tvg_chno": 1395,
-      "name_ar": "Bursa TV",
-      "name_en": "Bursa TV",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
@@ -686,52 +573,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8",
-          "quality": "1080i",
+          "url": "https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8",
+          "quality": "720p",
           "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "CekmekoyTV.tr",
-      "code": "CEK-TR-001",
-      "index": 1725,
-      "tvg_id": null,
-      "tvg_chno": 1825,
-      "name_ar": "Cekmekoy TV",
-      "name_en": "Cekmekoy TV",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "priority": 2,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "CiftciTV.tr",
       "code": "CIF-TR-001",
-      "index": 1839,
+      "index": 1838,
       "tvg_id": null,
-      "tvg_chno": 1939,
+      "tvg_chno": 1938,
       "name_ar": "Ciftci TV",
       "name_en": "Ciftci TV",
       "country": "TR",
@@ -740,7 +600,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -748,7 +608,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -756,9 +616,9 @@
     {
       "id": "Cine1.tr",
       "code": "CIN-TR-001",
-      "index": 1842,
+      "index": 1841,
       "tvg_id": null,
-      "tvg_chno": 1942,
+      "tvg_chno": 1941,
       "name_ar": "Cine 1",
       "name_en": "Cine 1",
       "country": "TR",
@@ -767,7 +627,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -775,7 +635,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -783,9 +643,9 @@
     {
       "id": "CNBCe.tr",
       "code": "CNB-TR-001",
-      "index": 1989,
+      "index": 1988,
       "tvg_id": null,
-      "tvg_chno": 2089,
+      "tvg_chno": 2088,
       "name_ar": "CNBC-e",
       "name_en": "CNBC-e",
       "country": "TR",
@@ -794,25 +654,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "CNNTurk.tr",
       "code": "CNN-TR-001",
-      "index": 2020,
+      "index": 2019,
       "tvg_id": null,
-      "tvg_chno": 2120,
+      "tvg_chno": 2119,
       "name_ar": "CNN Turk",
       "name_en": "CNN Turk",
       "country": "TR",
@@ -821,7 +681,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -829,7 +689,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -837,9 +697,9 @@
     {
       "id": "DenizPostasiTV.tr",
       "code": "DEN-TR-001",
-      "index": 2318,
+      "index": 2317,
       "tvg_id": null,
-      "tvg_chno": 2418,
+      "tvg_chno": 2417,
       "name_ar": "Deniz Postasi TV",
       "name_en": "Deniz Postasi TV",
       "country": "TR",
@@ -848,7 +708,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -856,7 +716,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -864,9 +724,9 @@
     {
       "id": "DHA.tr",
       "code": "DHA-TR-001",
-      "index": 2351,
+      "index": 2350,
       "tvg_id": null,
-      "tvg_chno": 2451,
+      "tvg_chno": 2450,
       "name_ar": "DHA",
       "name_en": "DHA",
       "country": "TR",
@@ -875,7 +735,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -883,7 +743,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -891,9 +751,9 @@
     {
       "id": "DiyanetTV.tr",
       "code": "DIY-TR-001",
-      "index": 2404,
+      "index": 2403,
       "tvg_id": null,
-      "tvg_chno": 2504,
+      "tvg_chno": 2503,
       "name_ar": "Diyanet TV",
       "name_en": "Diyanet TV",
       "country": "TR",
@@ -902,7 +762,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -910,7 +770,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -918,9 +778,9 @@
     {
       "id": "DiyarTV.tr",
       "code": "DIY-TR-002",
-      "index": 2405,
+      "index": 2404,
       "tvg_id": null,
-      "tvg_chno": 2505,
+      "tvg_chno": 2504,
       "name_ar": "Diyar TV",
       "name_en": "Diyar TV",
       "country": "TR",
@@ -929,7 +789,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -937,7 +797,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -945,9 +805,9 @@
     {
       "id": "DostTV.tr",
       "code": "DOS-TR-001",
-      "index": 2466,
+      "index": 2465,
       "tvg_id": null,
-      "tvg_chno": 2566,
+      "tvg_chno": 2565,
       "name_ar": "Dost TV",
       "name_en": "Dost TV",
       "country": "TR",
@@ -956,7 +816,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -964,7 +824,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -972,9 +832,9 @@
     {
       "id": "DreamTurk.tr",
       "code": "DRE-TR-001",
-      "index": 2478,
+      "index": 2477,
       "tvg_id": null,
-      "tvg_chno": 2578,
+      "tvg_chno": 2577,
       "name_ar": "Dream Turk",
       "name_en": "Dream Turk",
       "country": "TR",
@@ -983,7 +843,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -991,7 +851,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -999,9 +859,9 @@
     {
       "id": "EdessaTV.tr",
       "code": "EDE-TR-001",
-      "index": 2575,
+      "index": 2574,
       "tvg_id": null,
-      "tvg_chno": 2675,
+      "tvg_chno": 2674,
       "name_ar": "Edessa TV",
       "name_en": "Edessa TV",
       "country": "TR",
@@ -1010,7 +870,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1018,7 +878,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1026,9 +886,9 @@
     {
       "id": "Ekoturk.tr",
       "code": "EKO-TR-001",
-      "index": 2588,
+      "index": 2587,
       "tvg_id": null,
-      "tvg_chno": 2688,
+      "tvg_chno": 2687,
       "name_ar": "Ekoturk",
       "name_en": "Ekoturk",
       "country": "TR",
@@ -1037,7 +897,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1045,7 +905,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1053,9 +913,9 @@
     {
       "id": "ElsharqTV.tr",
       "code": "ELS-TR-001",
-      "index": 2638,
+      "index": 2636,
       "tvg_id": null,
-      "tvg_chno": 2738,
+      "tvg_chno": 2736,
       "name_ar": "Elsharq TV",
       "name_en": "Elsharq TV",
       "country": "TR",
@@ -1064,7 +924,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1072,7 +932,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1080,9 +940,9 @@
     {
       "id": "ERTV.tr",
       "code": "ERT-TR-001",
-      "index": 2709,
+      "index": 2708,
       "tvg_id": null,
-      "tvg_chno": 2809,
+      "tvg_chno": 2808,
       "name_ar": "ERTV",
       "name_en": "ERTV",
       "country": "TR",
@@ -1091,7 +951,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1099,44 +959,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "ErzurumWebTV.tr",
-      "code": "ERZ-TR-001",
-      "index": 2711,
-      "tvg_id": null,
-      "tvg_chno": 2811,
-      "name_ar": "Erzurum Web TV",
-      "name_en": "Erzurum Web TV",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "ETVKayseri.tr",
       "code": "ETV-TR-001",
-      "index": 2752,
+      "index": 2750,
       "tvg_id": null,
-      "tvg_chno": 2852,
+      "tvg_chno": 2850,
       "name_ar": "ETV Kayseri",
       "name_en": "ETV Kayseri",
       "country": "TR",
@@ -1145,7 +978,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1153,7 +986,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1161,9 +994,9 @@
     {
       "id": "ETVManisa.tr",
       "code": "ETV-TR-002",
-      "index": 2754,
+      "index": 2752,
       "tvg_id": null,
-      "tvg_chno": 2854,
+      "tvg_chno": 2852,
       "name_ar": "ETV Manisa",
       "name_en": "ETV Manisa",
       "country": "TR",
@@ -1172,25 +1005,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8",
+          "url": "https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "EuroD.tr",
       "code": "EUR-TR-001",
-      "index": 2767,
+      "index": 2765,
       "tvg_id": null,
-      "tvg_chno": 2867,
+      "tvg_chno": 2865,
       "name_ar": "Euro D",
       "name_en": "Euro D",
       "country": "TR",
@@ -1199,7 +1032,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1207,7 +1040,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1215,9 +1048,9 @@
     {
       "id": "EuroStar.tr",
       "code": "EUR-TR-002",
-      "index": 2786,
+      "index": 2784,
       "tvg_id": null,
-      "tvg_chno": 2886,
+      "tvg_chno": 2884,
       "name_ar": "EuroStar",
       "name_en": "EuroStar",
       "country": "TR",
@@ -1226,7 +1059,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1234,7 +1067,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1242,9 +1075,9 @@
     {
       "id": "FBTV.tr",
       "code": "FBT-TR-001",
-      "index": 2867,
+      "index": 2865,
       "tvg_id": null,
-      "tvg_chno": 2967,
+      "tvg_chno": 2965,
       "name_ar": "FB TV",
       "name_en": "FB TV",
       "country": "TR",
@@ -1253,7 +1086,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1261,7 +1094,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1269,9 +1102,9 @@
     {
       "id": "FinansTurkTV.tr",
       "code": "FIN-TR-001",
-      "index": 2919,
+      "index": 2917,
       "tvg_id": null,
-      "tvg_chno": 3019,
+      "tvg_chno": 3017,
       "name_ar": "Finans Turk TV",
       "name_en": "Finans Turk TV",
       "country": "TR",
@@ -1280,7 +1113,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1288,7 +1121,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1296,9 +1129,9 @@
     {
       "id": "FlashHaberTV.tr",
       "code": "FLA-TR-001",
-      "index": 2931,
+      "index": 2929,
       "tvg_id": null,
-      "tvg_chno": 3031,
+      "tvg_chno": 3029,
       "name_ar": "Flash Haber TV",
       "name_en": "Flash Haber TV",
       "country": "TR",
@@ -1307,7 +1140,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1315,7 +1148,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1323,9 +1156,9 @@
     {
       "id": "FortunaTV.tr",
       "code": "FOR-TR-001",
-      "index": 2972,
+      "index": 2970,
       "tvg_id": null,
-      "tvg_chno": 3072,
+      "tvg_chno": 3070,
       "name_ar": "Fortuna TV",
       "name_en": "Fortuna TV",
       "country": "TR",
@@ -1334,7 +1167,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1342,25 +1175,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "FX.tr",
       "code": "FXX-TR-001",
-      "index": 3038,
+      "index": 3037,
       "tvg_id": null,
-      "tvg_chno": 3138,
+      "tvg_chno": 3137,
       "name_ar": "FX",
       "name_en": "FX",
       "country": "TR",
@@ -1369,7 +1194,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1377,528 +1202,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEM24B.tr",
-      "code": "GEM-TR-001",
-      "index": 3080,
-      "tvg_id": null,
-      "tvg_chno": 3180,
-      "name_ar": "GEM 24B",
-      "name_en": "GEM 24B",
-      "country": "TR",
-      "language": "unknown",
-      "category": "music",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMBollywood.tr",
-      "code": "GEM-TR-002",
-      "index": 3081,
-      "tvg_id": null,
-      "tvg_chno": 3181,
-      "name_ar": "GEM Bollywood",
-      "name_en": "GEM Bollywood",
-      "country": "TR",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMClassic.tr",
-      "code": "GEM-TR-003",
-      "index": 3082,
-      "tvg_id": null,
-      "tvg_chno": 3182,
-      "name_ar": "GEM Classic",
-      "name_en": "GEM Classic",
-      "country": "TR",
-      "language": "unknown",
-      "category": "classic",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMComedy.tr",
-      "code": "GEM-TR-004",
-      "index": 3083,
-      "tvg_id": null,
-      "tvg_chno": 3183,
-      "name_ar": "GEM Comedy",
-      "name_en": "GEM Comedy",
-      "country": "TR",
-      "language": "unknown",
-      "category": "comedy",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMDrama.tr",
-      "code": "GEM-TR-005",
-      "index": 3084,
-      "tvg_id": null,
-      "tvg_chno": 3184,
-      "name_ar": "GEM Drama",
-      "name_en": "GEM Drama",
-      "country": "TR",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMEntertainment.tr",
-      "code": "GEM-TR-006",
-      "index": 3085,
-      "tvg_id": null,
-      "tvg_chno": 3185,
-      "name_ar": "GEM Entertainment",
-      "name_en": "GEM Entertainment",
-      "country": "TR",
-      "language": "unknown",
-      "category": "entertainment",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMFilm.tr",
-      "code": "GEM-TR-007",
-      "index": 3086,
-      "tvg_id": null,
-      "tvg_chno": 3186,
-      "name_ar": "GEM Film",
-      "name_en": "GEM Film",
-      "country": "TR",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMFit.tr",
-      "code": "GEM-TR-008",
-      "index": 3087,
-      "tvg_id": null,
-      "tvg_chno": 3187,
-      "name_ar": "GEM Fit",
-      "name_en": "GEM Fit",
-      "country": "TR",
-      "language": "unknown",
-      "category": "sports",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMFood.tr",
-      "code": "GEM-TR-009",
-      "index": 3088,
-      "tvg_id": null,
-      "tvg_chno": 3188,
-      "name_ar": "GEM Food",
-      "name_en": "GEM Food",
-      "country": "TR",
-      "language": "unknown",
-      "category": "cooking",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMJunior.tr",
-      "code": "GEM-TR-010",
-      "index": 3089,
-      "tvg_id": null,
-      "tvg_chno": 3189,
-      "name_ar": "GEM Junior",
-      "name_en": "GEM Junior",
-      "country": "TR",
-      "language": "unknown",
-      "category": "kids",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMKids.tr",
-      "code": "GEM-TR-011",
-      "index": 3090,
-      "tvg_id": null,
-      "tvg_chno": 3190,
-      "name_ar": "GEM Kids",
-      "name_en": "GEM Kids",
-      "country": "TR",
-      "language": "unknown",
-      "category": "kids",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMLife.tr",
-      "code": "GEM-TR-012",
-      "index": 3091,
-      "tvg_id": null,
-      "tvg_chno": 3191,
-      "name_ar": "GEM Life",
-      "name_en": "GEM Life",
-      "country": "TR",
-      "language": "unknown",
-      "category": "lifestyle",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMMifa.tr",
-      "code": "GEM-TR-013",
-      "index": 3092,
-      "tvg_id": null,
-      "tvg_chno": 3192,
-      "name_ar": "GEM Mifa",
-      "name_en": "GEM Mifa",
-      "country": "TR",
-      "language": "unknown",
-      "category": "music",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMNature.tr",
-      "code": "GEM-TR-014",
-      "index": 3093,
-      "tvg_id": null,
-      "tvg_chno": 3193,
-      "name_ar": "GEM Nature",
-      "name_en": "GEM Nature",
-      "country": "TR",
-      "language": "unknown",
-      "category": "documentary",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMOnyx.tr",
-      "code": "GEM-TR-015",
-      "index": 3094,
-      "tvg_id": null,
-      "tvg_chno": 3194,
-      "name_ar": "GEM Onyx",
-      "name_en": "GEM Onyx",
-      "country": "TR",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMPixel.tr",
-      "code": "GEM-TR-016",
-      "index": 3095,
-      "tvg_id": null,
-      "tvg_chno": 3195,
-      "name_ar": "GEM Pixel",
-      "name_en": "GEM Pixel",
-      "country": "TR",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://ca-rt.onetv.app/gempixel/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMRiver.tr",
-      "code": "GEM-TR-017",
-      "index": 3096,
-      "tvg_id": null,
-      "tvg_chno": 3196,
-      "name_ar": "GEM River",
-      "name_en": "GEM River",
-      "country": "TR",
-      "language": "unknown",
-      "category": "entertainment",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMRubix.tr",
-      "code": "GEM-TR-018",
-      "index": 3097,
-      "tvg_id": null,
-      "tvg_chno": 3197,
-      "name_ar": "GEM Rubix",
-      "name_en": "GEM Rubix",
-      "country": "TR",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GEMSeriesPlus.tr",
-      "code": "GEM-TR-019",
-      "index": 3098,
-      "tvg_id": null,
-      "tvg_chno": 3198,
-      "name_ar": "GEM Series +",
-      "name_en": "GEM Series +",
-      "country": "TR",
-      "language": "unknown",
-      "category": "series",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -1906,9 +1210,9 @@
     {
       "id": "GrandCinema.tr",
       "code": "GRA-TR-001",
-      "index": 3206,
+      "index": 3186,
       "tvg_id": null,
-      "tvg_chno": 3306,
+      "tvg_chno": 3286,
       "name_ar": "Grand Cinema",
       "name_en": "Grand Cinema",
       "country": "TR",
@@ -1917,7 +1221,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -1925,7 +1229,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -1933,9 +1237,9 @@
     {
       "id": "GuneydoguTV.tr",
       "code": "GUN-TR-001",
-      "index": 3258,
+      "index": 3238,
       "tvg_id": null,
-      "tvg_chno": 3358,
+      "tvg_chno": 3338,
       "name_ar": "Guneydogu TV",
       "name_en": "Guneydogu TV",
       "country": "TR",
@@ -1944,52 +1248,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8",
+          "url": "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "GZT.tr",
-      "code": "GZT-TR-001",
-      "index": 3266,
-      "tvg_id": null,
-      "tvg_chno": 3366,
-      "name_ar": "GZT",
-      "name_en": "GZT",
-      "country": "TR",
-      "language": "unknown",
-      "category": "documentary",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "Haber61TV.tr",
       "code": "HAB-TR-001",
-      "index": 3269,
+      "index": 3248,
       "tvg_id": null,
-      "tvg_chno": 3369,
+      "tvg_chno": 3348,
       "name_ar": "Haber61 TV",
       "name_en": "Haber61 TV",
       "country": "TR",
@@ -1998,7 +1275,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2006,7 +1283,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -2014,7 +1291,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2022,9 +1299,9 @@
     {
       "id": "HaberGlobal.tr",
       "code": "HAB-TR-002",
-      "index": 3270,
+      "index": 3249,
       "tvg_id": null,
-      "tvg_chno": 3370,
+      "tvg_chno": 3349,
       "name_ar": "Haber Global",
       "name_en": "Haber Global",
       "country": "TR",
@@ -2033,7 +1310,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2041,7 +1318,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2049,9 +1326,9 @@
     {
       "id": "HaberturkTV.tr",
       "code": "HAB-TR-003",
-      "index": 3271,
+      "index": 3250,
       "tvg_id": null,
-      "tvg_chno": 3371,
+      "tvg_chno": 3350,
       "name_ar": "Haberturk TV",
       "name_en": "Haberturk TV",
       "country": "TR",
@@ -2060,7 +1337,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2068,7 +1345,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2076,9 +1353,9 @@
     {
       "id": "HalkTV.tr",
       "code": "HAL-TR-001",
-      "index": 3282,
+      "index": 3261,
       "tvg_id": null,
-      "tvg_chno": 3382,
+      "tvg_chno": 3361,
       "name_ar": "Halk TV",
       "name_en": "Halk TV",
       "country": "TR",
@@ -2087,7 +1364,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2095,7 +1372,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2103,9 +1380,9 @@
     {
       "id": "HTSporTV.tr",
       "code": "HTS-TR-001",
-      "index": 3475,
+      "index": 3454,
       "tvg_id": null,
-      "tvg_chno": 3575,
+      "tvg_chno": 3554,
       "name_ar": "HTSpor TV",
       "name_en": "HTSpor TV",
       "country": "TR",
@@ -2114,7 +1391,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2122,7 +1399,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2130,9 +1407,9 @@
     {
       "id": "HunatTV.tr",
       "code": "HUN-TR-001",
-      "index": 3505,
+      "index": 3484,
       "tvg_id": null,
-      "tvg_chno": 3605,
+      "tvg_chno": 3584,
       "name_ar": "Hunat TV",
       "name_en": "Hunat TV",
       "country": "TR",
@@ -2141,7 +1418,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2149,25 +1426,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8",
-          "quality": "480p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "IcelTV.tr",
       "code": "ICE-TR-001",
-      "index": 3531,
+      "index": 3510,
       "tvg_id": null,
-      "tvg_chno": 3631,
+      "tvg_chno": 3610,
       "name_ar": "Icel TV",
       "name_en": "Icel TV",
       "country": "TR",
@@ -2176,25 +1445,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8",
-          "quality": "720p",
+          "url": "https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8",
+          "quality": "1080p",
           "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "priority": 1,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "IlkeTV.tr",
       "code": "ILK-TR-001",
-      "index": 3562,
+      "index": 3541,
       "tvg_id": null,
-      "tvg_chno": 3662,
+      "tvg_chno": 3641,
       "name_ar": "Ilke TV",
       "name_en": "Ilke TV",
       "country": "TR",
@@ -2203,7 +1472,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2211,7 +1480,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2219,9 +1488,9 @@
     {
       "id": "Kanal12.tr",
       "code": "KAN-TR-001",
-      "index": 3879,
+      "index": 3862,
       "tvg_id": null,
-      "tvg_chno": 3979,
+      "tvg_chno": 3962,
       "name_ar": "Kanal 12",
       "name_en": "Kanal 12",
       "country": "TR",
@@ -2230,7 +1499,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2238,7 +1507,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2246,9 +1515,9 @@
     {
       "id": "Kanal15.tr",
       "code": "KAN-TR-002",
-      "index": 3881,
+      "index": 3864,
       "tvg_id": null,
-      "tvg_chno": 3981,
+      "tvg_chno": 3964,
       "name_ar": "Kanal 15",
       "name_en": "Kanal 15",
       "country": "TR",
@@ -2257,7 +1526,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2265,7 +1534,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2273,9 +1542,9 @@
     {
       "id": "Kanal23.tr",
       "code": "KAN-TR-003",
-      "index": 3882,
+      "index": 3865,
       "tvg_id": null,
-      "tvg_chno": 3982,
+      "tvg_chno": 3965,
       "name_ar": "Kanal 23",
       "name_en": "Kanal 23",
       "country": "TR",
@@ -2284,7 +1553,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2292,7 +1561,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -2300,7 +1569,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2308,9 +1577,9 @@
     {
       "id": "Kanal26.tr",
       "code": "KAN-TR-004",
-      "index": 3883,
+      "index": 3866,
       "tvg_id": null,
-      "tvg_chno": 3983,
+      "tvg_chno": 3966,
       "name_ar": "Kanal 26",
       "name_en": "Kanal 26",
       "country": "TR",
@@ -2319,7 +1588,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2327,68 +1596,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
-      "id": "Kanal3.tr",
-      "code": "KAN-TR-005",
-      "index": 3884,
-      "tvg_id": null,
-      "tvg_chno": 3984,
-      "name_ar": "Kanal 3",
-      "name_en": "Kanal 3",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
       "id": "Kanal32.tr",
-      "code": "KAN-TR-006",
-      "index": 3885,
+      "code": "KAN-TR-005",
+      "index": 3867,
       "tvg_id": null,
-      "tvg_chno": 3985,
+      "tvg_chno": 3967,
       "name_ar": "Kanal 32",
       "name_en": "Kanal 32",
       "country": "TR",
@@ -2397,79 +1615,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8",
+          "url": "https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "Kanal33.tr",
-      "code": "KAN-TR-007",
-      "index": 3886,
-      "tvg_id": null,
-      "tvg_chno": 3986,
-      "name_ar": "Kanal 33",
-      "name_en": "Kanal 33",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "Kanal34.tr",
-      "code": "KAN-TR-008",
-      "index": 3887,
-      "tvg_id": null,
-      "tvg_chno": 3987,
-      "name_ar": "Kanal 34",
-      "name_en": "Kanal 34",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "Kanal58.tr",
-      "code": "KAN-TR-009",
-      "index": 3890,
+      "code": "KAN-TR-006",
+      "index": 3870,
       "tvg_id": null,
-      "tvg_chno": 3990,
+      "tvg_chno": 3970,
       "name_ar": "Kanal 58",
       "name_en": "Kanal 58",
       "country": "TR",
@@ -2478,7 +1642,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2486,17 +1650,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "Kanal7.tr",
-      "code": "KAN-TR-010",
-      "index": 3892,
+      "code": "KAN-TR-007",
+      "index": 3872,
       "tvg_id": null,
-      "tvg_chno": 3992,
+      "tvg_chno": 3972,
       "name_ar": "Kanal 7",
       "name_en": "Kanal 7",
       "country": "TR",
@@ -2505,7 +1669,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2513,25 +1677,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "Kanal7Avrupa.tr",
-      "code": "KAN-TR-011",
-      "index": 3893,
+      "code": "KAN-TR-008",
+      "index": 3873,
       "tvg_id": null,
-      "tvg_chno": 3993,
+      "tvg_chno": 3973,
       "name_ar": "Kanal 7 Avrupa",
       "name_en": "Kanal 7 Avrupa",
       "country": "TR",
@@ -2540,7 +1696,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2548,17 +1704,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KanalDDrama.tr",
-      "code": "KAN-TR-012",
-      "index": 3898,
+      "code": "KAN-TR-009",
+      "index": 3878,
       "tvg_id": null,
-      "tvg_chno": 3998,
+      "tvg_chno": 3978,
       "name_ar": "Kanal D Drama",
       "name_en": "Kanal D Drama",
       "country": "TR",
@@ -2567,7 +1723,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2575,31 +1731,15 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD.stream/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD_principal_SRT/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         },
         {
           "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -2607,17 +1747,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "KanalFirat.tr",
-      "code": "KAN-TR-013",
-      "index": 3899,
+      "code": "KAN-TR-010",
+      "index": 3879,
       "tvg_id": null,
-      "tvg_chno": 3999,
+      "tvg_chno": 3979,
       "name_ar": "Kanal Firat",
       "name_en": "Kanal Firat",
       "country": "TR",
@@ -2626,7 +1766,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2634,17 +1774,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "KanalV.tr",
-      "code": "KAN-TR-014",
-      "index": 3903,
+      "code": "KAN-TR-011",
+      "index": 3883,
       "tvg_id": null,
-      "tvg_chno": 4003,
+      "tvg_chno": 3983,
       "name_ar": "Kanal V",
       "name_en": "Kanal V",
       "country": "TR",
@@ -2653,7 +1793,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2661,7 +1801,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2669,9 +1809,9 @@
     {
       "id": "KayiTV.tr",
       "code": "KAY-TR-001",
-      "index": 3932,
+      "index": 3912,
       "tvg_id": null,
-      "tvg_chno": 4032,
+      "tvg_chno": 4012,
       "name_ar": "Kayi TV",
       "name_en": "Kayi TV",
       "country": "TR",
@@ -2680,7 +1820,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2688,7 +1828,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2696,9 +1836,9 @@
     {
       "id": "KayTV.tr",
       "code": "KAY-TR-002",
-      "index": 3933,
+      "index": 3913,
       "tvg_id": null,
-      "tvg_chno": 4033,
+      "tvg_chno": 4013,
       "name_ar": "Kay TV",
       "name_en": "Kay TV",
       "country": "TR",
@@ -2707,7 +1847,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2715,7 +1855,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2723,9 +1863,9 @@
     {
       "id": "KentTurk.tr",
       "code": "KEN-TR-001",
-      "index": 3952,
+      "index": 3932,
       "tvg_id": null,
-      "tvg_chno": 4052,
+      "tvg_chno": 4032,
       "name_ar": "Kent Turk",
       "name_en": "Kent Turk",
       "country": "TR",
@@ -2734,7 +1874,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2742,25 +1882,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://live.artidijitalmedya.com/artidijital_38kenttv/38kenttv/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "KocaeliTV.tr",
       "code": "KOC-TR-001",
-      "index": 4035,
+      "index": 4015,
       "tvg_id": null,
-      "tvg_chno": 4135,
+      "tvg_chno": 4115,
       "name_ar": "Kocaeli TV",
       "name_en": "Kocaeli TV",
       "country": "TR",
@@ -2769,7 +1901,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2777,7 +1909,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2785,9 +1917,9 @@
     {
       "id": "KonyaOlayTV.tr",
       "code": "KON-TR-001",
-      "index": 4054,
+      "index": 4034,
       "tvg_id": null,
-      "tvg_chno": 4154,
+      "tvg_chno": 4134,
       "name_ar": "Konya Olay TV",
       "name_en": "Konya Olay TV",
       "country": "TR",
@@ -2796,7 +1928,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2804,7 +1936,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2812,9 +1944,9 @@
     {
       "id": "KralPopTV.tr",
       "code": "KRA-TR-001",
-      "index": 4065,
+      "index": 4045,
       "tvg_id": null,
-      "tvg_chno": 4165,
+      "tvg_chno": 4145,
       "name_ar": "Kral Pop TV",
       "name_en": "Kral Pop TV",
       "country": "TR",
@@ -2823,15 +1955,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
-          "url": "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8",
+          "url": "https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2839,9 +1971,9 @@
     {
       "id": "KRT.tr",
       "code": "KRT-TR-001",
-      "index": 4071,
+      "index": 4051,
       "tvg_id": null,
-      "tvg_chno": 4171,
+      "tvg_chno": 4151,
       "name_ar": "KRT",
       "name_en": "KRT",
       "country": "TR",
@@ -2850,7 +1982,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2858,7 +1990,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2866,9 +1998,9 @@
     {
       "id": "LalegulTV.tr",
       "code": "LAL-TR-001",
-      "index": 4150,
+      "index": 4135,
       "tvg_id": null,
-      "tvg_chno": 4250,
+      "tvg_chno": 4235,
       "name_ar": "Lalegul TV",
       "name_en": "Lalegul TV",
       "country": "TR",
@@ -2877,7 +2009,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2885,33 +2017,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "http://lalegultv.netmedya.net/hls/lalegultv.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "http://lalegultv.netmedya.net/lalegul-tv/lalegultv.stream/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "LineTV.tr",
       "code": "LIN-TR-001",
-      "index": 4273,
+      "index": 4258,
       "tvg_id": null,
-      "tvg_chno": 4373,
+      "tvg_chno": 4358,
       "name_ar": "Line TV",
       "name_en": "Line TV",
       "country": "TR",
@@ -2920,25 +2036,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8",
+          "url": "https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "LuysTV.tr",
       "code": "LUY-TR-001",
-      "index": 4372,
+      "index": 4358,
       "tvg_id": null,
-      "tvg_chno": 4472,
+      "tvg_chno": 4458,
       "name_ar": "Luys TV",
       "name_en": "Luys TV",
       "country": "TR",
@@ -2947,7 +2063,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2955,7 +2071,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2963,9 +2079,9 @@
     {
       "id": "MaviKaradenizTV.tr",
       "code": "MAV-TR-001",
-      "index": 4531,
+      "index": 4517,
       "tvg_id": null,
-      "tvg_chno": 4631,
+      "tvg_chno": 4617,
       "name_ar": "MaviKaradeniz TV",
       "name_en": "MaviKaradeniz TV",
       "country": "TR",
@@ -2974,7 +2090,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -2982,7 +2098,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -2990,9 +2106,9 @@
     {
       "id": "MedMuzik.tr",
       "code": "MED-TR-001",
-      "index": 4613,
+      "index": 4599,
       "tvg_id": null,
-      "tvg_chno": 4713,
+      "tvg_chno": 4699,
       "name_ar": "Med Muzik",
       "name_en": "Med Muzik",
       "country": "TR",
@@ -3001,7 +2117,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3009,7 +2125,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3017,9 +2133,9 @@
     {
       "id": "MekameleenTV.tr",
       "code": "MEK-TR-001",
-      "index": 4635,
+      "index": 4621,
       "tvg_id": null,
-      "tvg_chno": 4735,
+      "tvg_chno": 4721,
       "name_ar": "Mekameleen TV",
       "name_en": "Mekameleen TV",
       "country": "TR",
@@ -3028,7 +2144,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3036,7 +2152,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3044,9 +2160,9 @@
     {
       "id": "MeltemTV.tr",
       "code": "MEL-TR-001",
-      "index": 4639,
+      "index": 4625,
       "tvg_id": null,
-      "tvg_chno": 4739,
+      "tvg_chno": 4725,
       "name_ar": "Meltem TV",
       "name_en": "Meltem TV",
       "country": "TR",
@@ -3055,7 +2171,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3063,7 +2179,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3071,9 +2187,9 @@
     {
       "id": "MercanTV.tr",
       "code": "MER-TR-001",
-      "index": 4647,
+      "index": 4633,
       "tvg_id": null,
-      "tvg_chno": 4747,
+      "tvg_chno": 4733,
       "name_ar": "Mercan TV",
       "name_en": "Mercan TV",
       "country": "TR",
@@ -3082,7 +2198,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3090,7 +2206,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3098,9 +2214,9 @@
     {
       "id": "MinikaCocuk.tr",
       "code": "MIN-TR-001",
-      "index": 4717,
+      "index": 4703,
       "tvg_id": null,
-      "tvg_chno": 4817,
+      "tvg_chno": 4803,
       "name_ar": "Minika Cocuk",
       "name_en": "Minika Cocuk",
       "country": "TR",
@@ -3109,33 +2225,33 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         },
         {
           "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "MinikaGo.tr",
       "code": "MIN-TR-002",
-      "index": 4718,
+      "index": 4704,
       "tvg_id": null,
-      "tvg_chno": 4818,
+      "tvg_chno": 4804,
       "name_ar": "Minika Go",
       "name_en": "Minika Go",
       "country": "TR",
@@ -3144,33 +2260,33 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         },
         {
           "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "MojTV.tr",
       "code": "MOJ-TR-001",
-      "index": 4779,
+      "index": 4765,
       "tvg_id": null,
-      "tvg_chno": 4879,
+      "tvg_chno": 4865,
       "name_ar": "Moj TV",
       "name_en": "Moj TV",
       "country": "TR",
@@ -3179,7 +2295,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3187,44 +2303,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "MovieSmartTurk.tr",
-      "code": "MOV-TR-001",
-      "index": 4831,
-      "tvg_id": null,
-      "tvg_chno": 4931,
-      "name_ar": "MovieSmart Turk",
-      "name_en": "MovieSmart Turk",
-      "country": "TR",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174",
-          "quality": "576p",
-          "protocol": "unknown",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "MTurkTV.tr",
       "code": "MTU-TR-001",
-      "index": 4876,
+      "index": 4861,
       "tvg_id": null,
-      "tvg_chno": 4976,
+      "tvg_chno": 4961,
       "name_ar": "MTurk TV",
       "name_en": "MTurk TV",
       "country": "TR",
@@ -3233,60 +2322,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "NaturalTV.tr",
-      "code": "NAT-TR-001",
-      "index": 5037,
-      "tvg_id": null,
-      "tvg_chno": 5137,
-      "name_ar": "Natural TV",
-      "name_en": "Natural TV",
-      "country": "TR",
-      "language": "unknown",
-      "category": "culture",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8",
+          "url": "https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "NOW.tr",
       "code": "NOW-TR-001",
-      "index": 5280,
+      "index": 5264,
       "tvg_id": null,
-      "tvg_chno": 5380,
+      "tvg_chno": 5364,
       "name_ar": "NOW",
       "name_en": "NOW",
       "country": "TR",
@@ -3295,7 +2349,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3303,7 +2357,15 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
+        },
+        {
+          "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -3311,7 +2373,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3319,9 +2381,9 @@
     {
       "id": "Number1Ask.tr",
       "code": "NUM-TR-001",
-      "index": 5338,
+      "index": 5322,
       "tvg_id": null,
-      "tvg_chno": 5438,
+      "tvg_chno": 5422,
       "name_ar": "Number 1 Ask",
       "name_en": "Number 1 Ask",
       "country": "TR",
@@ -3330,7 +2392,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3338,7 +2400,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3346,9 +2408,9 @@
     {
       "id": "Number1Damar.tr",
       "code": "NUM-TR-002",
-      "index": 5339,
+      "index": 5323,
       "tvg_id": null,
-      "tvg_chno": 5439,
+      "tvg_chno": 5423,
       "name_ar": "Number 1 Damar",
       "name_en": "Number 1 Damar",
       "country": "TR",
@@ -3357,7 +2419,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3365,7 +2427,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3373,9 +2435,9 @@
     {
       "id": "Number1Dance.tr",
       "code": "NUM-TR-003",
-      "index": 5340,
+      "index": 5324,
       "tvg_id": null,
-      "tvg_chno": 5440,
+      "tvg_chno": 5424,
       "name_ar": "Number 1 Dance",
       "name_en": "Number 1 Dance",
       "country": "TR",
@@ -3384,7 +2446,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3392,7 +2454,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3400,9 +2462,9 @@
     {
       "id": "Number1TV.tr",
       "code": "NUM-TR-004",
-      "index": 5341,
+      "index": 5325,
       "tvg_id": null,
-      "tvg_chno": 5441,
+      "tvg_chno": 5425,
       "name_ar": "Number 1 TV",
       "name_en": "Number 1 TV",
       "country": "TR",
@@ -3411,7 +2473,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3419,25 +2481,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://mn-nl.mncdn.com/blutv_nr12/live.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "OBBTV.tr",
       "code": "OBB-TR-001",
-      "index": 5360,
+      "index": 5344,
       "tvg_id": null,
-      "tvg_chno": 5460,
+      "tvg_chno": 5444,
       "name_ar": "OBB TV",
       "name_en": "OBB TV",
       "country": "TR",
@@ -3446,7 +2500,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3454,7 +2508,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3462,9 +2516,9 @@
     {
       "id": "On4TV.tr",
       "code": "ONT-TR-001",
-      "index": 5446,
+      "index": 5430,
       "tvg_id": null,
-      "tvg_chno": 5546,
+      "tvg_chno": 5530,
       "name_ar": "On4 TV",
       "name_en": "On4 TV",
       "country": "TR",
@@ -3473,23 +2527,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
-        {
-          "url": "https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
         {
           "url": "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3497,9 +2543,9 @@
     {
       "id": "PatiTV.tr",
       "code": "PAT-TR-001",
-      "index": 5621,
+      "index": 5605,
       "tvg_id": null,
-      "tvg_chno": 5721,
+      "tvg_chno": 5705,
       "name_ar": "Pati TV",
       "name_en": "Pati TV",
       "country": "TR",
@@ -3508,7 +2554,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3516,7 +2562,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3524,9 +2570,9 @@
     {
       "id": "PowerDance.tr",
       "code": "POW-TR-001",
-      "index": 6075,
+      "index": 6059,
       "tvg_id": null,
-      "tvg_chno": 6175,
+      "tvg_chno": 6159,
       "name_ar": "Power Dance",
       "name_en": "Power Dance",
       "country": "TR",
@@ -3535,7 +2581,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3543,7 +2589,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3551,9 +2597,9 @@
     {
       "id": "PowerLove.tr",
       "code": "POW-TR-002",
-      "index": 6078,
+      "index": 6062,
       "tvg_id": null,
-      "tvg_chno": 6178,
+      "tvg_chno": 6162,
       "name_ar": "Power Love",
       "name_en": "Power Love",
       "country": "TR",
@@ -3562,7 +2608,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3570,7 +2616,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3578,9 +2624,9 @@
     {
       "id": "PowerTurkAkustik.tr",
       "code": "POW-TR-003",
-      "index": 6081,
+      "index": 6065,
       "tvg_id": null,
-      "tvg_chno": 6181,
+      "tvg_chno": 6165,
       "name_ar": "PowerTurk Akustik",
       "name_en": "PowerTurk Akustik",
       "country": "TR",
@@ -3589,7 +2635,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3597,7 +2643,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3605,9 +2651,9 @@
     {
       "id": "PowerTurkSlow.tr",
       "code": "POW-TR-004",
-      "index": 6082,
+      "index": 6066,
       "tvg_id": null,
-      "tvg_chno": 6182,
+      "tvg_chno": 6166,
       "name_ar": "PowerTurk Slow",
       "name_en": "PowerTurk Slow",
       "country": "TR",
@@ -3616,7 +2662,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3624,7 +2670,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3632,9 +2678,9 @@
     {
       "id": "PowerTurkTaptaze.tr",
       "code": "POW-TR-005",
-      "index": 6083,
+      "index": 6067,
       "tvg_id": null,
-      "tvg_chno": 6183,
+      "tvg_chno": 6167,
       "name_ar": "PowerTurk Taptaze",
       "name_en": "PowerTurk Taptaze",
       "country": "TR",
@@ -3643,7 +2689,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3651,7 +2697,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3659,9 +2705,9 @@
     {
       "id": "PowerTurkTV.tr",
       "code": "POW-TR-006",
-      "index": 6084,
+      "index": 6068,
       "tvg_id": null,
-      "tvg_chno": 6184,
+      "tvg_chno": 6168,
       "name_ar": "PowerTurk TV",
       "name_en": "PowerTurk TV",
       "country": "TR",
@@ -3670,7 +2716,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3678,68 +2724,25 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://mn-nl.mncdn.com/blutv_powerturk/smil:powerturk_sd.smil/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         },
         {
           "url": "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://powerturk.blutv.com/blutv_powerturk/powerturk_sd.smil/playlist.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "QafTV.tr",
-      "code": "QAF-TR-001",
-      "index": 6219,
-      "tvg_id": null,
-      "tvg_chno": 6319,
-      "name_ar": "Qaf TV",
-      "name_en": "Qaf TV",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "SabanTV.tr",
       "code": "SAB-TR-001",
-      "index": 6887,
+      "index": 6873,
       "tvg_id": null,
-      "tvg_chno": 6987,
+      "tvg_chno": 6973,
       "name_ar": "Saban TV",
       "name_en": "Saban TV",
       "country": "TR",
@@ -3748,7 +2751,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -3756,7 +2759,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -3764,9 +2767,9 @@
     {
       "id": "SemerkandTV.tr",
       "code": "SEM-TR-001",
-      "index": 7057,
+      "index": 7043,
       "tvg_id": null,
-      "tvg_chno": 7157,
+      "tvg_chno": 7143,
       "name_ar": "Semerkand TV",
       "name_en": "Semerkand TV",
       "country": "TR",
@@ -3775,7 +2778,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3783,7 +2786,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3791,9 +2794,9 @@
     {
       "id": "SercemTV.tr",
       "code": "SER-TR-001",
-      "index": 7081,
+      "index": 7067,
       "tvg_id": null,
-      "tvg_chno": 7181,
+      "tvg_chno": 7167,
       "name_ar": "Sercem TV",
       "name_en": "Sercem TV",
       "country": "TR",
@@ -3802,7 +2805,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3810,7 +2813,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3818,9 +2821,9 @@
     {
       "id": "ShowTurk.tr",
       "code": "SHO-TR-001",
-      "index": 7150,
+      "index": 7136,
       "tvg_id": null,
-      "tvg_chno": 7250,
+      "tvg_chno": 7236,
       "name_ar": "Show Turk",
       "name_en": "Show Turk",
       "country": "TR",
@@ -3829,25 +2832,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "ShowTV.tr",
       "code": "SHO-TR-002",
-      "index": 7151,
+      "index": 7137,
       "tvg_id": null,
-      "tvg_chno": 7251,
+      "tvg_chno": 7237,
       "name_ar": "Show TV",
       "name_en": "Show TV",
       "country": "TR",
@@ -3856,25 +2859,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "SozcuTV.tr",
       "code": "SOZ-TR-001",
-      "index": 7346,
+      "index": 7333,
       "tvg_id": null,
-      "tvg_chno": 7446,
+      "tvg_chno": 7433,
       "name_ar": "Sozcu TV",
       "name_en": "Sozcu TV",
       "country": "TR",
@@ -3883,7 +2886,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3891,7 +2894,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3899,9 +2902,9 @@
     {
       "id": "SpacetoonTurkey.tr",
       "code": "SPA-TR-001",
-      "index": 7351,
+      "index": 7338,
       "tvg_id": null,
-      "tvg_chno": 7451,
+      "tvg_chno": 7438,
       "name_ar": "Spacetoon Turkey",
       "name_en": "Spacetoon Turkey",
       "country": "TR",
@@ -3910,7 +2913,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3918,7 +2921,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3926,9 +2929,9 @@
     {
       "id": "SunRTV.tr",
       "code": "SUN-TR-001",
-      "index": 7522,
+      "index": 7509,
       "tvg_id": null,
-      "tvg_chno": 7622,
+      "tvg_chno": 7609,
       "name_ar": "Sun RTV",
       "name_en": "Sun RTV",
       "country": "TR",
@@ -3937,7 +2940,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3945,25 +2948,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://tr.socialsmart.tv/suntv/bant1/chunks.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "TBMMTV.tr",
       "code": "TBM-TR-001",
-      "index": 7695,
+      "index": 7682,
       "tvg_id": null,
-      "tvg_chno": 7795,
+      "tvg_chno": 7782,
       "name_ar": "TBMM TV",
       "name_en": "TBMM TV",
       "country": "TR",
@@ -3972,7 +2967,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -3980,7 +2975,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -3988,9 +2983,9 @@
     {
       "id": "Tele1.tr",
       "code": "TEL-TR-001",
-      "index": 7740,
+      "index": 7727,
       "tvg_id": null,
-      "tvg_chno": 7840,
+      "tvg_chno": 7827,
       "name_ar": "Tele 1",
       "name_en": "Tele 1",
       "country": "TR",
@@ -3999,25 +2994,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "TempoTV.tr",
       "code": "TEM-TR-001",
-      "index": 7972,
+      "index": 7959,
       "tvg_id": null,
-      "tvg_chno": 8072,
+      "tvg_chno": 8059,
       "name_ar": "Tempo TV",
       "name_en": "Tempo TV",
       "country": "TR",
@@ -4026,7 +3021,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4034,44 +3029,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "TGRTBelgesel.tr",
-      "code": "TGR-TR-001",
-      "index": 8000,
-      "tvg_id": null,
-      "tvg_chno": 8100,
-      "name_ar": "TGRT Belgesel",
-      "name_en": "TGRT Belgesel",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
-      "streams": [
-        {
-          "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TGRTHaber.tr",
-      "code": "TGR-TR-002",
-      "index": 8001,
+      "code": "TGR-TR-001",
+      "index": 7987,
       "tvg_id": null,
-      "tvg_chno": 8101,
+      "tvg_chno": 8087,
       "name_ar": "TGRT Haber",
       "name_en": "TGRT Haber",
       "country": "TR",
@@ -4080,7 +3048,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4088,15 +3056,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
-        },
-        {
-          "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8",
-          "quality": "360p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4104,9 +3064,9 @@
     {
       "id": "ThaqalaynTV.tr",
       "code": "THA-TR-001",
-      "index": 8012,
+      "index": 7998,
       "tvg_id": null,
-      "tvg_chno": 8112,
+      "tvg_chno": 8098,
       "name_ar": "Thaqalayn TV",
       "name_en": "Thaqalayn TV",
       "country": "TR",
@@ -4115,7 +3075,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4123,7 +3083,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4131,9 +3091,9 @@
     {
       "id": "Tivi6.tr",
       "code": "TIV-TR-001",
-      "index": 8119,
+      "index": 8105,
       "tvg_id": null,
-      "tvg_chno": 8219,
+      "tvg_chno": 8205,
       "name_ar": "Tivi 6",
       "name_en": "Tivi 6",
       "country": "TR",
@@ -4142,7 +3102,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4150,7 +3110,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4158,9 +3118,9 @@
     {
       "id": "TivibuSpor.tr",
       "code": "TIV-TR-002",
-      "index": 8120,
+      "index": 8106,
       "tvg_id": null,
-      "tvg_chno": 8220,
+      "tvg_chno": 8206,
       "name_ar": "Tivibu Spor",
       "name_en": "Tivibu Spor",
       "country": "TR",
@@ -4169,7 +3129,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4177,7 +3137,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4185,9 +3145,9 @@
     {
       "id": "TJKTV.tr",
       "code": "TJK-TR-001",
-      "index": 8124,
+      "index": 8110,
       "tvg_id": null,
-      "tvg_chno": 8224,
+      "tvg_chno": 8210,
       "name_ar": "TJK TV",
       "name_en": "TJK TV",
       "country": "TR",
@@ -4196,7 +3156,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4204,7 +3164,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4212,9 +3172,9 @@
     {
       "id": "TJKTV2.tr",
       "code": "TJK-TR-002",
-      "index": 8125,
+      "index": 8111,
       "tvg_id": null,
-      "tvg_chno": 8225,
+      "tvg_chno": 8211,
       "name_ar": "TJK TV 2",
       "name_en": "TJK TV 2",
       "country": "TR",
@@ -4223,7 +3183,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4231,7 +3191,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
@@ -4239,9 +3199,9 @@
     {
       "id": "TonTV.tr",
       "code": "TON-TR-001",
-      "index": 8184,
+      "index": 8170,
       "tvg_id": null,
-      "tvg_chno": 8284,
+      "tvg_chno": 8270,
       "name_ar": "Ton TV",
       "name_en": "Ton TV",
       "country": "TR",
@@ -4250,7 +3210,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4258,7 +3218,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4266,9 +3226,9 @@
     {
       "id": "TrabzonBuyuksehirBelediyesiTV.tr",
       "code": "TRA-TR-001",
-      "index": 8224,
+      "index": 8211,
       "tvg_id": null,
-      "tvg_chno": 8324,
+      "tvg_chno": 8311,
       "name_ar": "Trabzon Buyuksehir Belediyesi TV",
       "name_en": "Trabzon Buyuksehir Belediyesi TV",
       "country": "TR",
@@ -4277,7 +3237,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4285,7 +3245,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4293,9 +3253,9 @@
     {
       "id": "TRT1.tr",
       "code": "TRT-TR-001",
-      "index": 8283,
+      "index": 8270,
       "tvg_id": null,
-      "tvg_chno": 8383,
+      "tvg_chno": 8370,
       "name_ar": "TRT 1",
       "name_en": "TRT 1",
       "country": "TR",
@@ -4304,7 +3264,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4312,7 +3272,7 @@
           "quality": "1440p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4320,9 +3280,9 @@
     {
       "id": "TRT2.tr",
       "code": "TRT-TR-002",
-      "index": 8284,
+      "index": 8271,
       "tvg_id": null,
-      "tvg_chno": 8384,
+      "tvg_chno": 8371,
       "name_ar": "TRT 2",
       "name_en": "TRT 2",
       "country": "TR",
@@ -4331,7 +3291,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4339,52 +3299,17 @@
           "quality": "1440p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "TRT3.tr",
-      "code": "TRT-TR-003",
-      "index": 8285,
-      "tvg_id": null,
-      "tvg_chno": 8385,
-      "name_ar": "TRT 3",
-      "name_en": "TRT 3",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": true,
-      "streams": [
-        {
-          "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
-          "quality": "1080p",
-          "protocol": "unknown",
-          "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://tv-trt3.live.trt.com.tr/master.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTArabi.tr",
-      "code": "TRT-TR-004",
-      "index": 8286,
+      "code": "TRT-TR-003",
+      "index": 8272,
       "tvg_id": null,
-      "tvg_chno": 8386,
+      "tvg_chno": 8372,
       "name_ar": "TRT Arabi",
       "name_en": "TRT Arabi",
       "country": "TR",
@@ -4393,7 +3318,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4401,17 +3326,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTAvaz.tr",
-      "code": "TRT-TR-005",
-      "index": 8287,
+      "code": "TRT-TR-004",
+      "index": 8273,
       "tvg_id": null,
-      "tvg_chno": 8387,
+      "tvg_chno": 8373,
       "name_ar": "TRT Avaz",
       "name_en": "TRT Avaz",
       "country": "TR",
@@ -4420,7 +3345,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4428,17 +3353,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTBelgesel.tr",
-      "code": "TRT-TR-006",
-      "index": 8288,
+      "code": "TRT-TR-005",
+      "index": 8274,
       "tvg_id": null,
-      "tvg_chno": 8388,
+      "tvg_chno": 8374,
       "name_ar": "TRT Belgesel",
       "name_en": "TRT Belgesel",
       "country": "TR",
@@ -4447,7 +3372,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
@@ -4455,7 +3380,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         },
         {
@@ -4463,17 +3388,17 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "TRTCocuk.tr",
-      "code": "TRT-TR-007",
-      "index": 8289,
+      "code": "TRT-TR-006",
+      "index": 8275,
       "tvg_id": null,
-      "tvg_chno": 8389,
+      "tvg_chno": 8375,
       "name_ar": "TRT Cocuk",
       "name_en": "TRT Cocuk",
       "country": "TR",
@@ -4482,7 +3407,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4490,17 +3415,17 @@
           "quality": "1440p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTDiyanetCocuk.tr",
-      "code": "TRT-TR-008",
-      "index": 8290,
+      "code": "TRT-TR-007",
+      "index": 8276,
       "tvg_id": null,
-      "tvg_chno": 8390,
+      "tvg_chno": 8376,
       "name_ar": "TRT Diyanet Cocuk",
       "name_en": "TRT Diyanet Cocuk",
       "country": "TR",
@@ -4509,7 +3434,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4517,17 +3442,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTEBA.tr",
-      "code": "TRT-TR-009",
-      "index": 8291,
+      "code": "TRT-TR-008",
+      "index": 8277,
       "tvg_id": null,
-      "tvg_chno": 8391,
+      "tvg_chno": 8377,
       "name_ar": "TRT EBA",
       "name_en": "TRT EBA",
       "country": "TR",
@@ -4536,7 +3461,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4544,17 +3469,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTGenc.tr",
-      "code": "TRT-TR-010",
-      "index": 8292,
+      "code": "TRT-TR-009",
+      "index": 8278,
       "tvg_id": null,
-      "tvg_chno": 8392,
+      "tvg_chno": 8378,
       "name_ar": "TRT Genc",
       "name_en": "TRT Genc",
       "country": "TR",
@@ -4563,7 +3488,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4571,17 +3496,17 @@
           "quality": "1440p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTHaber.tr",
-      "code": "TRT-TR-011",
-      "index": 8293,
+      "code": "TRT-TR-010",
+      "index": 8279,
       "tvg_id": null,
-      "tvg_chno": 8393,
+      "tvg_chno": 8379,
       "name_ar": "TRT Haber",
       "name_en": "TRT Haber",
       "country": "TR",
@@ -4590,7 +3515,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4598,17 +3523,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTKurdi.tr",
-      "code": "TRT-TR-012",
-      "index": 8294,
+      "code": "TRT-TR-011",
+      "index": 8280,
       "tvg_id": null,
-      "tvg_chno": 8394,
+      "tvg_chno": 8380,
       "name_ar": "TRT Kurdi",
       "name_en": "TRT Kurdi",
       "country": "TR",
@@ -4617,7 +3542,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4625,17 +3550,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTMuzik.tr",
-      "code": "TRT-TR-013",
-      "index": 8295,
+      "code": "TRT-TR-012",
+      "index": 8281,
       "tvg_id": null,
-      "tvg_chno": 8395,
+      "tvg_chno": 8381,
       "name_ar": "TRT Muzik",
       "name_en": "TRT Muzik",
       "country": "TR",
@@ -4644,7 +3569,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4652,17 +3577,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTSpor.tr",
-      "code": "TRT-TR-014",
-      "index": 8296,
+      "code": "TRT-TR-013",
+      "index": 8282,
       "tvg_id": null,
-      "tvg_chno": 8396,
+      "tvg_chno": 8382,
       "name_ar": "TRT Spor",
       "name_en": "TRT Spor",
       "country": "TR",
@@ -4671,33 +3596,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": false,
       "streams": [
         {
-          "url": "https://corestream.siteyaptim.live/trt-spor/index.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
           "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
-          "quality": "unknown",
+          "quality": "1440p",
           "protocol": "hls",
-          "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "priority": 3,
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": false
         }
       ]
     },
     {
       "id": "TRTSporYildiz.tr",
-      "code": "TRT-TR-015",
-      "index": 8297,
+      "code": "TRT-TR-014",
+      "index": 8283,
       "tvg_id": null,
-      "tvg_chno": 8397,
+      "tvg_chno": 8383,
       "name_ar": "TRT Spor Yildiz",
       "name_en": "TRT Spor Yildiz",
       "country": "TR",
@@ -4706,7 +3623,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4714,17 +3631,17 @@
           "quality": "1440p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTTurk.tr",
-      "code": "TRT-TR-016",
-      "index": 8298,
+      "code": "TRT-TR-015",
+      "index": 8284,
       "tvg_id": null,
-      "tvg_chno": 8398,
+      "tvg_chno": 8384,
       "name_ar": "TRT Turk",
       "name_en": "TRT Turk",
       "country": "TR",
@@ -4733,7 +3650,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4741,7 +3658,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -4749,17 +3666,17 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "TRTWorld.tr",
-      "code": "TRT-TR-017",
-      "index": 8299,
+      "code": "TRT-TR-016",
+      "index": 8285,
       "tvg_id": null,
-      "tvg_chno": 8399,
+      "tvg_chno": 8385,
       "name_ar": "TRT World",
       "name_en": "TRT World",
       "country": "TR",
@@ -4768,7 +3685,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4776,7 +3693,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -4784,7 +3701,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -4792,7 +3709,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -4800,7 +3717,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -4808,7 +3725,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         },
         {
@@ -4816,7 +3733,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4824,9 +3741,9 @@
     {
       "id": "TurkHaberTV.tr",
       "code": "TUR-TR-001",
-      "index": 8331,
+      "index": 8317,
       "tvg_id": null,
-      "tvg_chno": 8431,
+      "tvg_chno": 8417,
       "name_ar": "TurkHaber TV",
       "name_en": "TurkHaber TV",
       "country": "TR",
@@ -4835,52 +3752,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "TurksatTanitim.tr",
-      "code": "TUR-TR-002",
-      "index": 8335,
-      "tvg_id": null,
-      "tvg_chno": 8435,
-      "name_ar": "Turksat Tanitim",
-      "name_en": "Turksat Tanitim",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "http://176.65.153.26:6004/play/a02s/index.m3u8",
+          "url": "https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "TV264.tr",
       "code": "TVX-TR-001",
-      "index": 8352,
+      "index": 8337,
       "tvg_id": null,
-      "tvg_chno": 8452,
+      "tvg_chno": 8437,
       "name_ar": "TV 264",
       "name_en": "TV 264",
       "country": "TR",
@@ -4889,7 +3779,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4897,7 +3787,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4905,9 +3795,9 @@
     {
       "id": "TV41.tr",
       "code": "TVX-TR-002",
-      "index": 8367,
+      "index": 8352,
       "tvg_id": null,
-      "tvg_chno": 8467,
+      "tvg_chno": 8452,
       "name_ar": "TV 41",
       "name_en": "TV 41",
       "country": "TR",
@@ -4916,31 +3806,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
-        {
-          "url": "http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
-        {
-          "url": "http://stream.taksimbilisim.com:1935/tv41/smil:tv41.smil/playlist.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
-        },
         {
           "url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -4948,9 +3822,9 @@
     {
       "id": "TV42.tr",
       "code": "TVX-TR-003",
-      "index": 8368,
+      "index": 8353,
       "tvg_id": null,
-      "tvg_chno": 8468,
+      "tvg_chno": 8453,
       "name_ar": "TV 42",
       "name_en": "TV 42",
       "country": "TR",
@@ -4959,7 +3833,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -4967,25 +3841,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8",
-          "quality": null,
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "TV52.tr",
       "code": "TVX-TR-004",
-      "index": 8371,
+      "index": 8356,
       "tvg_id": null,
-      "tvg_chno": 8471,
+      "tvg_chno": 8456,
       "name_ar": "TV 52",
       "name_en": "TV 52",
       "country": "TR",
@@ -4994,25 +3860,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8",
+          "url": "https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "TVDen.tr",
       "code": "TVD-TR-001",
-      "index": 8497,
+      "index": 8482,
       "tvg_id": null,
-      "tvg_chno": 8597,
+      "tvg_chno": 8582,
       "name_ar": "TV Den",
       "name_en": "TV Den",
       "country": "TR",
@@ -5021,7 +3887,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5029,44 +3895,17 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "UlkeTV.tr",
-      "code": "ULK-TR-001",
-      "index": 8875,
-      "tvg_id": null,
-      "tvg_chno": 8975,
-      "name_ar": "Ulke TV",
-      "name_en": "Ulke TV",
-      "country": "TR",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "http://217.174.229.138:8000/play/a0el",
-          "quality": null,
-          "protocol": "unknown",
-          "priority": 3,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "UrfaNatikTV.tr",
       "code": "URF-TR-001",
-      "index": 8947,
+      "index": 8931,
       "tvg_id": null,
-      "tvg_chno": 9047,
+      "tvg_chno": 9031,
       "name_ar": "Urfa Natik TV",
       "name_en": "Urfa Natik TV",
       "country": "TR",
@@ -5075,7 +3914,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5083,7 +3922,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -5091,9 +3930,9 @@
     {
       "id": "Van65TV.tr",
       "code": "VAN-TR-001",
-      "index": 8978,
+      "index": 8962,
       "tvg_id": null,
-      "tvg_chno": 9078,
+      "tvg_chno": 9062,
       "name_ar": "Van 65 TV",
       "name_en": "Van 65 TV",
       "country": "TR",
@@ -5102,7 +3941,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5110,7 +3949,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -5118,9 +3957,9 @@
     {
       "id": "VavTV.tr",
       "code": "VAV-TR-001",
-      "index": 8992,
+      "index": 8976,
       "tvg_id": null,
-      "tvg_chno": 9092,
+      "tvg_chno": 9076,
       "name_ar": "Vav TV",
       "name_en": "Vav TV",
       "country": "TR",
@@ -5129,7 +3968,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5137,7 +3976,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
@@ -5145,9 +3984,9 @@
     {
       "id": "ZarokTV.tr",
       "code": "ZAR-TR-001",
-      "index": 9417,
+      "index": 9403,
       "tvg_id": null,
-      "tvg_chno": 9517,
+      "tvg_chno": 9503,
       "name_ar": "Zarok TV",
       "name_en": "Zarok TV",
       "country": "TR",
@@ -5156,7 +3995,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5164,17 +4003,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "trtocuk",
-      "code": "TRT-TR-018",
-      "index": 10277,
+      "code": "TRT-TR-017",
+      "index": 10256,
       "tvg_id": null,
-      "tvg_chno": 10377,
+      "tvg_chno": 10356,
       "name_ar": "TRT Çocuk",
       "name_en": "TRT Çocuk",
       "country": "TR",
@@ -5183,7 +4022,7 @@
       "logo": "https://i.imgur.com/QLFmD6d.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5191,17 +4030,17 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "trtkurd",
-      "code": "TRT-TR-019",
-      "index": 10279,
+      "code": "TRT-TR-018",
+      "index": 10258,
       "tvg_id": null,
-      "tvg_chno": 10379,
+      "tvg_chno": 10358,
       "name_ar": "TRT Kurdî",
       "name_en": "TRT Kurdî",
       "country": "TR",
@@ -5210,7 +4049,7 @@
       "logo": "https://i.imgur.com/6BpymfB.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5218,17 +4057,17 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "trttrk",
-      "code": "TRT-TR-020",
-      "index": 10280,
+      "code": "TRT-TR-019",
+      "index": 10259,
       "tvg_id": null,
-      "tvg_chno": 10380,
+      "tvg_chno": 10359,
       "name_ar": "TRT Türk",
       "name_en": "TRT Türk",
       "country": "TR",
@@ -5237,7 +4076,7 @@
       "logo": "https://i.imgur.com/OSTOQNw.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-16T14:02:33.279279+00:00",
+      "last_checked": "2026-12-17T09:19:35.387738+00:00",
       "is_working": true,
       "streams": [
         {
@@ -5245,11 +4084,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-16T14:02:33.279279+00:00",
+          "last_checked": "2026-12-17T09:19:35.387738+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-16T14:02:33.279279+00:00"
+  "last_updated": "2026-12-17T09:19:35.387738+00:00"
 }
