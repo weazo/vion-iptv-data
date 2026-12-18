@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "country": "EG",
-  "total_channels": 24,
+  "total_channels": 28,
   "channels": [
     {
       "id": "AghapyTV.eg",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +52,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -71,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +79,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +87,9 @@
     {
       "id": "AlMasriyah.eg",
       "code": "ALM-EG-001",
-      "index": 466,
+      "index": 467,
       "tvg_id": null,
-      "tvg_chno": 566,
+      "tvg_chno": 567,
       "name_ar": "Al Masriyah",
       "name_en": "Al Masriyah",
       "country": "EG",
@@ -98,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": false,
       "streams": [
         {
@@ -106,17 +106,106 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "AlQaheraNews.eg",
+      "code": "ALQ-EG-001",
+      "index": 479,
+      "tvg_id": null,
+      "tvg_chno": 579,
+      "name_ar": "Al Qahera News",
+      "name_en": "Al Qahera News",
+      "country": "EG",
+      "language": "unknown",
+      "category": "news",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
+        },
+        {
+          "url": "https://bcovlive-a.akamaihd.net/d30cbb3350af4cb7a6e05b9eb1bfd850/eu-west-1/6057955906001/playlist.m3u8",
+          "quality": "unknown",
+          "protocol": "hls",
+          "priority": 5,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "CBCDrama.eg",
+      "code": "CBC-EG-001",
+      "index": 1656,
+      "tvg_id": null,
+      "tvg_chno": 1756,
+      "name_ar": "CBC Drama",
+      "name_en": "CBC Drama",
+      "country": "EG",
+      "language": "unknown",
+      "category": "series",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "CBCSofra.eg",
+      "code": "CBC-EG-002",
+      "index": 1658,
+      "tvg_id": null,
+      "tvg_chno": 1758,
+      "name_ar": "CBC Sofra",
+      "name_en": "CBC Sofra",
+      "country": "EG",
+      "language": "unknown",
+      "category": "lifestyle",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "CopticTV.eg",
       "code": "COP-EG-001",
-      "index": 2090,
+      "index": 2097,
       "tvg_id": null,
-      "tvg_chno": 2190,
+      "tvg_chno": 2197,
       "name_ar": "Coptic TV",
       "name_en": "Coptic TV",
       "country": "EG",
@@ -125,7 +214,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -133,7 +222,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -141,9 +230,9 @@
     {
       "id": "DMC.eg",
       "code": "DMC-EG-001",
-      "index": 2424,
+      "index": 2430,
       "tvg_id": null,
-      "tvg_chno": 2524,
+      "tvg_chno": 2530,
       "name_ar": "DMC",
       "name_en": "DMC",
       "country": "EG",
@@ -152,7 +241,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -160,7 +249,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -168,9 +257,9 @@
     {
       "id": "DMCDrama.eg",
       "code": "DMC-EG-002",
-      "index": 2425,
+      "index": 2431,
       "tvg_id": null,
-      "tvg_chno": 2525,
+      "tvg_chno": 2531,
       "name_ar": "DMC Drama",
       "name_en": "DMC Drama",
       "country": "EG",
@@ -179,7 +268,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -187,7 +276,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -195,9 +284,9 @@
     {
       "id": "ElRadio9090FM.eg",
       "code": "ELR-EG-001",
-      "index": 2632,
+      "index": 2638,
       "tvg_id": null,
-      "tvg_chno": 2732,
+      "tvg_chno": 2738,
       "name_ar": "El Radio 9090 FM",
       "name_en": "El Radio 9090 FM",
       "country": "EG",
@@ -206,7 +295,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -214,7 +303,69 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "ExtraLive.eg",
+      "code": "EXT-EG-001",
+      "index": 2818,
+      "tvg_id": null,
+      "tvg_chno": 2918,
+      "name_ar": "Extra Live",
+      "name_en": "Extra Live",
+      "country": "EG",
+      "language": "unknown",
+      "category": "news",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
+        },
+        {
+          "url": "https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8",
+          "quality": "unknown",
+          "protocol": "hls",
+          "priority": 5,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "ExtraNews.eg",
+      "code": "EXT-EG-002",
+      "index": 2819,
+      "tvg_id": null,
+      "tvg_chno": 2919,
+      "name_ar": "Extra News",
+      "name_en": "Extra News",
+      "country": "EG",
+      "language": "unknown",
+      "category": "news",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -222,9 +373,9 @@
     {
       "id": "HudaTV.eg",
       "code": "HUD-EG-001",
-      "index": 3472,
+      "index": 3496,
       "tvg_id": null,
-      "tvg_chno": 3572,
+      "tvg_chno": 3596,
       "name_ar": "Huda TV",
       "name_en": "Huda TV",
       "country": "EG",
@@ -233,7 +384,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -241,7 +392,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -249,9 +400,9 @@
     {
       "id": "HyaTV.eg",
       "code": "HYA-EG-001",
-      "index": 3489,
+      "index": 3513,
       "tvg_id": null,
-      "tvg_chno": 3589,
+      "tvg_chno": 3613,
       "name_ar": "Hya TV",
       "name_en": "Hya TV",
       "country": "EG",
@@ -260,25 +411,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
+      "is_working": true,
       "streams": [
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187",
-          "quality": "1080p",
+          "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
+          "quality": "576p",
           "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
-          "is_working": false
+          "priority": 3,
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "KoogiTV.eg",
       "code": "KOO-EG-001",
-      "index": 4035,
+      "index": 4059,
       "tvg_id": null,
-      "tvg_chno": 4135,
+      "tvg_chno": 4159,
       "name_ar": "Koogi TV",
       "name_en": "Koogi TV",
       "country": "EG",
@@ -287,7 +438,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -295,7 +446,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -303,9 +454,9 @@
     {
       "id": "Mazzika.eg",
       "code": "MAZ-EG-001",
-      "index": 4536,
+      "index": 4555,
       "tvg_id": null,
-      "tvg_chno": 4636,
+      "tvg_chno": 4655,
       "name_ar": "Mazzika",
       "name_en": "Mazzika",
       "country": "EG",
@@ -314,7 +465,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -322,7 +473,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -330,9 +481,9 @@
     {
       "id": "MBC1Egypt.eg",
       "code": "MBC-EG-001",
-      "index": 4539,
+      "index": 4558,
       "tvg_id": null,
-      "tvg_chno": 4639,
+      "tvg_chno": 4658,
       "name_ar": "MBC 1 Egypt",
       "name_en": "MBC 1 Egypt",
       "country": "EG",
@@ -341,7 +492,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -349,7 +500,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -357,9 +508,9 @@
     {
       "id": "MBCMasr.eg",
       "code": "MBC-EG-002",
-      "index": 4554,
+      "index": 4573,
       "tvg_id": null,
-      "tvg_chno": 4654,
+      "tvg_chno": 4673,
       "name_ar": "MBC Masr",
       "name_en": "MBC Masr",
       "country": "EG",
@@ -368,7 +519,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -376,7 +527,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         },
         {
@@ -384,7 +535,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -392,9 +543,9 @@
     {
       "id": "MBCMasr2.eg",
       "code": "MBC-EG-003",
-      "index": 4555,
+      "index": 4574,
       "tvg_id": null,
-      "tvg_chno": 4655,
+      "tvg_chno": 4674,
       "name_ar": "MBC Masr 2",
       "name_en": "MBC Masr 2",
       "country": "EG",
@@ -403,7 +554,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -411,7 +562,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -419,9 +570,9 @@
     {
       "id": "MixHollywood.eg",
       "code": "MIX-EG-001",
-      "index": 4734,
+      "index": 4753,
       "tvg_id": null,
-      "tvg_chno": 4834,
+      "tvg_chno": 4853,
       "name_ar": "Mix Hollywood",
       "name_en": "Mix Hollywood",
       "country": "EG",
@@ -430,7 +581,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": false,
       "streams": [
         {
@@ -438,7 +589,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": false
         }
       ]
@@ -446,9 +597,9 @@
     {
       "id": "NileDrama.eg",
       "code": "NIL-EG-001",
-      "index": 5192,
+      "index": 5212,
       "tvg_id": null,
-      "tvg_chno": 5292,
+      "tvg_chno": 5312,
       "name_ar": "Nile Drama",
       "name_en": "Nile Drama",
       "country": "EG",
@@ -457,7 +608,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -465,7 +616,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -473,9 +624,9 @@
     {
       "id": "NogoumFMTV.eg",
       "code": "NOG-EG-001",
-      "index": 5211,
+      "index": 5231,
       "tvg_id": null,
-      "tvg_chno": 5311,
+      "tvg_chno": 5331,
       "name_ar": "NogoumFMTV",
       "name_en": "NogoumFMTV",
       "country": "EG",
@@ -484,25 +635,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
           "quality": "672p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
-          "is_working": false
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "RotanaCinemaEgypt.eg",
       "code": "ROT-EG-001",
-      "index": 6682,
+      "index": 6700,
       "tvg_id": null,
-      "tvg_chno": 6782,
+      "tvg_chno": 6800,
       "name_ar": "Rotana Cinema Egypt",
       "name_en": "Rotana Cinema Egypt",
       "country": "EG",
@@ -511,7 +662,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": false,
       "streams": [
         {
@@ -519,7 +670,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": false
         }
       ]
@@ -527,9 +678,9 @@
     {
       "id": "WatanTV.eg",
       "code": "WAT-EG-001",
-      "index": 9198,
+      "index": 9212,
       "tvg_id": null,
-      "tvg_chno": 9298,
+      "tvg_chno": 9312,
       "name_ar": "Watan TV",
       "name_en": "Watan TV",
       "country": "EG",
@@ -538,7 +689,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -546,7 +697,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -554,9 +705,9 @@
     {
       "id": "alghadplus",
       "code": "ALG-EG-002",
-      "index": 9607,
+      "index": 9619,
       "tvg_id": null,
-      "tvg_chno": 9707,
+      "tvg_chno": 9719,
       "name_ar": "Al Ghad Plus",
       "name_en": "Al Ghad Plus",
       "country": "EG",
@@ -565,7 +716,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/0/06/AlGhad_TV.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": false,
       "streams": [
         {
@@ -573,34 +724,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "alqaheranews",
-      "code": "ALQ-EG-001",
-      "index": 9608,
-      "tvg_id": null,
-      "tvg_chno": 9708,
-      "name_ar": "Al Qahera News",
-      "name_en": "Al Qahera News",
-      "country": "EG",
-      "language": "unknown",
-      "category": "Egypt",
-      "logo": "https://upload.wikimedia.org/wikipedia/ar/b/b0/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9.png",
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://bcovlive-a.akamaihd.net/d30cbb3350af4cb7a6e05b9eb1bfd850/eu-west-1/6057955906001/playlist.m3u8",
-          "quality": "unknown",
-          "protocol": "hls",
-          "priority": 5,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": false
         }
       ]
@@ -608,9 +732,9 @@
     {
       "id": "mbcmasr1",
       "code": "MBC-EG-004",
-      "index": 9609,
+      "index": 9620,
       "tvg_id": null,
-      "tvg_chno": 9709,
+      "tvg_chno": 9720,
       "name_ar": "MBC Masr 1",
       "name_en": "MBC Masr 1",
       "country": "EG",
@@ -619,7 +743,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/MBC_Masr_Logo.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": true,
       "streams": [
         {
@@ -627,7 +751,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": true
         }
       ]
@@ -635,9 +759,9 @@
     {
       "id": "rotanacinema",
       "code": "ROT-EG-002",
-      "index": 9610,
+      "index": 9621,
       "tvg_id": null,
-      "tvg_chno": 9710,
+      "tvg_chno": 9721,
       "name_ar": "Rotana Cinema",
       "name_en": "Rotana Cinema",
       "country": "EG",
@@ -646,7 +770,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/Rotana_Cinema_Egy.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-17T09:19:35.387738+00:00",
+      "last_checked": "2026-12-18T09:13:55.779865+00:00",
       "is_working": false,
       "streams": [
         {
@@ -654,11 +778,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-17T09:19:35.387738+00:00",
+          "last_checked": "2026-12-18T09:13:55.779865+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-17T09:19:35.387738+00:00"
+  "last_updated": "2026-12-18T09:13:55.779865+00:00"
 }
