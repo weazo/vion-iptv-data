@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "AL",
-  "total_channels": 28,
+  "total_channels": 30,
   "channels": [
     {
       "id": "A2CNN.al",
       "code": "ACN-AL-001",
-      "index": 168,
+      "index": 167,
       "tvg_id": null,
-      "tvg_chno": 268,
+      "tvg_chno": 267,
       "name_ar": "A2 CNN",
       "name_en": "A2 CNN",
       "country": "AL",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -33,7 +33,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -41,9 +41,9 @@
     {
       "id": "AlbKanaleMusicTV.al",
       "code": "ALB-AL-001",
-      "index": 378,
+      "index": 377,
       "tvg_id": null,
-      "tvg_chno": 478,
+      "tvg_chno": 477,
       "name_ar": "AlbKanale Music TV",
       "name_en": "AlbKanale Music TV",
       "country": "AL",
@@ -52,7 +52,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -60,7 +60,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -68,7 +68,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -87,7 +87,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -95,7 +95,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         },
         {
@@ -103,17 +103,44 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "BangBang.al",
+      "code": "BAN-AL-001",
+      "index": 951,
+      "tvg_id": null,
+      "tvg_chno": 1051,
+      "name_ar": "Bang Bang",
+      "name_en": "Bang Bang",
+      "country": "AL",
+      "language": "unknown",
+      "category": "kids",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
+          "quality": "576p",
+          "protocol": "hls",
+          "priority": 3,
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "CNA.al",
       "code": "CNA-AL-001",
-      "index": 1988,
+      "index": 1990,
       "tvg_id": null,
-      "tvg_chno": 2088,
+      "tvg_chno": 2090,
       "name_ar": "CNA",
       "name_en": "CNA",
       "country": "AL",
@@ -122,7 +149,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -130,7 +157,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -138,7 +165,7 @@
           "quality": null,
           "protocol": "unknown",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -146,7 +173,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -154,9 +181,9 @@
     {
       "id": "Cufo.al",
       "code": "CUF-AL-001",
-      "index": 2177,
+      "index": 2179,
       "tvg_id": null,
-      "tvg_chno": 2277,
+      "tvg_chno": 2279,
       "name_ar": "Cufo",
       "name_en": "Cufo",
       "country": "AL",
@@ -165,25 +192,33 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
+        },
+        {
+          "url": "http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
+          "quality": "576p",
+          "protocol": "hls",
+          "priority": 3,
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "FieriTv.al",
       "code": "FIE-AL-001",
-      "index": 2887,
+      "index": 2886,
       "tvg_id": null,
-      "tvg_chno": 2987,
+      "tvg_chno": 2986,
       "name_ar": "Fieri Tv",
       "name_en": "Fieri Tv",
       "country": "AL",
@@ -192,7 +227,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -200,7 +235,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -208,7 +243,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -216,9 +251,9 @@
     {
       "id": "News24.al",
       "code": "NEW-AL-001",
-      "index": 5128,
+      "index": 5122,
       "tvg_id": null,
-      "tvg_chno": 5228,
+      "tvg_chno": 5222,
       "name_ar": "News 24",
       "name_en": "News 24",
       "country": "AL",
@@ -227,7 +262,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -235,7 +270,7 @@
           "quality": "392p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -243,7 +278,7 @@
           "quality": "392p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -251,7 +286,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -259,9 +294,9 @@
     {
       "id": "ntv.al",
       "code": "NTV-AL-001",
-      "index": 5320,
+      "index": 5313,
       "tvg_id": null,
-      "tvg_chno": 5420,
+      "tvg_chno": 5413,
       "name_ar": "ntv",
       "name_en": "ntv",
       "country": "AL",
@@ -270,7 +305,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -278,7 +313,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         },
         {
@@ -286,7 +321,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         },
         {
@@ -294,7 +329,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         },
         {
@@ -302,7 +337,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         },
         {
@@ -310,7 +345,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -318,9 +353,9 @@
     {
       "id": "OraNews.al",
       "code": "ORA-AL-001",
-      "index": 5503,
+      "index": 5495,
       "tvg_id": null,
-      "tvg_chno": 5603,
+      "tvg_chno": 5595,
       "name_ar": "Ora News",
       "name_en": "Ora News",
       "country": "AL",
@@ -329,7 +364,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -337,7 +372,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -345,9 +380,9 @@
     {
       "id": "PanoramaTV.al",
       "code": "PAN-AL-001",
-      "index": 5584,
+      "index": 5577,
       "tvg_id": null,
-      "tvg_chno": 5684,
+      "tvg_chno": 5677,
       "name_ar": "Panorama TV",
       "name_en": "Panorama TV",
       "country": "AL",
@@ -356,7 +391,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -364,7 +399,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         },
         {
@@ -372,7 +407,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -380,9 +415,9 @@
     {
       "id": "ReportTV.al",
       "code": "REP-AL-001",
-      "index": 6592,
+      "index": 6581,
       "tvg_id": null,
-      "tvg_chno": 6692,
+      "tvg_chno": 6681,
       "name_ar": "Report TV",
       "name_en": "Report TV",
       "country": "AL",
@@ -391,7 +426,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -399,7 +434,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -407,9 +442,9 @@
     {
       "id": "RTSH1.al",
       "code": "RTS-AL-001",
-      "index": 6793,
+      "index": 6785,
       "tvg_id": null,
-      "tvg_chno": 6893,
+      "tvg_chno": 6885,
       "name_ar": "RTSH 1",
       "name_en": "RTSH 1",
       "country": "AL",
@@ -418,25 +453,33 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "http://178.33.11.6:8696/live/rtsh1ott/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
+        },
+        {
+          "url": "http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "RTSH2.al",
       "code": "RTS-AL-002",
-      "index": 6794,
+      "index": 6786,
       "tvg_id": null,
-      "tvg_chno": 6894,
+      "tvg_chno": 6886,
       "name_ar": "RTSH 2",
       "name_en": "RTSH 2",
       "country": "AL",
@@ -445,25 +488,33 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "http://178.33.11.6:8696/live/rtsh2/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
+        },
+        {
+          "url": "http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "RTSH24.al",
       "code": "RTS-AL-003",
-      "index": 6795,
+      "index": 6787,
       "tvg_id": null,
-      "tvg_chno": 6895,
+      "tvg_chno": 6887,
       "name_ar": "RTSH 24",
       "name_en": "RTSH 24",
       "country": "AL",
@@ -472,7 +523,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -480,7 +531,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -488,9 +539,9 @@
     {
       "id": "RTSHShqip.al",
       "code": "RTS-AL-004",
-      "index": 6796,
+      "index": 6788,
       "tvg_id": null,
-      "tvg_chno": 6896,
+      "tvg_chno": 6888,
       "name_ar": "RTSH Shqip",
       "name_en": "RTSH Shqip",
       "country": "AL",
@@ -499,7 +550,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -507,7 +558,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -515,9 +566,9 @@
     {
       "id": "RTSHSport.al",
       "code": "RTS-AL-005",
-      "index": 6797,
+      "index": 6789,
       "tvg_id": null,
-      "tvg_chno": 6897,
+      "tvg_chno": 6889,
       "name_ar": "RTSH Sport",
       "name_en": "RTSH Sport",
       "country": "AL",
@@ -526,7 +577,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -534,7 +585,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -542,9 +593,9 @@
     {
       "id": "Syri.al",
       "code": "SYR-AL-001",
-      "index": 7638,
+      "index": 7627,
       "tvg_id": null,
-      "tvg_chno": 7738,
+      "tvg_chno": 7727,
       "name_ar": "Syri",
       "name_en": "Syri",
       "country": "AL",
@@ -553,7 +604,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -561,7 +612,34 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TringTring.al",
+      "code": "TRI-AL-001",
+      "index": 8261,
+      "tvg_id": null,
+      "tvg_chno": 8361,
+      "name_ar": "Tring Tring",
+      "name_en": "Tring Tring",
+      "country": "AL",
+      "language": "unknown",
+      "category": "kids",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -569,9 +647,9 @@
     {
       "id": "TropojaTelevizion.al",
       "code": "TRO-AL-001",
-      "index": 8286,
+      "index": 8275,
       "tvg_id": null,
-      "tvg_chno": 8386,
+      "tvg_chno": 8375,
       "name_ar": "Tropoja Televizion",
       "name_en": "Tropoja Televizion",
       "country": "AL",
@@ -580,7 +658,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -588,7 +666,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -596,9 +674,9 @@
     {
       "id": "TV7Albania.al",
       "code": "TVA-AL-001",
-      "index": 8390,
+      "index": 8388,
       "tvg_id": null,
-      "tvg_chno": 8490,
+      "tvg_chno": 8488,
       "name_ar": "TV 7 Albania",
       "name_en": "TV 7 Albania",
       "country": "AL",
@@ -607,7 +685,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -615,7 +693,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         },
         {
@@ -623,7 +701,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -631,9 +709,9 @@
     {
       "id": "TVJohaniter.al",
       "code": "TVJ-AL-001",
-      "index": 8566,
+      "index": 8562,
       "tvg_id": null,
-      "tvg_chno": 8666,
+      "tvg_chno": 8662,
       "name_ar": "TV Johaniter",
       "name_en": "TV Johaniter",
       "country": "AL",
@@ -642,7 +720,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -650,7 +728,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -658,9 +736,9 @@
     {
       "id": "VizionPlus.al",
       "code": "VIZ-AL-001",
-      "index": 9131,
+      "index": 9127,
       "tvg_id": null,
-      "tvg_chno": 9231,
+      "tvg_chno": 9227,
       "name_ar": "Vizion Plus",
       "name_en": "Vizion Plus",
       "country": "AL",
@@ -669,7 +747,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -677,7 +755,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -685,9 +763,9 @@
     {
       "id": "ZjarrTV.al",
       "code": "ZJA-AL-001",
-      "index": 9476,
+      "index": 9471,
       "tvg_id": null,
-      "tvg_chno": 9576,
+      "tvg_chno": 9571,
       "name_ar": "Zjarr TV",
       "name_en": "Zjarr TV",
       "country": "AL",
@@ -696,7 +774,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -704,7 +782,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -712,9 +790,9 @@
     {
       "id": "kanali7",
       "code": "KAN-AL-001",
-      "index": 9496,
+      "index": 9491,
       "tvg_id": null,
-      "tvg_chno": 9596,
+      "tvg_chno": 9591,
       "name_ar": "Kanali 7 Ⓢ",
       "name_en": "Kanali 7 Ⓢ",
       "country": "AL",
@@ -723,7 +801,7 @@
       "logo": "https://i.imgur.com/rL2v9pM.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -731,7 +809,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -739,9 +817,9 @@
     {
       "id": "a2cnnalbania",
       "code": "ACN-AL-002",
-      "index": 9497,
+      "index": 9492,
       "tvg_id": null,
-      "tvg_chno": 9597,
+      "tvg_chno": 9592,
       "name_ar": "A2 CNN Albania",
       "name_en": "A2 CNN Albania",
       "country": "AL",
@@ -750,7 +828,7 @@
       "logo": "https://i.imgur.com/TgO3Lzi.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -758,7 +836,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -766,9 +844,9 @@
     {
       "id": "abcnewsalbania",
       "code": "ABC-AL-001",
-      "index": 9498,
+      "index": 9493,
       "tvg_id": null,
-      "tvg_chno": 9598,
+      "tvg_chno": 9593,
       "name_ar": "ABC News Albania Ⓣ",
       "name_en": "ABC News Albania Ⓣ",
       "country": "AL",
@@ -777,7 +855,7 @@
       "logo": "https://i.imgur.com/aObcudw.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -785,7 +863,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -793,9 +871,9 @@
     {
       "id": "euronewsalbania",
       "code": "EUR-AL-001",
-      "index": 9499,
+      "index": 9494,
       "tvg_id": null,
-      "tvg_chno": 9599,
+      "tvg_chno": 9594,
       "name_ar": "Euronews Albania Ⓨ",
       "name_en": "Euronews Albania Ⓨ",
       "country": "AL",
@@ -804,7 +882,7 @@
       "logo": "https://i.imgur.com/Skf6vdi.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -812,7 +890,7 @@
           "quality": "unknown",
           "protocol": "unknown",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -820,9 +898,9 @@
     {
       "id": "tropoja",
       "code": "TRO-AL-002",
-      "index": 9500,
+      "index": 9495,
       "tvg_id": null,
-      "tvg_chno": 9600,
+      "tvg_chno": 9595,
       "name_ar": "Tropoja",
       "name_en": "Tropoja",
       "country": "AL",
@@ -831,7 +909,7 @@
       "logo": "https://i.imgur.com/D3hNOVS.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -839,7 +917,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -847,9 +925,9 @@
     {
       "id": "apollon",
       "code": "TVA-AL-002",
-      "index": 9501,
+      "index": 9496,
       "tvg_id": null,
-      "tvg_chno": 9601,
+      "tvg_chno": 9596,
       "name_ar": "TV Apollon Ⓢ",
       "name_en": "TV Apollon Ⓢ",
       "country": "AL",
@@ -858,7 +936,7 @@
       "logo": "https://i.imgur.com/gUz2AjM.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -866,11 +944,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-19T08:58:36.494397+00:00"
+  "last_updated": "2026-12-20T09:04:41.980214+00:00"
 }

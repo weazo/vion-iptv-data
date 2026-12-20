@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "XK",
-  "total_channels": 10,
+  "total_channels": 12,
   "channels": [
     {
       "id": "Kohavision.xk",
       "code": "KOH-XK-001",
-      "index": 4033,
+      "index": 4030,
       "tvg_id": null,
-      "tvg_chno": 4133,
+      "tvg_chno": 4130,
       "name_ar": "Kohavision",
       "name_en": "Kohavision",
       "country": "XK",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,17 +25,71 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "RTK1.xk",
+      "code": "RTK-XK-001",
+      "index": 6739,
+      "tvg_id": null,
+      "tvg_chno": 6839,
+      "name_ar": "RTK 1",
+      "name_en": "RTK 1",
+      "country": "XK",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "RTK2.xk",
+      "code": "RTK-XK-002",
+      "index": 6740,
+      "tvg_id": null,
+      "tvg_chno": 6840,
+      "name_ar": "RTK 2",
+      "name_en": "RTK 2",
+      "country": "XK",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge01.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
     },
     {
       "id": "RTK3.xk",
-      "code": "RTK-XK-001",
-      "index": 6749,
+      "code": "RTK-XK-003",
+      "index": 6741,
       "tvg_id": null,
-      "tvg_chno": 6849,
+      "tvg_chno": 6841,
       "name_ar": "RTK 3",
       "name_en": "RTK 3",
       "country": "XK",
@@ -44,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +106,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -60,9 +114,9 @@
     {
       "id": "RTV21.xk",
       "code": "RTV-XK-001",
-      "index": 6804,
+      "index": 6796,
       "tvg_id": null,
-      "tvg_chno": 6904,
+      "tvg_chno": 6896,
       "name_ar": "RTV21",
       "name_en": "RTV21",
       "country": "XK",
@@ -71,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +133,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +141,9 @@
     {
       "id": "T7.xk",
       "code": "TXX-XK-001",
-      "index": 7650,
+      "index": 7638,
       "tvg_id": null,
-      "tvg_chno": 7750,
+      "tvg_chno": 7738,
       "name_ar": "T7",
       "name_en": "T7",
       "country": "XK",
@@ -98,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -106,7 +160,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -114,9 +168,9 @@
     {
       "id": "TVArberia3Femije.xk",
       "code": "TVA-XK-001",
-      "index": 8419,
+      "index": 8417,
       "tvg_id": null,
-      "tvg_chno": 8519,
+      "tvg_chno": 8517,
       "name_ar": "TV Arberia 3 Femije",
       "name_en": "TV Arberia 3 Femije",
       "country": "XK",
@@ -125,7 +179,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -133,7 +187,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -141,9 +195,9 @@
     {
       "id": "TVArberia4Muzike.xk",
       "code": "TVA-XK-002",
-      "index": 8420,
+      "index": 8418,
       "tvg_id": null,
-      "tvg_chno": 8520,
+      "tvg_chno": 8518,
       "name_ar": "TV Arberia 4 Muzike",
       "name_en": "TV Arberia 4 Muzike",
       "country": "XK",
@@ -152,7 +206,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -160,7 +214,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -168,9 +222,9 @@
     {
       "id": "TVArberiaRetroHits.xk",
       "code": "TVA-XK-003",
-      "index": 8421,
+      "index": 8419,
       "tvg_id": null,
-      "tvg_chno": 8521,
+      "tvg_chno": 8519,
       "name_ar": "TV Arberia Retro Hits",
       "name_en": "TV Arberia Retro Hits",
       "country": "XK",
@@ -179,7 +233,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -187,7 +241,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -195,9 +249,9 @@
     {
       "id": "TVArta.xk",
       "code": "TVA-XK-004",
-      "index": 8422,
+      "index": 8420,
       "tvg_id": null,
-      "tvg_chno": 8522,
+      "tvg_chno": 8520,
       "name_ar": "TV Arta",
       "name_en": "TV Arta",
       "country": "XK",
@@ -206,7 +260,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": true,
       "streams": [
         {
@@ -214,7 +268,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": true
         }
       ]
@@ -222,9 +276,9 @@
     {
       "id": "TVDielli.xk",
       "code": "TVD-XK-001",
-      "index": 8503,
+      "index": 8499,
       "tvg_id": null,
-      "tvg_chno": 8603,
+      "tvg_chno": 8599,
       "name_ar": "TV Dielli",
       "name_en": "TV Dielli",
       "country": "XK",
@@ -233,7 +287,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -241,7 +295,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
@@ -249,9 +303,9 @@
     {
       "id": "TVOpoja.xk",
       "code": "TVO-XK-001",
-      "index": 8660,
+      "index": 8657,
       "tvg_id": null,
-      "tvg_chno": 8760,
+      "tvg_chno": 8757,
       "name_ar": "TV Opoja",
       "name_en": "TV Opoja",
       "country": "XK",
@@ -260,7 +314,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-19T08:58:36.494397+00:00",
+      "last_checked": "2026-12-20T09:04:41.980214+00:00",
       "is_working": false,
       "streams": [
         {
@@ -268,11 +322,11 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-19T08:58:36.494397+00:00",
+          "last_checked": "2026-12-20T09:04:41.980214+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-19T08:58:36.494397+00:00"
+  "last_updated": "2026-12-20T09:04:41.980214+00:00"
 }
