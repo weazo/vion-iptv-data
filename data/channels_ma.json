@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "country": "MA",
-  "total_channels": 9,
+  "total_channels": 13,
   "channels": [
     {
       "id": "2M.ma",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,34 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "2MMENA.ma",
+      "code": "MME-MA-001",
+      "index": 48,
+      "tvg_id": null,
+      "tvg_chno": 148,
+      "name_ar": "2M MENA",
+      "name_en": "2M MENA",
+      "country": "MA",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8",
+          "quality": "576p",
+          "protocol": "hls",
+          "priority": 3,
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +60,9 @@
     {
       "id": "2MMonde.ma",
       "code": "MMO-MA-001",
-      "index": 48,
+      "index": 49,
       "tvg_id": null,
-      "tvg_chno": 148,
+      "tvg_chno": 149,
       "name_ar": "2M Monde",
       "name_en": "2M Monde",
       "country": "MA",
@@ -44,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +79,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": false
         },
         {
@@ -60,7 +87,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         },
         {
@@ -68,7 +95,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": false
         }
       ]
@@ -76,9 +103,9 @@
     {
       "id": "AlMaghribia.ma",
       "code": "ALM-MA-001",
-      "index": 459,
+      "index": 460,
       "tvg_id": null,
-      "tvg_chno": 559,
+      "tvg_chno": 560,
       "name_ar": "Al Maghribia",
       "name_en": "Al Maghribia",
       "country": "MA",
@@ -87,7 +114,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": false,
       "streams": [
         {
@@ -95,7 +122,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": false
         }
       ]
@@ -103,9 +130,9 @@
     {
       "id": "Arryadia.ma",
       "code": "ARR-MA-001",
-      "index": 740,
+      "index": 742,
       "tvg_id": null,
-      "tvg_chno": 840,
+      "tvg_chno": 842,
       "name_ar": "Arryadia",
       "name_en": "Arryadia",
       "country": "MA",
@@ -114,7 +141,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -122,7 +149,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         }
       ]
@@ -130,9 +157,9 @@
     {
       "id": "ChadaTV.ma",
       "code": "CHA-MA-001",
-      "index": 1762,
+      "index": 1766,
       "tvg_id": null,
-      "tvg_chno": 1862,
+      "tvg_chno": 1866,
       "name_ar": "Chada TV",
       "name_en": "Chada TV",
       "country": "MA",
@@ -141,7 +168,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -149,7 +176,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         },
         {
@@ -157,7 +184,42 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
+          "is_working": true
+        },
+        {
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8",
+          "quality": "576p",
+          "protocol": "hls",
+          "priority": 3,
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "LaayouneTV.ma",
+      "code": "LAA-MA-001",
+      "index": 4123,
+      "tvg_id": null,
+      "tvg_chno": 4223,
+      "name_ar": "Laayoune TV",
+      "name_en": "Laayoune TV",
+      "country": "MA",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         }
       ]
@@ -165,9 +227,9 @@
     {
       "id": "Medi1TVAfrique.ma",
       "code": "MED-MA-001",
-      "index": 4587,
+      "index": 4595,
       "tvg_id": null,
-      "tvg_chno": 4687,
+      "tvg_chno": 4695,
       "name_ar": "Medi1TV Afrique",
       "name_en": "Medi1TV Afrique",
       "country": "MA",
@@ -176,7 +238,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -184,7 +246,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         },
         {
@@ -192,7 +254,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         }
       ]
@@ -200,9 +262,9 @@
     {
       "id": "Medi1TVArabic.ma",
       "code": "MED-MA-002",
-      "index": 4588,
+      "index": 4596,
       "tvg_id": null,
-      "tvg_chno": 4688,
+      "tvg_chno": 4696,
       "name_ar": "Medi1TV Arabic",
       "name_en": "Medi1TV Arabic",
       "country": "MA",
@@ -211,7 +273,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -219,7 +281,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         },
         {
@@ -227,7 +289,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         }
       ]
@@ -235,9 +297,9 @@
     {
       "id": "Medi1TVMaghreb.ma",
       "code": "MED-MA-003",
-      "index": 4589,
+      "index": 4597,
       "tvg_id": null,
-      "tvg_chno": 4689,
+      "tvg_chno": 4697,
       "name_ar": "Medi1TV Maghreb",
       "name_en": "Medi1TV Maghreb",
       "country": "MA",
@@ -246,7 +308,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -254,7 +316,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         },
         {
@@ -262,7 +324,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         }
       ]
@@ -270,9 +332,9 @@
     {
       "id": "StoryChannelTV.ma",
       "code": "STO-MA-001",
-      "index": 7480,
+      "index": 7493,
       "tvg_id": null,
-      "tvg_chno": 7580,
+      "tvg_chno": 7593,
       "name_ar": "StoryChannel TV",
       "name_en": "StoryChannel TV",
       "country": "MA",
@@ -281,7 +343,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-20T09:04:41.980214+00:00",
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
       "is_working": true,
       "streams": [
         {
@@ -289,11 +351,65 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-20T09:04:41.980214+00:00",
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TamazightTV.ma",
+      "code": "TAM-MA-001",
+      "index": 7676,
+      "tvg_id": null,
+      "tvg_chno": 7776,
+      "name_ar": "Tamazight TV",
+      "name_en": "Tamazight TV",
+      "country": "MA",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8",
+          "quality": "576p",
+          "protocol": "hls",
+          "priority": 3,
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TeleMaroc.ma",
+      "code": "TEL-MA-001",
+      "index": 7845,
+      "tvg_id": null,
+      "tvg_chno": 7945,
+      "name_ar": "Tele Maroc",
+      "name_en": "Tele Maroc",
+      "country": "MA",
+      "language": "unknown",
+      "category": "entertainment",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-21T10:08:18.857383+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-21T10:08:18.857383+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-20T09:04:41.980214+00:00"
+  "last_updated": "2026-12-21T10:08:18.857383+00:00"
 }
