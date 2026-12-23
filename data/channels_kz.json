@@ -1,41 +1,14 @@
 {
   "version": "1.0.0",
   "country": "KZ",
-  "total_channels": 29,
+  "total_channels": 18,
   "channels": [
-    {
-      "id": "24KZ.kz",
-      "code": "KZX-KZ-001",
-      "index": 42,
-      "tvg_id": null,
-      "tvg_chno": 142,
-      "name_ar": "24KZ",
-      "name_en": "24KZ",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "news",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        }
-      ]
-    },
     {
       "id": "31Kanal.kz",
       "code": "KAN-KZ-001",
-      "index": 69,
+      "index": 68,
       "tvg_id": null,
-      "tvg_chno": 169,
+      "tvg_chno": 168,
       "name_ar": "31 Kanal",
       "name_en": "31 Kanal",
       "country": "KZ",
@@ -44,23 +17,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": false,
       "streams": [
-        {
-          "url": "https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        },
         {
           "url": "https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         }
       ]
@@ -68,9 +33,9 @@
     {
       "id": "AbaiTV.kz",
       "code": "ABA-KZ-001",
-      "index": 193,
+      "index": 192,
       "tvg_id": null,
-      "tvg_chno": 293,
+      "tvg_chno": 292,
       "name_ar": "Abai TV",
       "name_en": "Abai TV",
       "country": "KZ",
@@ -79,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -87,25 +52,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://fs.uplink.kz/abai_tv/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "AlauTV.kz",
       "code": "ALA-KZ-001",
-      "index": 373,
+      "index": 371,
       "tvg_id": null,
-      "tvg_chno": 473,
+      "tvg_chno": 471,
       "name_ar": "Alau TV",
       "name_en": "Alau TV",
       "country": "KZ",
@@ -114,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": false,
       "streams": [
         {
@@ -122,88 +79,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "AlmatyTV.kz",
-      "code": "ALM-KZ-001",
-      "index": 471,
-      "tvg_id": null,
-      "tvg_chno": 571,
-      "name_ar": "Almaty TV",
-      "name_en": "Almaty TV",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "AstanaTV.kz",
-      "code": "AST-KZ-001",
-      "index": 787,
-      "tvg_id": null,
-      "tvg_chno": 887,
-      "name_ar": "Astana TV",
-      "name_en": "Astana TV",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "AtamekenBusiness.kz",
-      "code": "ATA-KZ-001",
-      "index": 801,
-      "tvg_id": null,
-      "tvg_chno": 901,
-      "name_ar": "Atameken Business",
-      "name_en": "Atameken Business",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "business",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         }
       ]
@@ -211,9 +87,9 @@
     {
       "id": "Balapan.kz",
       "code": "BAL-KZ-001",
-      "index": 934,
+      "index": 928,
       "tvg_id": null,
-      "tvg_chno": 1034,
+      "tvg_chno": 1028,
       "name_ar": "Balapan",
       "name_en": "Balapan",
       "country": "KZ",
@@ -222,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -230,25 +106,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "BalapanInternational.kz",
       "code": "BAL-KZ-002",
-      "index": 935,
+      "index": 929,
       "tvg_id": null,
-      "tvg_chno": 1035,
+      "tvg_chno": 1029,
       "name_ar": "Balapan International",
       "name_en": "Balapan International",
       "country": "KZ",
@@ -257,42 +125,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "ChannelOneEurasia.kz",
-      "code": "CHA-KZ-001",
-      "index": 1788,
-      "tvg_id": null,
-      "tvg_chno": 1888,
-      "name_ar": "Channel One Eurasia",
-      "name_en": "Channel One Eurasia",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         }
       ]
@@ -300,9 +141,9 @@
     {
       "id": "JibekJoly.kz",
       "code": "JIB-KZ-001",
-      "index": 3784,
+      "index": 3763,
       "tvg_id": null,
-      "tvg_chno": 3884,
+      "tvg_chno": 3863,
       "name_ar": "Jibek Joly",
       "name_en": "Jibek Joly",
       "country": "KZ",
@@ -311,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -319,79 +160,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "Khabar.kz",
-      "code": "KHA-KZ-001",
-      "index": 3961,
-      "tvg_id": null,
-      "tvg_chno": 4061,
-      "name_ar": "Khabar",
-      "name_en": "Khabar",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "KinoBoevik.kz",
-      "code": "KIN-KZ-001",
-      "index": 3990,
-      "tvg_id": null,
-      "tvg_chno": 4090,
-      "name_ar": "KinoBoevik",
-      "name_en": "KinoBoevik",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "KTK.kz",
       "code": "KTK-KZ-001",
-      "index": 4074,
+      "index": 4047,
       "tvg_id": null,
-      "tvg_chno": 4174,
+      "tvg_chno": 4147,
       "name_ar": "KTK",
       "name_en": "KTK",
       "country": "KZ",
@@ -400,7 +179,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -408,7 +187,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         },
         {
@@ -416,42 +195,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "Mirovoekino.kz",
-      "code": "MIR-KZ-001",
-      "index": 4728,
-      "tvg_id": null,
-      "tvg_chno": 4828,
-      "name_ar": "Mirovoe kino",
-      "name_en": "Mirovoe kino",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "movies",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         }
       ]
@@ -459,9 +203,9 @@
     {
       "id": "MTRK.kz",
       "code": "MTR-KZ-001",
-      "index": 4873,
+      "index": 4845,
       "tvg_id": null,
-      "tvg_chno": 4973,
+      "tvg_chno": 4945,
       "name_ar": "MTRK",
       "name_en": "MTRK",
       "country": "KZ",
@@ -470,7 +214,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -478,7 +222,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         },
         {
@@ -486,7 +230,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         }
       ]
@@ -494,9 +238,9 @@
     {
       "id": "MuzzOne.kz",
       "code": "MUZ-KZ-001",
-      "index": 4963,
+      "index": 4934,
       "tvg_id": null,
-      "tvg_chno": 5063,
+      "tvg_chno": 5034,
       "name_ar": "MuzzOne",
       "name_en": "MuzzOne",
       "country": "KZ",
@@ -505,7 +249,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": false,
       "streams": [
         {
@@ -513,7 +257,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         }
       ]
@@ -521,9 +265,9 @@
     {
       "id": "Novoetelevidenie.kz",
       "code": "NOV-KZ-001",
-      "index": 5275,
+      "index": 5246,
       "tvg_id": null,
-      "tvg_chno": 5375,
+      "tvg_chno": 5346,
       "name_ar": "Novoe televidenie",
       "name_en": "Novoe televidenie",
       "country": "KZ",
@@ -532,7 +276,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -540,23 +284,15 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
-        },
-        {
-          "url": "https://fs.uplink.kz/novoe_tv/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
         },
         {
           "url": "http://120.70.60.179:9901/tsfile/live/1010_1.m3u8?authid=0&key=txiptv&playlive=0",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         },
         {
@@ -564,42 +300,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "NTK.kz",
-      "code": "NTK-KZ-001",
-      "index": 5317,
-      "tvg_id": null,
-      "tvg_chno": 5417,
-      "name_ar": "NTK",
-      "name_en": "NTK",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": true,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
-        },
-        {
-          "url": "http://stream.ntktv.ua/s/ntk/ntk.m3u8",
-          "quality": "unknown",
-          "protocol": "hls",
-          "priority": 5,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         }
       ]
@@ -607,9 +308,9 @@
     {
       "id": "Qazaqstan.kz",
       "code": "QAZ-KZ-001",
-      "index": 6218,
+      "index": 6187,
       "tvg_id": null,
-      "tvg_chno": 6318,
+      "tvg_chno": 6287,
       "name_ar": "Qazaqstan",
       "name_en": "Qazaqstan",
       "country": "KZ",
@@ -618,7 +319,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -626,7 +327,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         },
         {
@@ -634,7 +335,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         },
         {
@@ -642,7 +343,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         },
         {
@@ -650,7 +351,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         },
         {
@@ -658,7 +359,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         }
       ]
@@ -666,9 +367,9 @@
     {
       "id": "QazSport.kz",
       "code": "QAZ-KZ-002",
-      "index": 6219,
+      "index": 6188,
       "tvg_id": null,
-      "tvg_chno": 6319,
+      "tvg_chno": 6288,
       "name_ar": "QazSport",
       "name_en": "QazSport",
       "country": "KZ",
@@ -677,7 +378,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -685,7 +386,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         },
         {
@@ -693,7 +394,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         }
       ]
@@ -701,9 +402,9 @@
     {
       "id": "QonaevMedia.kz",
       "code": "QON-KZ-001",
-      "index": 6228,
+      "index": 6197,
       "tvg_id": null,
-      "tvg_chno": 6328,
+      "tvg_chno": 6297,
       "name_ar": "Qonaev Media",
       "name_en": "Qonaev Media",
       "country": "KZ",
@@ -712,7 +413,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": false,
       "streams": [
         {
@@ -720,7 +421,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": false
         }
       ]
@@ -728,9 +429,9 @@
     {
       "id": "RikaTV.kz",
       "code": "RIK-KZ-001",
-      "index": 6650,
+      "index": 6614,
       "tvg_id": null,
-      "tvg_chno": 6750,
+      "tvg_chno": 6714,
       "name_ar": "Rika TV",
       "name_en": "Rika TV",
       "country": "KZ",
@@ -739,7 +440,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -747,7 +448,7 @@
           "quality": "480p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         }
       ]
@@ -755,9 +456,9 @@
     {
       "id": "SilkWay.kz",
       "code": "SIL-KZ-001",
-      "index": 7174,
+      "index": 7137,
       "tvg_id": null,
-      "tvg_chno": 7274,
+      "tvg_chno": 7237,
       "name_ar": "Silk Way",
       "name_en": "Silk Way",
       "country": "KZ",
@@ -766,7 +467,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -774,7 +475,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         },
         {
@@ -782,7 +483,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
         }
       ]
@@ -790,9 +491,9 @@
     {
       "id": "SilkWayCinema.kz",
       "code": "SIL-KZ-002",
-      "index": 7175,
+      "index": 7138,
       "tvg_id": null,
-      "tvg_chno": 7275,
+      "tvg_chno": 7238,
       "name_ar": "Silk Way Cinema",
       "name_en": "Silk Way Cinema",
       "country": "KZ",
@@ -801,7 +502,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -809,44 +510,17 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "SportPlusQazaqstan.kz",
-      "code": "SPO-KZ-001",
-      "index": 7391,
-      "tvg_id": null,
-      "tvg_chno": 7491,
-      "name_ar": "Sport+ Qazaqstan",
-      "name_en": "Sport+ Qazaqstan",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "sports",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "TDK42.kz",
       "code": "TDK-KZ-001",
-      "index": 7728,
+      "index": 7687,
       "tvg_id": null,
-      "tvg_chno": 7828,
+      "tvg_chno": 7787,
       "name_ar": "TDK 42",
       "name_en": "TDK 42",
       "country": "KZ",
@@ -855,7 +529,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
       "is_working": true,
       "streams": [
         {
@@ -863,44 +537,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
           "is_working": true
-        }
-      ]
-    },
-    {
-      "id": "TuranTV.kz",
-      "code": "TUR-KZ-001",
-      "index": 8332,
-      "tvg_id": null,
-      "tvg_chno": 8432,
-      "name_ar": "Turan TV",
-      "name_en": "Turan TV",
-      "country": "KZ",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
-      "streams": [
-        {
-          "url": "https://fs.uplink.kz/turan_tv/mono.m3u8?token=onlinetv",
-          "quality": "576p",
-          "protocol": "hls",
-          "priority": 3,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
         }
       ]
     },
     {
       "id": "Ulytau.kz",
       "code": "ULY-KZ-001",
-      "index": 8898,
+      "index": 8851,
       "tvg_id": null,
-      "tvg_chno": 8998,
+      "tvg_chno": 8951,
       "name_ar": "Ulytau",
       "name_en": "Ulytau",
       "country": "KZ",
@@ -909,19 +556,19 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-22T09:54:48.525217+00:00",
-      "is_working": false,
+      "last_checked": "2026-12-23T09:37:05.801133+00:00",
+      "is_working": true,
       "streams": [
         {
           "url": "https://ulytau.tv/hls/master.m3u8",
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-22T09:54:48.525217+00:00",
-          "is_working": false
+          "last_checked": "2026-12-23T09:37:05.801133+00:00",
+          "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-22T09:54:48.525217+00:00"
+  "last_updated": "2026-12-23T09:37:05.801133+00:00"
 }
