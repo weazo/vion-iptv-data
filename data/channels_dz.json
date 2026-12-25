@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "DZ",
-  "total_channels": 10,
+  "total_channels": 11,
   "channels": [
     {
       "id": "4KidsTV.dz",
       "code": "KID-DZ-001",
-      "index": 103,
+      "index": 105,
       "tvg_id": null,
-      "tvg_chno": 203,
+      "tvg_chno": 205,
       "name_ar": "4Kids TV",
       "name_en": "4Kids TV",
       "country": "DZ",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +33,9 @@
     {
       "id": "AL24News.dz",
       "code": "ALN-DZ-001",
-      "index": 356,
+      "index": 359,
       "tvg_id": null,
-      "tvg_chno": 456,
+      "tvg_chno": 459,
       "name_ar": "AL24 News",
       "name_en": "AL24 News",
       "country": "DZ",
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +52,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -60,9 +60,9 @@
     {
       "id": "AmouYazidTV.dz",
       "code": "AMO-DZ-001",
-      "index": 564,
+      "index": 570,
       "tvg_id": null,
-      "tvg_chno": 664,
+      "tvg_chno": 670,
       "name_ar": "Amou Yazid TV",
       "name_en": "Amou Yazid TV",
       "country": "DZ",
@@ -71,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +79,34 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "BahiaTV.dz",
+      "code": "BAH-DZ-001",
+      "index": 919,
+      "tvg_id": null,
+      "tvg_chno": 1019,
+      "name_ar": "Bahia TV",
+      "name_en": "Bahia TV",
+      "country": "DZ",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +114,9 @@
     {
       "id": "EchoroukNews.dz",
       "code": "ECH-DZ-001",
-      "index": 2545,
+      "index": 2557,
       "tvg_id": null,
-      "tvg_chno": 2645,
+      "tvg_chno": 2657,
       "name_ar": "Echorouk News",
       "name_en": "Echorouk News",
       "country": "DZ",
@@ -98,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,7 +133,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -114,9 +141,9 @@
     {
       "id": "EchoroukTV.dz",
       "code": "ECH-DZ-002",
-      "index": 2546,
+      "index": 2558,
       "tvg_id": null,
-      "tvg_chno": 2646,
+      "tvg_chno": 2658,
       "name_ar": "Echorouk TV",
       "name_en": "Echorouk TV",
       "country": "DZ",
@@ -125,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -133,7 +160,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -141,9 +168,9 @@
     {
       "id": "ElBiladTV.dz",
       "code": "ELB-DZ-001",
-      "index": 2579,
+      "index": 2591,
       "tvg_id": null,
-      "tvg_chno": 2679,
+      "tvg_chno": 2691,
       "name_ar": "El Bilad TV",
       "name_en": "El Bilad TV",
       "country": "DZ",
@@ -152,7 +179,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -160,7 +187,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -168,9 +195,9 @@
     {
       "id": "ElHayatTV.dz",
       "code": "ELH-DZ-001",
-      "index": 2597,
+      "index": 2609,
       "tvg_id": null,
-      "tvg_chno": 2697,
+      "tvg_chno": 2709,
       "name_ar": "El Hayat TV",
       "name_en": "El Hayat TV",
       "country": "DZ",
@@ -179,7 +206,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -187,7 +214,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -195,9 +222,9 @@
     {
       "id": "ElHeddafTV.dz",
       "code": "ELH-DZ-002",
-      "index": 2598,
+      "index": 2610,
       "tvg_id": null,
-      "tvg_chno": 2698,
+      "tvg_chno": 2710,
       "name_ar": "El-Heddaf TV",
       "name_en": "El-Heddaf TV",
       "country": "DZ",
@@ -206,7 +233,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -214,7 +241,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -222,7 +249,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -230,9 +257,9 @@
     {
       "id": "ElwataniaTV.dz",
       "code": "ELW-DZ-001",
-      "index": 2628,
+      "index": 2640,
       "tvg_id": null,
-      "tvg_chno": 2728,
+      "tvg_chno": 2740,
       "name_ar": "Elwatania TV",
       "name_en": "Elwatania TV",
       "country": "DZ",
@@ -241,7 +268,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -249,7 +276,7 @@
           "quality": "1080i",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -257,9 +284,9 @@
     {
       "id": "EnnaharTV.dz",
       "code": "ENN-DZ-001",
-      "index": 2653,
+      "index": 2664,
       "tvg_id": null,
-      "tvg_chno": 2753,
+      "tvg_chno": 2764,
       "name_ar": "Ennahar TV",
       "name_en": "Ennahar TV",
       "country": "DZ",
@@ -268,7 +295,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -276,11 +303,11 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-24T09:54:07.668745+00:00"
+  "last_updated": "2026-12-25T09:57:48.060182+00:00"
 }

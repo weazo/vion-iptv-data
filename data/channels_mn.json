@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "MN",
-  "total_channels": 40,
+  "total_channels": 39,
   "channels": [
     {
       "id": "AsianBox.mn",
       "code": "ASI-MN-001",
-      "index": 758,
+      "index": 764,
       "tvg_id": null,
-      "tvg_chno": 858,
+      "tvg_chno": 864,
       "name_ar": "AsianBox",
       "name_en": "AsianBox",
       "country": "MN",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -33,7 +33,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -41,9 +41,9 @@
     {
       "id": "BloombergTVMongolia.mn",
       "code": "BLO-MN-001",
-      "index": 1154,
+      "index": 1163,
       "tvg_id": null,
-      "tvg_chno": 1254,
+      "tvg_chno": 1263,
       "name_ar": "Bloomberg TV Mongolia",
       "name_en": "Bloomberg TV Mongolia",
       "country": "MN",
@@ -52,7 +52,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -60,7 +60,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -68,7 +68,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -76,9 +76,9 @@
     {
       "id": "C1.mn",
       "code": "CXX-MN-001",
-      "index": 1309,
+      "index": 1317,
       "tvg_id": null,
-      "tvg_chno": 1409,
+      "tvg_chno": 1417,
       "name_ar": "C1",
       "name_en": "C1",
       "country": "MN",
@@ -87,7 +87,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -95,7 +95,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -103,60 +103,17 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
-        }
-      ]
-    },
-    {
-      "id": "Channel11.mn",
-      "code": "CHA-MN-001",
-      "index": 1755,
-      "tvg_id": null,
-      "tvg_chno": 1855,
-      "name_ar": "Channel 11",
-      "name_en": "Channel 11",
-      "country": "MN",
-      "language": "unknown",
-      "category": "general",
-      "logo": null,
-      "website": null,
-      "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
-      "is_working": true,
-      "streams": [
-        {
-          "url": "https://cdn4.skygo.mn/live/disk1/Channel11/DASH-FTA/Channel11.mpd",
-          "quality": "1080p",
-          "protocol": "unknown",
-          "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://cdn4.skygo.mn/live/disk1/Channel11/HLSv3-FTA/Channel11.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
-          "is_working": false
-        },
-        {
-          "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8",
-          "quality": "unknown",
-          "protocol": "hls",
-          "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
-          "is_working": true
         }
       ]
     },
     {
       "id": "Cinema.mn",
       "code": "CIN-MN-001",
-      "index": 1855,
+      "index": 1864,
       "tvg_id": null,
-      "tvg_chno": 1955,
+      "tvg_chno": 1964,
       "name_ar": "Cinema",
       "name_en": "Cinema",
       "country": "MN",
@@ -165,7 +122,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -173,7 +130,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -181,7 +138,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -189,7 +146,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -197,9 +154,9 @@
     {
       "id": "CNBCMongolia.mn",
       "code": "CNB-MN-001",
-      "index": 1987,
+      "index": 1995,
       "tvg_id": null,
-      "tvg_chno": 2087,
+      "tvg_chno": 2095,
       "name_ar": "CNBC Mongolia",
       "name_en": "CNBC Mongolia",
       "country": "MN",
@@ -208,7 +165,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -216,7 +173,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -224,9 +181,9 @@
     {
       "id": "EagleNews.mn",
       "code": "EAG-MN-001",
-      "index": 2523,
+      "index": 2533,
       "tvg_id": null,
-      "tvg_chno": 2623,
+      "tvg_chno": 2633,
       "name_ar": "Eagle News",
       "name_en": "Eagle News",
       "country": "MN",
@@ -235,7 +192,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -243,7 +200,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -251,7 +208,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -259,9 +216,9 @@
     {
       "id": "EdutainmentTV.mn",
       "code": "EDU-MN-001",
-      "index": 2562,
+      "index": 2574,
       "tvg_id": null,
-      "tvg_chno": 2662,
+      "tvg_chno": 2674,
       "name_ar": "Edutainment TV",
       "name_en": "Edutainment TV",
       "country": "MN",
@@ -270,7 +227,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -278,7 +235,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -286,7 +243,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -294,9 +251,9 @@
     {
       "id": "LuxeTVMongolia.mn",
       "code": "LUX-MN-001",
-      "index": 4325,
+      "index": 4338,
       "tvg_id": null,
-      "tvg_chno": 4425,
+      "tvg_chno": 4438,
       "name_ar": "Luxe TV Mongolia",
       "name_en": "Luxe TV Mongolia",
       "country": "MN",
@@ -305,7 +262,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -313,7 +270,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -321,9 +278,9 @@
     {
       "id": "MalchinTV.mn",
       "code": "MAL-MN-001",
-      "index": 4402,
+      "index": 4417,
       "tvg_id": null,
-      "tvg_chno": 4502,
+      "tvg_chno": 4517,
       "name_ar": "Malchin TV",
       "name_en": "Malchin TV",
       "country": "MN",
@@ -332,7 +289,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -340,7 +297,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -348,7 +305,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -356,9 +313,9 @@
     {
       "id": "MNB.mn",
       "code": "MNB-MN-001",
-      "index": 4716,
+      "index": 4733,
       "tvg_id": null,
-      "tvg_chno": 4816,
+      "tvg_chno": 4833,
       "name_ar": "MNB",
       "name_en": "MNB",
       "country": "MN",
@@ -367,7 +324,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -375,7 +332,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -383,7 +340,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -391,7 +348,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         },
         {
@@ -399,7 +356,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -407,7 +364,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -415,9 +372,9 @@
     {
       "id": "MNBMongoliinMedee.mn",
       "code": "MNB-MN-002",
-      "index": 4717,
+      "index": 4734,
       "tvg_id": null,
-      "tvg_chno": 4817,
+      "tvg_chno": 4834,
       "name_ar": "MNB Mongoliin Medee",
       "name_en": "MNB Mongoliin Medee",
       "country": "MN",
@@ -426,7 +383,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -434,7 +391,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -442,7 +399,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -450,7 +407,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -458,9 +415,9 @@
     {
       "id": "MNBSport.mn",
       "code": "MNB-MN-003",
-      "index": 4718,
+      "index": 4735,
       "tvg_id": null,
-      "tvg_chno": 4818,
+      "tvg_chno": 4835,
       "name_ar": "MNB Sport",
       "name_en": "MNB Sport",
       "country": "MN",
@@ -469,7 +426,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -477,7 +434,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         },
         {
@@ -485,7 +442,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -493,7 +450,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -501,9 +458,9 @@
     {
       "id": "MNBWorld.mn",
       "code": "MNB-MN-004",
-      "index": 4719,
+      "index": 4736,
       "tvg_id": null,
-      "tvg_chno": 4819,
+      "tvg_chno": 4836,
       "name_ar": "MNB World",
       "name_en": "MNB World",
       "country": "MN",
@@ -512,7 +469,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": true,
       "streams": [
         {
@@ -520,7 +477,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -528,7 +485,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -536,7 +493,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": true
         }
       ]
@@ -544,9 +501,9 @@
     {
       "id": "MNPlus.mn",
       "code": "MNX-MN-001",
-      "index": 4726,
+      "index": 4743,
       "tvg_id": null,
-      "tvg_chno": 4826,
+      "tvg_chno": 4843,
       "name_ar": "MN+",
       "name_en": "MN+",
       "country": "MN",
@@ -555,7 +512,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -563,7 +520,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -571,9 +528,9 @@
     {
       "id": "MongolianNewsChannel.mn",
       "code": "MON-MN-001",
-      "index": 4744,
+      "index": 4761,
       "tvg_id": null,
-      "tvg_chno": 4844,
+      "tvg_chno": 4861,
       "name_ar": "Mongolian News Channel",
       "name_en": "Mongolian News Channel",
       "country": "MN",
@@ -582,7 +539,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -590,7 +547,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -598,7 +555,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -606,9 +563,9 @@
     {
       "id": "MovieBox.mn",
       "code": "MOV-MN-001",
-      "index": 4781,
+      "index": 4798,
       "tvg_id": null,
-      "tvg_chno": 4881,
+      "tvg_chno": 4898,
       "name_ar": "MovieBox",
       "name_en": "MovieBox",
       "country": "MN",
@@ -617,7 +574,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -625,7 +582,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -633,7 +590,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -641,9 +598,9 @@
     {
       "id": "ONTV.mn",
       "code": "ONT-MN-001",
-      "index": 5444,
+      "index": 5468,
       "tvg_id": null,
-      "tvg_chno": 5544,
+      "tvg_chno": 5568,
       "name_ar": "ONTV",
       "name_en": "ONTV",
       "country": "MN",
@@ -652,7 +609,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -660,7 +617,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -668,7 +625,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -676,9 +633,9 @@
     {
       "id": "ParliamentTV.mn",
       "code": "PAR-MN-001",
-      "index": 5558,
+      "index": 5582,
       "tvg_id": null,
-      "tvg_chno": 5658,
+      "tvg_chno": 5682,
       "name_ar": "Parliament TV",
       "name_en": "Parliament TV",
       "country": "MN",
@@ -687,7 +644,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -695,7 +652,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -703,7 +660,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -711,9 +668,9 @@
     {
       "id": "SBN.mn",
       "code": "SBN-MN-001",
-      "index": 6949,
+      "index": 6966,
       "tvg_id": null,
-      "tvg_chno": 7049,
+      "tvg_chno": 7066,
       "name_ar": "SBN",
       "name_en": "SBN",
       "country": "MN",
@@ -722,7 +679,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -730,7 +687,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -738,7 +695,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -746,9 +703,9 @@
     {
       "id": "SoyonGegeeruulegchTV.mn",
       "code": "SOY-MN-001",
-      "index": 7295,
+      "index": 7311,
       "tvg_id": null,
-      "tvg_chno": 7395,
+      "tvg_chno": 7411,
       "name_ar": "Soyon Gegeeruulegch TV",
       "name_en": "Soyon Gegeeruulegch TV",
       "country": "MN",
@@ -757,7 +714,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -765,7 +722,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -773,7 +730,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -781,9 +738,9 @@
     {
       "id": "SuldTV.mn",
       "code": "SUL-MN-001",
-      "index": 7462,
+      "index": 7477,
       "tvg_id": null,
-      "tvg_chno": 7562,
+      "tvg_chno": 7577,
       "name_ar": "Suld TV",
       "name_en": "Suld TV",
       "country": "MN",
@@ -792,7 +749,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -800,7 +757,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -808,7 +765,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -816,9 +773,9 @@
     {
       "id": "TenGerTV.mn",
       "code": "TEN-MN-001",
-      "index": 7921,
+      "index": 7937,
       "tvg_id": null,
-      "tvg_chno": 8021,
+      "tvg_chno": 8037,
       "name_ar": "TenGer TV",
       "name_en": "TenGer TV",
       "country": "MN",
@@ -827,7 +784,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -835,7 +792,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -843,7 +800,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -851,9 +808,9 @@
     {
       "id": "TMTV.mn",
       "code": "TMT-MN-001",
-      "index": 8085,
+      "index": 8103,
       "tvg_id": null,
-      "tvg_chno": 8185,
+      "tvg_chno": 8203,
       "name_ar": "TM TV",
       "name_en": "TM TV",
       "country": "MN",
@@ -862,7 +819,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -870,7 +827,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -878,7 +835,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -886,9 +843,9 @@
     {
       "id": "TV25.mn",
       "code": "TVX-MN-001",
-      "index": 8282,
+      "index": 8301,
       "tvg_id": null,
-      "tvg_chno": 8382,
+      "tvg_chno": 8401,
       "name_ar": "TV 25",
       "name_en": "TV 25",
       "country": "MN",
@@ -897,7 +854,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -905,7 +862,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -913,7 +870,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -932,7 +889,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -940,7 +897,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -948,7 +905,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -967,7 +924,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -975,7 +932,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         },
         {
@@ -983,7 +940,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -991,9 +948,9 @@
     {
       "id": "mnbinternational",
       "code": "MNB-MN-005",
-      "index": 9998,
+      "index": 10005,
       "tvg_id": null,
-      "tvg_chno": 10098,
+      "tvg_chno": 10105,
       "name_ar": "MNB International",
       "name_en": "MNB International",
       "country": "MN",
@@ -1002,7 +959,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1010,7 +967,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1018,9 +975,9 @@
     {
       "id": "mn25",
       "code": "MNX-MN-002",
-      "index": 9999,
+      "index": 10006,
       "tvg_id": null,
-      "tvg_chno": 10099,
+      "tvg_chno": 10106,
       "name_ar": "MN25",
       "name_en": "MN25",
       "country": "MN",
@@ -1029,7 +986,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1037,7 +994,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1045,9 +1002,9 @@
     {
       "id": "ubs720p",
       "code": "UBS-MN-002",
-      "index": 10000,
+      "index": 10007,
       "tvg_id": null,
-      "tvg_chno": 10100,
+      "tvg_chno": 10107,
       "name_ar": "UBS (720p)",
       "name_en": "UBS (720p)",
       "country": "MN",
@@ -1056,7 +1013,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1064,7 +1021,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1072,9 +1029,9 @@
     {
       "id": "education",
       "code": "EDU-MN-002",
-      "index": 10002,
+      "index": 10009,
       "tvg_id": null,
-      "tvg_chno": 10102,
+      "tvg_chno": 10109,
       "name_ar": "Education TV",
       "name_en": "Education TV",
       "country": "MN",
@@ -1083,7 +1040,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1091,7 +1048,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1099,9 +1056,9 @@
     {
       "id": "nsports",
       "code": "NSP-MN-001",
-      "index": 10003,
+      "index": 10010,
       "tvg_id": null,
-      "tvg_chno": 10103,
+      "tvg_chno": 10110,
       "name_ar": "N Sports",
       "name_en": "N Sports",
       "country": "MN",
@@ -1110,7 +1067,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1118,7 +1075,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1126,9 +1083,9 @@
     {
       "id": "gandan",
       "code": "GAN-MN-001",
-      "index": 10004,
+      "index": 10011,
       "tvg_id": null,
-      "tvg_chno": 10104,
+      "tvg_chno": 10111,
       "name_ar": "Gandan TV",
       "name_en": "Gandan TV",
       "country": "MN",
@@ -1137,7 +1094,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1145,7 +1102,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1153,9 +1110,9 @@
     {
       "id": "soyongeegerulch",
       "code": "SOY-MN-002",
-      "index": 10005,
+      "index": 10012,
       "tvg_id": null,
-      "tvg_chno": 10105,
+      "tvg_chno": 10112,
       "name_ar": "Soyon Geegerulch",
       "name_en": "Soyon Geegerulch",
       "country": "MN",
@@ -1164,7 +1121,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1172,7 +1129,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1180,9 +1137,9 @@
     {
       "id": "taninmehehgui",
       "code": "TAN-MN-001",
-      "index": 10006,
+      "index": 10013,
       "tvg_id": null,
-      "tvg_chno": 10106,
+      "tvg_chno": 10113,
       "name_ar": "Tanin Mehehgui TV",
       "name_en": "Tanin Mehehgui TV",
       "country": "MN",
@@ -1191,7 +1148,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1199,7 +1156,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1207,9 +1164,9 @@
     {
       "id": "tenger720p",
       "code": "TEN-MN-002",
-      "index": 10007,
+      "index": 10014,
       "tvg_id": null,
-      "tvg_chno": 10107,
+      "tvg_chno": 10114,
       "name_ar": "TenGer TV (720p)",
       "name_en": "TenGer TV (720p)",
       "country": "MN",
@@ -1218,7 +1175,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1226,7 +1183,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1234,9 +1191,9 @@
     {
       "id": "aistglobal",
       "code": "AIS-MN-001",
-      "index": 10008,
+      "index": 10015,
       "tvg_id": null,
-      "tvg_chno": 10108,
+      "tvg_chno": 10115,
       "name_ar": "Aist Global",
       "name_en": "Aist Global",
       "country": "MN",
@@ -1245,7 +1202,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1253,7 +1210,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1261,9 +1218,9 @@
     {
       "id": "mnc",
       "code": "MNC-MN-001",
-      "index": 10009,
+      "index": 10016,
       "tvg_id": null,
-      "tvg_chno": 10109,
+      "tvg_chno": 10116,
       "name_ar": "MNC",
       "name_en": "MNC",
       "country": "MN",
@@ -1272,7 +1229,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1280,7 +1237,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1288,9 +1245,9 @@
     {
       "id": "bloombergmongolia720p",
       "code": "BLO-MN-002",
-      "index": 10012,
+      "index": 10019,
       "tvg_id": null,
-      "tvg_chno": 10112,
+      "tvg_chno": 10119,
       "name_ar": "Bloomberg TV Mongolia HD (720p)",
       "name_en": "Bloomberg TV Mongolia HD (720p)",
       "country": "MN",
@@ -1299,7 +1256,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1307,7 +1264,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
@@ -1315,9 +1272,9 @@
     {
       "id": "mongolianplus1",
       "code": "MON-MN-002",
-      "index": 10013,
+      "index": 10020,
       "tvg_id": null,
-      "tvg_chno": 10113,
+      "tvg_chno": 10120,
       "name_ar": "Mongolian Plus1",
       "name_en": "Mongolian Plus1",
       "country": "MN",
@@ -1326,7 +1283,7 @@
       "logo": "",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-24T09:54:07.668745+00:00",
+      "last_checked": "2026-12-25T09:57:48.060182+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1334,11 +1291,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-24T09:54:07.668745+00:00",
+          "last_checked": "2026-12-25T09:57:48.060182+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-24T09:54:07.668745+00:00"
+  "last_updated": "2026-12-25T09:57:48.060182+00:00"
 }
