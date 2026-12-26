@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": false,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "540p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": false
         }
       ]
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +52,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": true
         }
       ]
@@ -71,33 +71,33 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": true,
       "streams": [
-        {
-          "url": "https://juicex.nz/hls/mystream.m3u8",
-          "quality": "1080p",
-          "protocol": "hls",
-          "priority": 1,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
-          "is_working": false
-        },
         {
           "url": "https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": true
+        },
+        {
+          "url": "https://juicex.nz/hls/mystream.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "TeReo.nz",
       "code": "TER-NZ-001",
-      "index": 7942,
+      "index": 7943,
       "tvg_id": null,
-      "tvg_chno": 8042,
+      "tvg_chno": 8043,
       "name_ar": "Te Reo",
       "name_en": "Te Reo",
       "country": "NZ",
@@ -106,7 +106,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": true,
       "streams": [
         {
@@ -114,7 +114,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": true
         }
       ]
@@ -122,9 +122,9 @@
     {
       "id": "TVNZ1.nz",
       "code": "TVN-NZ-001",
-      "index": 8593,
+      "index": 8594,
       "tvg_id": null,
-      "tvg_chno": 8693,
+      "tvg_chno": 8694,
       "name_ar": "TVNZ 1",
       "name_en": "TVNZ 1",
       "country": "NZ",
@@ -133,7 +133,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": false,
       "streams": [
         {
@@ -141,7 +141,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": false
         }
       ]
@@ -149,9 +149,9 @@
     {
       "id": "TVNZ2.nz",
       "code": "TVN-NZ-002",
-      "index": 8594,
+      "index": 8595,
       "tvg_id": null,
-      "tvg_chno": 8694,
+      "tvg_chno": 8695,
       "name_ar": "TVNZ 2",
       "name_en": "TVNZ 2",
       "country": "NZ",
@@ -160,7 +160,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": false,
       "streams": [
         {
@@ -168,7 +168,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": false
         }
       ]
@@ -176,9 +176,9 @@
     {
       "id": "TVNZDUKE.nz",
       "code": "TVN-NZ-003",
-      "index": 8595,
+      "index": 8596,
       "tvg_id": null,
-      "tvg_chno": 8695,
+      "tvg_chno": 8696,
       "name_ar": "TVNZ DUKE",
       "name_en": "TVNZ DUKE",
       "country": "NZ",
@@ -187,7 +187,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": false,
       "streams": [
         {
@@ -195,7 +195,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": false
         }
       ]
@@ -203,9 +203,9 @@
     {
       "id": "WairarapaTV.nz",
       "code": "WAI-NZ-001",
-      "index": 9140,
+      "index": 9141,
       "tvg_id": null,
-      "tvg_chno": 9240,
+      "tvg_chno": 9241,
       "name_ar": "Wairarapa TV",
       "name_en": "Wairarapa TV",
       "country": "NZ",
@@ -214,7 +214,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": true,
       "streams": [
         {
@@ -222,7 +222,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": true
         },
         {
@@ -230,7 +230,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": true
         },
         {
@@ -238,7 +238,7 @@
           "quality": "360p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": true
         }
       ]
@@ -246,9 +246,9 @@
     {
       "id": "WhakaataMaori.nz",
       "code": "WHA-NZ-001",
-      "index": 9199,
+      "index": 9200,
       "tvg_id": null,
-      "tvg_chno": 9299,
+      "tvg_chno": 9300,
       "name_ar": "Whakaata Maori",
       "name_en": "Whakaata Maori",
       "country": "NZ",
@@ -257,7 +257,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-25T09:57:48.060182+00:00",
+      "last_checked": "2026-12-26T09:29:25.038578+00:00",
       "is_working": true,
       "streams": [
         {
@@ -265,11 +265,11 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-25T09:57:48.060182+00:00",
+          "last_checked": "2026-12-26T09:29:25.038578+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-25T09:57:48.060182+00:00"
+  "last_updated": "2026-12-26T09:29:25.038578+00:00"
 }
