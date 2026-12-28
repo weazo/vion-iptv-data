@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "BE",
-  "total_channels": 33,
+  "total_channels": 34,
   "channels": [
     {
       "id": "ACTV.be",
       "code": "ACT-BE-001",
-      "index": 261,
+      "index": 256,
       "tvg_id": null,
-      "tvg_chno": 361,
+      "tvg_chno": 356,
       "name_ar": "ACTV",
       "name_en": "ACTV",
       "country": "BE",
@@ -17,33 +17,84 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
           "quality": "504p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
-          "is_working": true
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": false
         },
         {
           "url": "https://tvlocales-live.freecaster.com/live/95d2f733-1bc2-4bd5-9b96-c53ed3fc450f/95d2f733-1bc2-4bd5-9b96-c53ed3fc450f.isml/master.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "ATV.be",
+      "code": "ATV-BE-001",
+      "index": 779,
+      "tvg_id": null,
+      "tvg_chno": 879,
+      "name_ar": "ATV",
+      "name_en": "ATV",
+      "country": "BE",
+      "language": "unknown",
+      "category": "general",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": true
+        },
+        {
+          "url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8",
+          "quality": "unknown",
+          "protocol": "hls",
+          "priority": 5,
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": false
+        },
+        {
+          "url": "http://141.94.193.53:80/ATV_HD/index.m3u8",
+          "quality": "unknown",
+          "protocol": "hls",
+          "priority": 5,
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": false
+        },
+        {
+          "url": "https://hls.cdn.ua/tva.ua_live/livestream/chunklist_.m3u8",
+          "quality": "unknown",
+          "protocol": "hls",
+          "priority": 5,
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "BAMTV.be",
       "code": "BAM-BE-001",
-      "index": 941,
+      "index": 898,
       "tvg_id": null,
-      "tvg_chno": 1041,
+      "tvg_chno": 998,
       "name_ar": "BAM-TV",
       "name_en": "BAM-TV",
       "country": "BE",
@@ -52,7 +103,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -60,7 +111,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -68,7 +119,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -76,9 +127,9 @@
     {
       "id": "BelRTL.be",
       "code": "BEL-BE-001",
-      "index": 1050,
+      "index": 1005,
       "tvg_id": null,
-      "tvg_chno": 1150,
+      "tvg_chno": 1105,
       "name_ar": "Bel RTL",
       "name_en": "Bel RTL",
       "country": "BE",
@@ -87,7 +138,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -95,7 +146,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -103,9 +154,9 @@
     {
       "id": "Bouke.be",
       "code": "BOU-BE-001",
-      "index": 1221,
+      "index": 1174,
       "tvg_id": null,
-      "tvg_chno": 1321,
+      "tvg_chno": 1274,
       "name_ar": "Bouke",
       "name_en": "Bouke",
       "country": "BE",
@@ -114,23 +165,23 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8",
           "quality": "504p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
-          "is_working": true
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": false
         },
         {
           "url": "https://tvlocales-live.freecaster.com/live/95d2f70d-9229-478b-9aed-bc4fa220316d/95d2f70d-9229-478b-9aed-bc4fa220316d.isml/master.m3u8",
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -138,9 +189,9 @@
     {
       "id": "Bruzz.be",
       "code": "BRU-BE-001",
-      "index": 1265,
+      "index": 1218,
       "tvg_id": null,
-      "tvg_chno": 1365,
+      "tvg_chno": 1318,
       "name_ar": "Bruzz",
       "name_en": "Bruzz",
       "country": "BE",
@@ -149,7 +200,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -157,7 +208,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -165,9 +216,9 @@
     {
       "id": "BX1.be",
       "code": "BXX-BE-001",
-      "index": 1308,
+      "index": 1261,
       "tvg_id": null,
-      "tvg_chno": 1408,
+      "tvg_chno": 1361,
       "name_ar": "BX1",
       "name_en": "BX1",
       "country": "BE",
@@ -176,7 +227,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -184,7 +235,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -192,17 +243,17 @@
           "quality": "504p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
-          "is_working": true
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "CanalZ.be",
       "code": "CAN-BE-001",
-      "index": 1582,
+      "index": 1534,
       "tvg_id": null,
-      "tvg_chno": 1682,
+      "tvg_chno": 1634,
       "name_ar": "Canal Z",
       "name_en": "Canal Z",
       "country": "BE",
@@ -211,7 +262,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -219,7 +270,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -227,9 +278,9 @@
     {
       "id": "CanalZoom.be",
       "code": "CAN-BE-002",
-      "index": 1583,
+      "index": 1535,
       "tvg_id": null,
-      "tvg_chno": 1683,
+      "tvg_chno": 1635,
       "name_ar": "Canal Zoom",
       "name_en": "Canal Zoom",
       "country": "BE",
@@ -238,7 +289,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -246,7 +297,7 @@
           "quality": null,
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -254,9 +305,9 @@
     {
       "id": "EbS.be",
       "code": "EBS-BE-001",
-      "index": 2542,
+      "index": 2475,
       "tvg_id": null,
-      "tvg_chno": 2642,
+      "tvg_chno": 2575,
       "name_ar": "EbS",
       "name_en": "EbS",
       "country": "BE",
@@ -265,7 +316,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -273,7 +324,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         }
       ]
@@ -281,9 +332,9 @@
     {
       "id": "FunVision.be",
       "code": "FUN-BE-001",
-      "index": 3027,
+      "index": 2941,
       "tvg_id": null,
-      "tvg_chno": 3127,
+      "tvg_chno": 3041,
       "name_ar": "Fun Vision",
       "name_en": "Fun Vision",
       "country": "BE",
@@ -292,7 +343,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -300,7 +351,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         }
       ]
@@ -308,9 +359,9 @@
     {
       "id": "JapanimTV.be",
       "code": "JAP-BE-001",
-      "index": 3723,
+      "index": 3629,
       "tvg_id": null,
-      "tvg_chno": 3823,
+      "tvg_chno": 3729,
       "name_ar": "JapanimTV",
       "name_en": "JapanimTV",
       "country": "BE",
@@ -319,25 +370,25 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://foxkidstv.be:3369/stream/play.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
-          "is_working": true
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": false
         }
       ]
     },
     {
       "id": "KanaalZ.be",
       "code": "KAN-BE-001",
-      "index": 3851,
+      "index": 3755,
       "tvg_id": null,
-      "tvg_chno": 3951,
+      "tvg_chno": 3855,
       "name_ar": "Kanaal Z",
       "name_en": "Kanaal Z",
       "country": "BE",
@@ -346,7 +397,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -354,7 +405,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -362,9 +413,9 @@
     {
       "id": "Klara.be",
       "code": "KLA-BE-001",
-      "index": 3987,
+      "index": 3888,
       "tvg_id": null,
-      "tvg_chno": 4087,
+      "tvg_chno": 3988,
       "name_ar": "Klara",
       "name_en": "Klara",
       "country": "BE",
@@ -373,7 +424,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -381,7 +432,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -389,7 +440,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -397,7 +448,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         },
         {
@@ -405,7 +456,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -413,9 +464,9 @@
     {
       "id": "LaUne.be",
       "code": "LAU-BE-001",
-      "index": 4172,
+      "index": 4070,
       "tvg_id": null,
-      "tvg_chno": 4272,
+      "tvg_chno": 4170,
       "name_ar": "La Une",
       "name_en": "La Une",
       "country": "BE",
@@ -424,7 +475,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -432,7 +483,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -440,7 +491,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -448,9 +499,9 @@
     {
       "id": "Matele.be",
       "code": "MAT-BE-001",
-      "index": 4491,
+      "index": 4385,
       "tvg_id": null,
-      "tvg_chno": 4591,
+      "tvg_chno": 4485,
       "name_ar": "Matele",
       "name_en": "Matele",
       "country": "BE",
@@ -459,7 +510,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -467,7 +518,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         }
       ]
@@ -475,9 +526,9 @@
     {
       "id": "MNM.be",
       "code": "MNM-BE-001",
-      "index": 4741,
+      "index": 4625,
       "tvg_id": null,
-      "tvg_chno": 4841,
+      "tvg_chno": 4725,
       "name_ar": "MNM",
       "name_en": "MNM",
       "country": "BE",
@@ -486,7 +537,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -494,7 +545,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         },
         {
@@ -502,7 +553,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         },
         {
@@ -510,7 +561,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -518,7 +569,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         }
       ]
@@ -526,9 +577,9 @@
     {
       "id": "Notele.be",
       "code": "NOT-BE-001",
-      "index": 5227,
+      "index": 5103,
       "tvg_id": null,
-      "tvg_chno": 5327,
+      "tvg_chno": 5203,
       "name_ar": "Notele",
       "name_en": "Notele",
       "country": "BE",
@@ -537,7 +588,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -545,7 +596,7 @@
           "quality": "576p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         }
       ]
@@ -553,9 +604,9 @@
     {
       "id": "QMusic.be",
       "code": "QMU-BE-001",
-      "index": 6197,
+      "index": 6056,
       "tvg_id": null,
-      "tvg_chno": 6297,
+      "tvg_chno": 6156,
       "name_ar": "Q-Music",
       "name_en": "Q-Music",
       "country": "BE",
@@ -564,7 +615,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -572,7 +623,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -580,9 +631,9 @@
     {
       "id": "QU4TRELiegeMedia.be",
       "code": "QUT-BE-001",
-      "index": 6210,
+      "index": 6069,
       "tvg_id": null,
-      "tvg_chno": 6310,
+      "tvg_chno": 6169,
       "name_ar": "QU4TRE Liege Media",
       "name_en": "QU4TRE Liege Media",
       "country": "BE",
@@ -591,7 +642,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -599,7 +650,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -607,9 +658,9 @@
     {
       "id": "Radio1.be",
       "code": "RAD-BE-001",
-      "index": 6244,
+      "index": 6102,
       "tvg_id": null,
-      "tvg_chno": 6344,
+      "tvg_chno": 6202,
       "name_ar": "Radio 1",
       "name_en": "Radio 1",
       "country": "BE",
@@ -618,7 +669,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -626,7 +677,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -634,7 +685,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -642,7 +693,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         },
         {
@@ -650,7 +701,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -658,9 +709,9 @@
     {
       "id": "Radio2.be",
       "code": "RAD-BE-002",
-      "index": 6246,
+      "index": 6104,
       "tvg_id": null,
-      "tvg_chno": 6346,
+      "tvg_chno": 6204,
       "name_ar": "Radio 2",
       "name_en": "Radio 2",
       "country": "BE",
@@ -669,7 +720,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -677,7 +728,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -685,7 +736,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -693,7 +744,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         },
         {
@@ -701,7 +752,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -709,9 +760,9 @@
     {
       "id": "RadioContact.be",
       "code": "RAD-BE-003",
-      "index": 6283,
+      "index": 6141,
       "tvg_id": null,
-      "tvg_chno": 6383,
+      "tvg_chno": 6241,
       "name_ar": "Radio Contact",
       "name_en": "Radio Contact",
       "country": "BE",
@@ -720,7 +771,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -728,7 +779,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -736,9 +787,9 @@
     {
       "id": "SterkTV.be",
       "code": "STE-BE-001",
-      "index": 7409,
+      "index": 7240,
       "tvg_id": null,
-      "tvg_chno": 7509,
+      "tvg_chno": 7340,
       "name_ar": "Sterk TV",
       "name_en": "Sterk TV",
       "country": "BE",
@@ -747,7 +798,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -755,7 +806,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -763,17 +814,25 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
+        },
+        {
+          "url": "https://zindi.sterk.tv/live/sterk.m3u8",
+          "quality": "1080p",
+          "protocol": "hls",
+          "priority": 1,
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
+          "is_working": true
         }
       ]
     },
     {
       "id": "StuBru.be",
       "code": "STU-BE-001",
-      "index": 7456,
+      "index": 7287,
       "tvg_id": null,
-      "tvg_chno": 7556,
+      "tvg_chno": 7387,
       "name_ar": "StuBru",
       "name_en": "StuBru",
       "country": "BE",
@@ -782,7 +841,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -790,7 +849,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -798,7 +857,7 @@
           "quality": "1080p",
           "protocol": "unknown",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -806,7 +865,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         },
         {
@@ -814,7 +873,7 @@
           "quality": "720p",
           "protocol": "unknown",
           "priority": 2,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -822,9 +881,9 @@
     {
       "id": "TeleMB.be",
       "code": "TEL-BE-001",
-      "index": 7796,
+      "index": 7618,
       "tvg_id": null,
-      "tvg_chno": 7896,
+      "tvg_chno": 7718,
       "name_ar": "Tele MB",
       "name_en": "Tele MB",
       "country": "BE",
@@ -833,7 +892,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -841,7 +900,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         },
         {
@@ -849,7 +908,7 @@
           "quality": "504p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -857,9 +916,9 @@
     {
       "id": "Telesambre.be",
       "code": "TEL-BE-002",
-      "index": 7859,
+      "index": 7681,
       "tvg_id": null,
-      "tvg_chno": 7959,
+      "tvg_chno": 7781,
       "name_ar": "Telesambre",
       "name_en": "Telesambre",
       "country": "BE",
@@ -868,7 +927,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -876,7 +935,7 @@
           "quality": "504p",
           "protocol": "hls",
           "priority": 3,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -884,9 +943,9 @@
     {
       "id": "Tipik.be",
       "code": "TIP-BE-001",
-      "index": 8074,
+      "index": 7891,
       "tvg_id": null,
-      "tvg_chno": 8174,
+      "tvg_chno": 7991,
       "name_ar": "Tipik",
       "name_en": "Tipik",
       "country": "BE",
@@ -895,7 +954,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": true,
       "streams": [
         {
@@ -903,7 +962,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": true
         },
         {
@@ -911,7 +970,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -919,9 +978,9 @@
     {
       "id": "TVcom.be",
       "code": "TVC-BE-001",
-      "index": 8437,
+      "index": 8238,
       "tvg_id": null,
-      "tvg_chno": 8537,
+      "tvg_chno": 8338,
       "name_ar": "TVcom",
       "name_en": "TVcom",
       "country": "BE",
@@ -930,7 +989,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -938,7 +997,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -946,9 +1005,9 @@
     {
       "id": "Vedia.be",
       "code": "VED-BE-001",
-      "index": 8937,
+      "index": 8737,
       "tvg_id": null,
-      "tvg_chno": 9037,
+      "tvg_chno": 8837,
       "name_ar": "Vedia",
       "name_en": "Vedia",
       "country": "BE",
@@ -957,7 +1016,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -965,7 +1024,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -973,9 +1032,9 @@
     {
       "id": "rtlbe",
       "code": "RTL-BE-001",
-      "index": 9503,
+      "index": 9276,
       "tvg_id": null,
-      "tvg_chno": 9603,
+      "tvg_chno": 9376,
       "name_ar": "RTL-Be",
       "name_en": "RTL-Be",
       "country": "BE",
@@ -984,7 +1043,7 @@
       "logo": "https://i.imgur.com/xMhSvax.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -992,7 +1051,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -1000,9 +1059,9 @@
     {
       "id": "latrois",
       "code": "LAT-BE-001",
-      "index": 9505,
+      "index": 9278,
       "tvg_id": null,
-      "tvg_chno": 9605,
+      "tvg_chno": 9378,
       "name_ar": "La Trois",
       "name_en": "La Trois",
       "country": "BE",
@@ -1011,7 +1070,7 @@
       "logo": "https://i.imgur.com/kC3pJtA.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1019,7 +1078,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -1027,9 +1086,9 @@
     {
       "id": "ln24",
       "code": "LNX-BE-001",
-      "index": 9506,
+      "index": 9280,
       "tvg_id": null,
-      "tvg_chno": 9606,
+      "tvg_chno": 9380,
       "name_ar": "LN24",
       "name_en": "LN24",
       "country": "BE",
@@ -1038,7 +1097,7 @@
       "logo": "https://i.imgur.com/hePpxnn.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1046,7 +1105,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
@@ -1054,9 +1113,9 @@
     {
       "id": "een",
       "code": "EEN-BE-001",
-      "index": 9507,
+      "index": 9281,
       "tvg_id": null,
-      "tvg_chno": 9607,
+      "tvg_chno": 9381,
       "name_ar": "EEN",
       "name_en": "EEN",
       "country": "BE",
@@ -1065,7 +1124,7 @@
       "logo": "https://i.imgur.com/66GQlc7.png",
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-27T09:53:49.675162+00:00",
+      "last_checked": "2026-12-28T10:54:14.069454+00:00",
       "is_working": false,
       "streams": [
         {
@@ -1073,11 +1132,11 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-27T09:53:49.675162+00:00",
+          "last_checked": "2026-12-28T10:54:14.069454+00:00",
           "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-27T09:53:49.675162+00:00"
+  "last_updated": "2026-12-28T10:54:14.069454+00:00"
 }
