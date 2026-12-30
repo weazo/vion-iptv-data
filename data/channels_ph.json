@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "PH",
-  "total_channels": 11,
+  "total_channels": 13,
   "channels": [
     {
       "id": "AbanteNewsTV.ph",
       "code": "ABA-PH-001",
-      "index": 187,
+      "index": 191,
       "tvg_id": null,
-      "tvg_chno": 287,
+      "tvg_chno": 291,
       "name_ar": "Abante News TV",
       "name_en": "Abante News TV",
       "country": "PH",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -25,7 +25,34 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "ANC.ph",
+      "code": "ANC-PH-001",
+      "index": 552,
+      "tvg_id": null,
+      "tvg_chno": 652,
+      "name_ar": "ANC",
+      "name_en": "ANC",
+      "country": "PH",
+      "language": "unknown",
+      "category": "news",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://tinyurl.com/ANCPinoy",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -33,9 +60,9 @@
     {
       "id": "BilyonaryoNewsChannel.ph",
       "code": "BIL-PH-001",
-      "index": 1090,
+      "index": 1095,
       "tvg_id": null,
-      "tvg_chno": 1190,
+      "tvg_chno": 1195,
       "name_ar": "Bilyonaryo News Channel",
       "name_en": "Bilyonaryo News Channel",
       "country": "PH",
@@ -44,7 +71,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +79,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -60,9 +87,9 @@
     {
       "id": "CCTN47.ph",
       "code": "CCT-PH-001",
-      "index": 1636,
+      "index": 1641,
       "tvg_id": null,
-      "tvg_chno": 1736,
+      "tvg_chno": 1741,
       "name_ar": "CCTN 47",
       "name_en": "CCTN 47",
       "country": "PH",
@@ -71,7 +98,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -79,7 +106,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -87,9 +114,9 @@
     {
       "id": "CLTV36.ph",
       "code": "CLT-PH-001",
-      "index": 1911,
+      "index": 1919,
       "tvg_id": null,
-      "tvg_chno": 2011,
+      "tvg_chno": 2019,
       "name_ar": "CLTV 36",
       "name_en": "CLTV 36",
       "country": "PH",
@@ -98,7 +125,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -106,7 +133,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -114,9 +141,9 @@
     {
       "id": "HopeChannelPhilippines.ph",
       "code": "HOP-PH-001",
-      "index": 3343,
+      "index": 3350,
       "tvg_id": null,
-      "tvg_chno": 3443,
+      "tvg_chno": 3450,
       "name_ar": "Hope Channel Philippines",
       "name_en": "Hope Channel Philippines",
       "country": "PH",
@@ -125,7 +152,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -133,7 +160,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -141,9 +168,9 @@
     {
       "id": "INCRadio.ph",
       "code": "INC-PH-001",
-      "index": 3491,
+      "index": 3495,
       "tvg_id": null,
-      "tvg_chno": 3591,
+      "tvg_chno": 3595,
       "name_ar": "INC Radio",
       "name_en": "INC Radio",
       "country": "PH",
@@ -152,7 +179,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -160,7 +187,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -168,9 +195,9 @@
     {
       "id": "INCTV.ph",
       "code": "INC-PH-002",
-      "index": 3492,
+      "index": 3496,
       "tvg_id": null,
-      "tvg_chno": 3592,
+      "tvg_chno": 3596,
       "name_ar": "INC TV",
       "name_en": "INC TV",
       "country": "PH",
@@ -179,7 +206,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -187,7 +214,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -195,9 +222,9 @@
     {
       "id": "LivingAsiaChannel.ph",
       "code": "LIV-PH-001",
-      "index": 4170,
+      "index": 4176,
       "tvg_id": null,
-      "tvg_chno": 4270,
+      "tvg_chno": 4276,
       "name_ar": "Living Asia Channel",
       "name_en": "Living Asia Channel",
       "country": "PH",
@@ -206,7 +233,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -214,7 +241,7 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -222,9 +249,9 @@
     {
       "id": "MindanowNetwork.ph",
       "code": "MIN-PH-001",
-      "index": 4586,
+      "index": 4591,
       "tvg_id": null,
-      "tvg_chno": 4686,
+      "tvg_chno": 4691,
       "name_ar": "Mindanow Network",
       "name_en": "Mindanow Network",
       "country": "PH",
@@ -233,15 +260,42 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
-      "is_working": true,
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
+      "is_working": false,
       "streams": [
         {
           "url": "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8",
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "is_working": false
+        }
+      ]
+    },
+    {
+      "id": "Myx.ph",
+      "code": "MYX-PH-001",
+      "index": 4859,
+      "tvg_id": null,
+      "tvg_chno": 4959,
+      "name_ar": "Myx",
+      "name_en": "Myx",
+      "country": "PH",
+      "language": "unknown",
+      "category": "music",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "https://tinyurl.com/MYXTVPH",
+          "quality": null,
+          "protocol": "unknown",
+          "priority": 3,
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -249,9 +303,9 @@
     {
       "id": "SMNI.ph",
       "code": "SMN-PH-001",
-      "index": 7072,
+      "index": 7070,
       "tvg_id": null,
-      "tvg_chno": 7172,
+      "tvg_chno": 7170,
       "name_ar": "SMNI",
       "name_en": "SMNI",
       "country": "PH",
@@ -260,7 +314,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -268,7 +322,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
@@ -276,9 +330,9 @@
     {
       "id": "TAPSports.ph",
       "code": "TAP-PH-001",
-      "index": 7482,
+      "index": 7479,
       "tvg_id": null,
-      "tvg_chno": 7582,
+      "tvg_chno": 7579,
       "name_ar": "TAP Sports",
       "name_en": "TAP Sports",
       "country": "PH",
@@ -287,7 +341,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-29T10:29:00.586323+00:00",
+      "last_checked": "2026-12-30T10:20:30.889247+00:00",
       "is_working": true,
       "streams": [
         {
@@ -295,11 +349,11 @@
           "quality": "1080p",
           "protocol": "hls",
           "priority": 1,
-          "last_checked": "2026-12-29T10:29:00.586323+00:00",
+          "last_checked": "2026-12-30T10:20:30.889247+00:00",
           "is_working": true
         }
       ]
     }
   ],
-  "last_updated": "2026-12-29T10:29:00.586323+00:00"
+  "last_updated": "2026-12-30T10:20:30.889247+00:00"
 }
