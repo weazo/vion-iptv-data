@@ -1,14 +1,14 @@
 {
   "version": "1.0.0",
   "country": "MT",
-  "total_channels": 4,
+  "total_channels": 5,
   "channels": [
     {
       "id": "MedTV.mt",
       "code": "MED-MT-001",
-      "index": 4495,
+      "index": 4512,
       "tvg_id": null,
-      "tvg_chno": 4595,
+      "tvg_chno": 4612,
       "name_ar": "Med.TV",
       "name_en": "Med.TV",
       "country": "MT",
@@ -17,7 +17,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-30T10:20:30.889247+00:00",
+      "last_checked": "2026-12-31T10:14:30.811976+00:00",
       "is_working": false,
       "streams": [
         {
@@ -25,7 +25,7 @@
           "quality": "720p",
           "protocol": "hls",
           "priority": 2,
-          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
           "is_working": false
         }
       ]
@@ -33,9 +33,9 @@
     {
       "id": "NET.mt",
       "code": "NET-MT-001",
-      "index": 4966,
+      "index": 4985,
       "tvg_id": null,
-      "tvg_chno": 5066,
+      "tvg_chno": 5085,
       "name_ar": "NET",
       "name_en": "NET",
       "country": "MT",
@@ -44,7 +44,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-30T10:20:30.889247+00:00",
+      "last_checked": "2026-12-31T10:14:30.811976+00:00",
       "is_working": true,
       "streams": [
         {
@@ -52,7 +52,7 @@
           "quality": null,
           "protocol": "unknown",
           "priority": 3,
-          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
           "is_working": true
         },
         {
@@ -60,7 +60,7 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
           "is_working": true
         }
       ]
@@ -68,9 +68,9 @@
     {
       "id": "ParliamentofMalta.mt",
       "code": "PAR-MT-001",
-      "index": 5465,
+      "index": 5485,
       "tvg_id": null,
-      "tvg_chno": 5565,
+      "tvg_chno": 5585,
       "name_ar": "Parliament of Malta",
       "name_en": "Parliament of Malta",
       "country": "MT",
@@ -79,7 +79,7 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-30T10:20:30.889247+00:00",
+      "last_checked": "2026-12-31T10:14:30.811976+00:00",
       "is_working": true,
       "streams": [
         {
@@ -87,7 +87,7 @@
           "quality": null,
           "protocol": "unknown",
           "priority": 3,
-          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
           "is_working": true
         }
       ]
@@ -95,9 +95,9 @@
     {
       "id": "SmashTV.mt",
       "code": "SMA-MT-001",
-      "index": 7063,
+      "index": 7089,
       "tvg_id": null,
-      "tvg_chno": 7163,
+      "tvg_chno": 7189,
       "name_ar": "Smash TV",
       "name_en": "Smash TV",
       "country": "MT",
@@ -106,23 +106,15 @@
       "logo": null,
       "website": null,
       "priority": 1,
-      "last_checked": "2026-12-30T10:20:30.889247+00:00",
+      "last_checked": "2026-12-31T10:14:30.811976+00:00",
       "is_working": true,
       "streams": [
         {
-          "url": "https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8",
-          "quality": "720p",
-          "protocol": "hls",
-          "priority": 2,
-          "last_checked": "2026-12-30T10:20:30.889247+00:00",
-          "is_working": true
-        },
-        {
-          "url": "http://80.79.6.221:25461/smash/public/1",
-          "quality": null,
+          "url": "http://stream.smashmalta.com:25461/smash/public/1",
+          "quality": "1080p",
           "protocol": "unknown",
-          "priority": 3,
-          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "priority": 1,
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
           "is_working": true
         },
         {
@@ -130,11 +122,46 @@
           "quality": "unknown",
           "protocol": "hls",
           "priority": 5,
-          "last_checked": "2026-12-30T10:20:30.889247+00:00",
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
           "is_working": true
+        }
+      ]
+    },
+    {
+      "id": "TVMsportPlus.mt",
+      "code": "TVM-MT-001",
+      "index": 8419,
+      "tvg_id": null,
+      "tvg_chno": 8519,
+      "name_ar": "TVMsport+",
+      "name_en": "TVMsport+",
+      "country": "MT",
+      "language": "unknown",
+      "category": "sports",
+      "logo": null,
+      "website": null,
+      "priority": 1,
+      "last_checked": "2026-12-31T10:14:30.811976+00:00",
+      "is_working": true,
+      "streams": [
+        {
+          "url": "http://stream.smashmalta.com:25461/smash/public/29",
+          "quality": "720p",
+          "protocol": "unknown",
+          "priority": 2,
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
+          "is_working": true
+        },
+        {
+          "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8",
+          "quality": "720p",
+          "protocol": "hls",
+          "priority": 2,
+          "last_checked": "2026-12-31T10:14:30.811976+00:00",
+          "is_working": false
         }
       ]
     }
   ],
-  "last_updated": "2026-12-30T10:20:30.889247+00:00"
+  "last_updated": "2026-12-31T10:14:30.811976+00:00"
 }
